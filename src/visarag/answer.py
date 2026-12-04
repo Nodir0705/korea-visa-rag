@@ -27,7 +27,7 @@ from dataclasses import asdict, dataclass, field
 
 from visarag.config import settings
 from visarag.index import _not_english
-from visarag.ollama import Ollama
+from visarag.ollama import Ollama, OllamaError
 from visarag.retrieve import Hit, Retriever
 
 REFUSAL = (
@@ -118,6 +118,63 @@ ROUTES = {
              "Visa Issuance Confirmation (CCVI) application"),
     "evisa": (re.compile(r"\be-?visa\b", re.IGNORECASE), "E-visa application"),
 }
+
+# A question that may need more than one lookup: two visa codes, a comparison of two documents,
+# or a rule plus "does anything else change this". Only these are sent to the splitter; every
+# other question keeps its single retrieval.
+MULTI_PART = re.compile(
+    r"\b(compare[ds]?|comparison|differ(s|ent|ence)?|versus|vs\.?|anything else|elsewhere|"
+    r"any other (notice|document|form|rule)|another (notice|document|form|rule)|other (notice|document|form)s?|"
+    r"(change[sd]?|affect(s|ed)?|suspend(s|ed)?|replace[sd]?|override[sd]?) (this|that|it)\b|"
+    r"both (forms?|notices?|documents?|visas?|pages?|guides?))",
+    re.IGNORECASE,
+)
+SPLIT_PROMPT = """A user asks a question about Korean visas. It will be answered by searching official documents
+(visa guide pages, notices, application forms, regulations).
+Decide whether one search is enough. Split only if the question is about two or more different documents
+or visa codes: two visa codes, two forms, or a rule plus a later notice that changes or suspends it.
+Then write one search question for each, at most 3. Each must stand alone and use only names, visa codes
+and terms that appear in the user's question; never add a form number, country or name of your own.
+For "does anything else change this", write a search for a notice that suspends or changes the rule.
+If one search is enough, return the question unchanged as the only item.
+
+Question: {question}
+
+Reply with JSON only: {{"searches": ["..."]}}"""
+SPLIT_SCHEMA = {
+    "type": "object",
+    "properties": {"searches": {"type": "array", "items": {"type": "string"}, "minItems": 1, "maxItems": 3}},
+    "required": ["searches"],
+}
+
+
+def may_be_multi_part(question: str) -> bool:
+    return len(_codes(question)) >= 2 or bool(MULTI_PART.search(question)) or question.count("?") >= 2
+
+
+def merge_parts(parts: list[list[Hit]], budget: int) -> list[Hit]:
+    """One context from the passages found for each part of a question: every part gets an equal
+    share of the character budget (and at least its top passage), taken in turn so that the best
+    passage of each part comes first. A passage found for two parts is used once."""
+    share = budget // max(len(parts), 1)
+    used = [0] * len(parts)
+    seen: set[tuple[str, str]] = set()
+    out: list[Hit] = []
+    for rank in range(max((len(p) for p in parts), default=0)):
+        for i, hits in enumerate(parts):
+            if rank >= len(hits):
+                continue
+            h = hits[rank]
+            key = (h.doc_id, h.body[:200])
+            if key in seen:
+                continue
+            if rank > 0 and used[i] + len(h.body) > share:
+                used[i] = share  # this part is full
+                continue
+            seen.add(key)
+            used[i] += len(h.body)
+            out.append(h)
+    return out
 
 
 def _codes(text: str) -> set[str]:
@@ -584,23 +641,66 @@ class Answerer:
             "_latency_s", 0.0
         )
 
-    def ask(self, question: str, mode: str = "hybrid+rerank") -> Answer:
-        t0 = time.perf_counter()
+    def _split(self, question: str) -> list[str]:
+        """The separate lookups a question needs (usually just the question itself)."""
+        self._split_s = 0.0
+        if not settings.split_questions or not may_be_multi_part(question):
+            return [question]
+        try:
+            data = self.llm.chat(
+                self.model,
+                [{"role": "user", "content": SPLIT_PROMPT.format(question=question)}],
+                schema=SPLIT_SCHEMA,
+                num_predict=200,
+            )
+            self._split_s = data.get("_latency_s", 0.0)
+            raw = data["message"]["content"]
+            searches = json.loads(raw[raw.index("{") : raw.rindex("}") + 1])["searches"]
+        except (OllamaError, ValueError, KeyError, TypeError):  # an unusable reply must never block the answer
+            return [question]
+        parts: list[str] = []
+        for q in searches:
+            q = " ".join(str(q).split())
+            if len(q) >= 12 and q.lower() not in {p.lower() for p in parts}:
+                parts.append(q)
+        return parts[:3] if len(parts) > 1 else [question]
+
+    def _context(self, question: str, mode: str) -> tuple[list[Hit], list[str]]:
+        """Passages for one lookup: retrieve, widen to pages / table rows / guide sections, scope."""
         hits = self.retriever.search(question, mode=mode)
         if settings.expand_pages and hits:
             hits = expand_to_pages(hits)
         if settings.table_rows and hits:
             hits = add_table_rows(hits)
-        scope_flags: list[str] = []
+        flags: list[str] = []
         if settings.named_pages and hits:
-            hits, scope_flags = add_named_pages(question, hits, self.retriever)
+            hits, flags = add_named_pages(question, hits, self.retriever)
         if settings.scope_filter and hits:
             hits, more = scope_filter(question, hits)
-            scope_flags += more
+            flags += more
         if settings.expand_guide_pages and hits:
             hits = expand_guide_pages(question, hits, self.retriever.score_texts)
-        hits = cap_context(hits)
-        timings = {k: round(v, 3) for k, v in self.retriever.timings.items()}
+        return hits, flags
+
+    def ask(self, question: str, mode: str = "hybrid+rerank") -> Answer:
+        t0 = time.perf_counter()
+        parts = self._split(question) if mode == "hybrid+rerank" else [question]
+        self.last_parts = parts
+        timings: dict[str, float] = {}
+        scope_flags: list[str] = []
+        found: list[list[Hit]] = []
+        for part in parts:
+            hits, more = self._context(part, mode)
+            found.append(hits)
+            scope_flags += [f for f in more if f not in scope_flags]
+            for k, v in self.retriever.timings.items():
+                timings[k] = round(timings.get(k, 0.0) + v, 3)
+        if len(parts) > 1:
+            hits = merge_parts(found, settings.context_max_chars)
+            scope_flags.append(f"split_into_{len(parts)}")
+            timings["split_s"] = round(self._split_s, 3)
+        else:
+            hits = cap_context(found[0])
         passages = [_citation(i, h) for i, h in enumerate(hits, 1)]
         top = max((h.score for h in hits), default=0.0)
         confidence = {"retrieval_top_score": round(top, 4)}
@@ -635,6 +735,29 @@ class Answerer:
         if text.startswith(NOT_FOUND) or not text or (NOT_FOUND in text and not valid):
             return Answer(question, REFUSAL, True, [], passages, confidence, timings, flags + ["model_refused"], self.model)
         text = text.replace(NOT_FOUND, "").strip()
+        if settings.follow_codes:
+            # Second hop: the draft names a visa code (a status to change to, the principal's visa)
+            # whose guide page the model has not seen, so it cannot give that visa's terms.
+            have = {h.doc_id for h in hits}
+            extra = []
+            for code in sorted(_codes(text) - _codes(question)):
+                page = None if f"page-{code}" in have else self.retriever.page_hit(code)
+                if page is not None:
+                    page.score = round(settings.min_rerank_score, 4)
+                    extra.append(page)
+            if extra:
+                extra = expand_guide_pages(question, extra[:2], self.retriever.score_texts)
+                cited = [h for n, h in enumerate(hits, 1) if n in valid]
+                rest = [h for n, h in enumerate(hits, 1) if n not in valid]
+                more = cap_context(cited + extra + rest)  # what the draft used, the new pages, then the rest
+                second, raw2 = self._generate(question, more)
+                timings["follow_s"] = round(raw2.get("_latency_s", 0.0), 3)
+                timings["total_s"] = round(time.perf_counter() - t0, 3)
+                v2, bad2, _ = check_citations(second, len(more))
+                if second and NOT_FOUND not in second and not bad2 and v2:
+                    hits, text, valid = more, second.strip(), v2
+                    passages = [_citation(i, h) for i, h in enumerate(hits, 1)]
+                    flags.append("followed_visa_code")
         if settings.verify:
             text, vflags, vlat = self._verify(question, text, hits)
             flags += vflags

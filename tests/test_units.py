@@ -381,3 +381,24 @@ def test_table_rows_skip_tables_whose_header_is_a_data_row(tmp_path, monkeypatch
     answer._doc_tables.cache_clear()
     assert answer._doc_tables("vf") == {}
     answer._doc_tables.cache_clear()
+
+
+def test_merge_parts_shares_budget():
+    from visarag.answer import merge_parts
+    from visarag.retrieve import Hit
+
+    def h(doc, n):
+        return Hit(doc, doc, "t", "f", 1, [1], "", "x" * n, "x", "", "", "")
+
+    a, b = [h("a1", 600), h("a2", 600)], [h("b1", 900), h("a1", 600), h("b2", 50)]
+    assert [x.doc_id for x in merge_parts([a, b], 1400)] == ["a1", "b1"]
+    assert [x.doc_id for x in merge_parts([a, b], 4000)] == ["a1", "b1", "a2", "b2"]
+
+
+def test_may_be_multi_part():
+    from visarag.answer import may_be_multi_part
+
+    assert may_be_multi_part("Can a D-2 student change to D-10, and how long can they stay on D-10?")
+    assert may_be_multi_part("The B-2-2 guide allows visa-free entry to Jeju. Does anything else change this?")
+    assert not may_be_multi_part("What is the fee, and who must pay it?")
+    assert not may_be_multi_part("What documents are needed for a C-3-4 visa at an embassy?")

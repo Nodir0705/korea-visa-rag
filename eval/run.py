@@ -125,6 +125,7 @@ def answers(golden: list[dict], gen_model: str | None, out: Path) -> dict:
                 "timings": res.timings,
                 "flags": res.flags,
                 "confidence": res.confidence,
+                "searches": getattr(a, "last_parts", [q["question"]]),
             }
         )
         print(f"{q['id']:>5} {'REFUSED' if res.refused else 'ok':8} {res.timings.get('total_s')}s  {res.answer[:90]!r}")
