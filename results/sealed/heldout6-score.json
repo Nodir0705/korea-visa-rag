@@ -1,0 +1,36 @@
+{
+ "summary": {
+  "gpu16": {
+   "n": 103,
+   "fully_both": 85,
+   "core_both": 95,
+   "fully_either": 86
+  },
+  "gpu16-repeat": {
+   "n": 103,
+   "fully_both": 85,
+   "core_both": 95,
+   "fully_either": 86
+  },
+  "gpu16-fix": {
+   "n": 103,
+   "fully_both": 86,
+   "core_both": 96,
+   "fully_either": 86
+  },
+  "gpu8": {
+   "n": 103,
+   "fully_both": 74,
+   "core_both": 94,
+   "fully_either": 75
+  },
+  "gpu8-fix": {
+   "n": 103,
+   "fully_both": 74,
+   "core_both": 95,
+   "fully_either": 75
+  }
+ },
+ "dropped": [],
+ "agreement": 0.9822695035460993
+}

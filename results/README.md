@@ -12,6 +12,10 @@ python eval/score_sealed.py heldout5 gpu8 gpu16
 
 | Set | Code | Run | Main point | Fully right | Files |
 |---|---|---|---:|---:|---|
+| `heldout6` (103 Q) | 1f898d0 | gemma4:12b | 92.2% | 82.5% | `20261205-0208-answers-s6-base-gpu16-heldout6*` |
+| | | qwen3.5:4b | 91.3% | 71.8% | `20261205-0224-answers-s6-base-gpu8-heldout6*` |
+| | 1386a85 | gemma4:12b | 93.2% | 83.5% | `20261205-0306-answers-s6-fix-gpu16-heldout6*` |
+| | | qwen3.5:4b | 92.2% | 71.8% | `20261205-0335-answers-s6-fix-gpu8-heldout6*` |
 | `heldout5` (98 Q) | 1f898d0 | gemma4:12b | 91.8% | 82.7% | `20261126-2100-answers-sealed-gpu16-heldout5*` |
 | | | qwen3.5:4b | 89.8% | 72.4% | `20261126-2115-answers-sealed-gpu8-heldout5*` |
 | `heldout4` (58 Q) | d8d1d84 | gemma4:12b | 98.3% | 93.1% | `20261126-1832-answers-sealed-gpu16-heldout4*` |
@@ -23,6 +27,10 @@ python eval/score_sealed.py heldout5 gpu8 gpu16
 The blind batches, both graders' verdicts (each with a note and an evidence quote), the run mapping and the scores are in `sealed/`.
 
 The heldout4 and heldout5 runs shared the GPU with another workload, so the reranker ran on the CPU (fp32 instead of fp16). That puts total latency in those files at ~10 s; generation p50 was 1.4 s (16 GB) and 0.7–0.8 s (8 GB).
+
+heldout6 compares 1f898d0 with 1386a85 (search once per part of a multi-part question; add the guide page of a visa code the draft names). The change makes no measurable difference: with gemma4:12b two questions got better and one worse, with qwen3.5:4b four better and four worse. A second gemma4:12b run on 1f898d0 (`20261205-0239-answers-s6-base-gpu16r-heldout6*`) gave the same 103 answers as the first. Generation in the gemma4:12b run on 1386a85 was about four times slower across all questions (p50 6.7 s against 1.5 s) while the qwen3.5:4b run was unchanged; the GPU was probably shared with another workload during that run, but this was not confirmed.
+
+The eight heldout6 graders shared one scratch folder. One of them (batch 3, grader B) saw the other grader's total counts for its batch, not the verdicts, and then changed three of its own verdicts. Undoing those three changes moves fully right for qwen3.5:4b from 74 to 75 on both 1f898d0 and 1386a85 and changes nothing else. The graders read the PDFs as plain text extracted per page; the apostille authority list is interleaved in that text.
 
 heldout5 was written to avoid the angles of the earlier sets, and has more multi-part, table and cross-document questions; it scores lower than heldout4.
 

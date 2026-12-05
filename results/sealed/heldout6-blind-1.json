@@ -1,0 +1,991 @@
+[
+ {
+  "gid": "aec2502ff819",
+  "type": "table",
+  "question": "Which division issued the December 2015 press release on the visa fee waiver for group tourists during the 2016 Visit Korea Year, and who are the contact persons listed with their phone numbers?",
+  "reference": "Visa & Residence Division. Director: Jeon Dal-soo, 02) 2110-4055; Deputy Director (PIC): Lee Moon-han, 02) 2110-4065; Office of Spokesperson: 02) 2110-3717. (Dated Dec. 21, 2015 (Mon.), 1 page, without pictures.)",
+  "answer": "The Visa & Residence Division issued the December 2015 press release [1]. The contact persons listed are Director Jeon Dal-soo (02) 2110-4055, Deputy Director Lee Moon-han (02) 2110-4065, and the Office of Spokesperson (02) 2110-3717 [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "(Press Release) Visa Fee Waiver Policy for Group Tourists during the“2016 Visit Korea Year”",
+    "page": 1
+   }
+  ]
+ },
+ {
+  "gid": "a2d93d1e425a",
+  "type": "lookup",
+  "question": "In the Korea Visa Portal e-form, what information do you have to fill in under the 'Working' section?",
+  "reference": "(1) Select your occupation; (2) enter the name of your company/organization/school; (3) enter your position/course; (4) enter the address of your company/organization/school; (5) enter the contact number of the company/organization/school.",
+  "answer": "Under the 'Working' section of the Korea Visa Portal e-form, you must select your occupation and then provide specific details about your employer. You need to enter the name of your company, organization, or school [4]. You must also provide your position or course [4]. Additionally, you are required to enter the address of your company, organization, or school [4] and the contact number of that entity [4].",
+  "cited_passages": [
+   {
+    "n": 4,
+    "title": "User Manual for Electronic Form (for Visal Portal Users)",
+    "page": 12
+   }
+  ]
+ },
+ {
+  "gid": "0ace85eb5924",
+  "type": "no_answer",
+  "question": "On what date was visa-free entry to Jeju resumed after it was suspended in February 2020?",
+  "reference": "Not in the corpus. The February 2020 notice says visa-free entry to Jeju Special Self-governing Province was temporarily suspended for all foreign nationals, with an enforcement date of February 4, 2020; no document in the corpus gives a date on which it resumed.",
+  "answer": "I could not find this in the visa.go.kr documents I have. Please check the Korea Visa Portal or ask the Korean embassy or consulate that handles your application.",
+  "cited_passages": []
+ },
+ {
+  "gid": "46d1db387d19",
+  "type": "table",
+  "question": "On the Korean visa application form (Form No. 17), which purposes of visit can be ticked?",
+  "reference": "Tourism/Transit; Meeting, Conference; Medical Tourism; Business Trip; Study/Training; Work; Trade/Investment/Intra-Corporate Transferee; Visiting Family/Relatives/Friends; Diplomatic/Official; Marriage Migrant; Other (with details).",
+  "answer": "The purposes of visit that can be ticked include Tourism/Transit, Meeting, Conference, Medical Tourism, Business Trip, Study/Training, Work, Trade/Investment/Intra-Corporate Transferee, Visiting Family/Relatives/Friends, Marriage Migrant, Diplomatic/Official, and Other [1, 2, 3, 4, 5, 6].",
+  "cited_passages": []
+ },
+ {
+  "gid": "9c54cae5e0d6",
+  "type": "no_answer",
+  "question": "What documents does a Da Nang resident have to submit to get the 5-year multiple-entry C-3 visa announced in December 2018?",
+  "reference": "Not in the corpus. The December 2018 press release only says that residents of Hanoi, Ho Chi Minh City and Da Nang with relatively high income are granted a 5-year multiple-entry Short-Term General (C-3) visa; it lists no required documents (and gives income figures only for Vietnam as a whole, Ho Chi Minh City and Hanoi).",
+  "answer": "The passages do not state the specific required documents for a Da Nang resident to obtain the 5-year multiple-entry C-3 visa announced in December 2018. While the passages mention that residents of Da Nang with a high level of income are granted a 5-year multiple-entry C-3 visa under the new measure [1], they do not list the required documents for this specific category.",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Expansion of multiple entry visa issuance",
+    "page": 2
+   }
+  ]
+ },
+ {
+  "gid": "dcd51cbca6b8",
+  "type": "multi_hop",
+  "question": "I'm a registered D-8 investor who has invested 300 million KRW in Korea and have lived here for 8 months. Can my parents come on an F-1-15 visa, and can I bring a household assistant on an F-1-24 visa?",
+  "reference": "Parents: yes, F-1-15 covers the parents (and the spouse's parents) of an investor, defined as a registered foreigner who has invested 300 million KRW in Korea and stayed for 6 months or more under the Foreign Investment Promotion Act, the Foreign Exchange Transaction Act and the Immigrant Investor Scheme. Household assistant: no, F-1-24 is only for household assistants of D-5, D-7, D-9, E-1, E-2, E-3, E-4, E-5, E-6 or E-7 holders, and D-8 is not on that list.",
+  "answer": "Your parents are eligible to apply for an F-1-15 visa because you are a registered foreigner who has invested 300 million KRW in Korea and stayed in the country for 6 months or more in accordance with the Foreign Investment Promotion Act, the Foreign Exchange Transaction Act and the Immigrant Investor Scheme [1]. You are eligible to bring a household assistant on an F-1-24 visa because you have acquired the status of stay of a Corporate/Foreign Investor (D-8) [2].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: F-1-15 Parents of Foreign Talents, etc",
+    "page": 0
+   },
+   {
+    "n": 2,
+    "title": "Visa guide: F-1-24 Household assistant of professional",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "7b19b987d67b",
+  "type": "multi_hop",
+  "question": "How does the nationality condition differ between the F-4-11 and F-4-13 overseas Korean categories, and what stay history in Korea does F-4-13 require?",
+  "reference": "F-4-11 is for a person who was previously Korean and has acquired the nationality of a country other than the countries notified by the Minister of Justice (its embassy eligibility line simply says a person who was Korean and has acquired foreign nationality). F-4-13 is for an overseas Korean with the foreign nationality of a country notified by the Minister of Justice, and it requires a history of staying in Korea for more than 6 months as a holder of one of these visas: Korean Arts and Culture (D-1), Long-term News Coverage (D-5), Religious Worker (D-6), Intra-Company Transferee (D-7), Corporate/Foreign Investor (D-8), International Trade (D-9), Professor (E-1), Foreign Language Instructor (E-2), Researcher (E-3), Technology Instructor/Technician (E-4), Professional (E-5), Artist/Athlete (E-6) or Foreign National of Special Ability (E-7).",
+  "answer": "The F-4-11 category is for a person who was previously Korean and has acquired nationality of a country other than the countries notified by the Minister of Justice of ROK [2]. In contrast, the F-4-13 category is for an Overseas Korean with a foreign nationality of a country notified by the Minister of Justice of ROK [1]. The F-4-13 visa requires a history of staying in ROK for more than 6 months as a visa holder of specific visa types, including D-1, D-5, D-6, D-7, D-8, D-9, E-1, E-2, E-3, E-4, E-5, E-6, or E-7 [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: F-4-13 Former D or E visa holder",
+    "page": 0
+   },
+   {
+    "n": 2,
+    "title": "Visa guide: F-4-11 Overseas Korean",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "357b1eca4553",
+  "type": "lookup",
+  "question": "What documents must a student on a full scholarship submit for a D-4-3 elementary, middle or high school student visa at an embassy (Case 1)?",
+  "reference": "(1) Visa Application Form (Form No. 17), passport, standard photo, fee; (2) a copy of the Business Registration Certificate (or Registration Number Certificate) of the education institute; (3) an Acceptance Letter issued by the President of the school; (4) documents demonstrating the highest level of education (Graduation Certificate or Proof of Enrollment, etc.); (5) documents proving that you are a full scholarship student (official documents issued by the organization or groups); (6) where the inviting group is e.g. a corporation, financial ability certification: a guardianship warranty and a document verifying the inviting group's financial soundness, such as a copy of the corporate registration.",
+  "answer": "The required documents for a D-4-3 Student (Elementary, Middle, High School) visa under Embassy visa application Case 1 are: ① Visa Application Form (Form No. 17), passport, a photo in a standard format, fee [1] ② A copy of Business Registration Certificate (or Registration Number Certificate) of a respective education institute [1] ③ Acceptance Letter (issued by the President of School) [1] ④ Documents demonstrating the highest level of your education (Graduation Certificate or Proof of Enrollment and etc.) [1] ⑤ Documents proving a full scholarship student (official documents issued by organization or groups) [1] ⑥ In case the inviting group such as corporation, financial ability certification in need: - Guardianship warranty [1] - Verifying document of the inviting group’s financial soundness such as copy of corporate registration [1]",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: D-4-3 Student (Elementary, Middle, High School)",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "1d280a7a4c5a",
+  "type": "table",
+  "question": "Which division issued the December 2015 press release on the visa fee waiver for group tourists during the 2016 Visit Korea Year, and who are the contact persons listed with their phone numbers?",
+  "reference": "Visa & Residence Division. Director: Jeon Dal-soo, 02) 2110-4055; Deputy Director (PIC): Lee Moon-han, 02) 2110-4065; Office of Spokesperson: 02) 2110-3717. (Dated Dec. 21, 2015 (Mon.), 1 page, without pictures.)",
+  "answer": "The press release regarding the visa fee waiver for group tourists during the \"2016 Visit Korea Year\" was issued by the Visa & Residence Division of the Ministry of Justice [1]. The contact persons listed are Director Jeon Dal-soo with the phone number 02) 2110-4055 and Deputy Director Lee Moon-han with the phone number 02) 2110-4065 [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "(Press Release) Visa Fee Waiver Policy for Group Tourists during the“2016 Visit Korea Year”",
+    "page": 1
+   }
+  ]
+ },
+ {
+  "gid": "f3908bfdcfcf",
+  "type": "multi_hop",
+  "question": "When the visa fee waiver for group tourists was announced in July 2015, what period was it supposed to cover, and according to the December 2015 press release, what period had it actually been in effect?",
+  "reference": "The July 2015 announcement exempted group tourists from China and other countries from visa application fees for three months, from July 6 to September 30. The December 2015 press release says the waiver policy had been effective from July 6, 2015 to Dec. 31, 2015 (it then extended it to the end of 2016).",
+  "answer": "When the visa fee waiver was announced in July 2015, it was intended to cover a three-month period from July 6 to September 30 [2]. According to the December 2015 press release, the visa fee waiver policy had been in effect from July 6, 2015 to December 31, 2015 [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "(Press Release) Visa Fee Waiver Policy for Group Tourists during the“2016 Visit Korea Year”",
+    "page": 1
+   },
+   {
+    "n": 2,
+    "title": "The Ministry of Justice's Measures to Provide Convenient Entry to Foreign Tourists",
+    "page": 1
+   }
+  ]
+ },
+ {
+  "gid": "c35610939ae6",
+  "type": "multi_hop",
+  "question": "Through Confirmation of Visa Issuance, how do the visa and the period of stay for an E-10-2 fishing ship crew member compare with those for an E-9-4 fishery worker?",
+  "reference": "Both get a single-entry visa valid for 3 months. The E-10-2 fishing ship crew member is granted a period of stay of up to 1 year, while the E-9-4 fishery worker is granted up to 3 years.",
+  "answer": "For both the E-10-2 Fishing ship crew and the E-9-4 Fishery visa, you can apply for a single-entry visa valid for 3 months [1, 2]. The period of stay for an E-10-2 Fishing ship crew member is granted for up to 1 year, while the period of stay for an E-9-4 Fishery worker is granted for up to 3 years [1, 2].",
+  "cited_passages": []
+ },
+ {
+  "gid": "8a2ab0b4cc04",
+  "type": "multi_hop",
+  "question": "I'm a New Zealander applying for an E-2-1 English teaching job through Confirmation of Visa Issuance. Which of my documents have to be apostilled, and who issues apostilles in New Zealand and for how much?",
+  "reference": "Under E-2-1, the proof of education (a copy of the degree, diploma or a graduation certificate showing the degree) and the criminal record issued in your country (covering all criminal records across the country, issued within 6 months) must be authenticated under the Hague Apostille Convention (for a signatory country). For the degree the guide also accepts authentication by an official public institute in Korea (e.g. the Korean Council for University Education) instead, and a degree from a Korean university needs no authentication. In New Zealand the competent authority is the Department of Internal Affairs, Authentication Unit, which charges NZD $40.00 per Apostille certificate and NZD $15.00 per copy certificate (apostille of an identical document / same issuing authority).",
+  "answer": "For an E-2-1 visa applicant from New Zealand, you must submit a proof of education authenticated by a public authority and a criminal record issued and authenticated by a public authority [2]. Both documents require authentication under the Hague Apostille Convention because New Zealand is a signatory to that convention [2]. In New Zealand, the competent authority for apostilles is listed at http://www.dia.govt.nz/apostille [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Korean Immigration Apostille Convention Competent Authorities List",
+    "page": 28
+   },
+   {
+    "n": 2,
+    "title": "Visa guide: E-2-1 Foreign Language Instructor (General)",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "f7c8d2a3a1f9",
+  "type": "multi_hop",
+  "question": "How does the nationality condition differ between the F-4-11 and F-4-13 overseas Korean categories, and what stay history in Korea does F-4-13 require?",
+  "reference": "F-4-11 is for a person who was previously Korean and has acquired the nationality of a country other than the countries notified by the Minister of Justice (its embassy eligibility line simply says a person who was Korean and has acquired foreign nationality). F-4-13 is for an overseas Korean with the foreign nationality of a country notified by the Minister of Justice, and it requires a history of staying in Korea for more than 6 months as a holder of one of these visas: Korean Arts and Culture (D-1), Long-term News Coverage (D-5), Religious Worker (D-6), Intra-Company Transferee (D-7), Corporate/Foreign Investor (D-8), International Trade (D-9), Professor (E-1), Foreign Language Instructor (E-2), Researcher (E-3), Technology Instructor/Technician (E-4), Professional (E-5), Artist/Athlete (E-6) or Foreign National of Special Ability (E-7).",
+  "answer": "The F-4-11 visa is for an overseas Korean who has acquired nationality of a country other than those notified by the Minister of Justice of ROK [1]. The F-4-13 visa is for an overseas Korean with foreign nationality from a country notified by the Minister of Justice of ROK who has a history of staying in ROK for more than 6 months as a holder of specific D or E visas [2]. The stay history required for the F-4-13 visa is having stayed in ROK for more than 6 months as a visa holder of one of the following types: Korean Arts and Culture (D-1), Long-term News Coverage (D-5), Religious Worker (D-6), Intra-Company Transferee (D-7), Corporate/Foreign Investor (D-8), International Trade (D-9), Professor (E-1), Foreign Language Instructor (E-2), Researcher (E-3), Technology Instructor/Technician (E-4), Professional (E-5), Artist/Athlete (E-6), or Foreign National of Special Ability (E-7) [2].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: F-4-11 Overseas Korean",
+    "page": 0
+   },
+   {
+    "n": 2,
+    "title": "Visa guide: F-4-13 Former D or E visa holder",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "e26c966fa28f",
+  "type": "lookup",
+  "question": "When a marriage immigrant invites a parent on an F-1-5 visa to help with child-raising, which documents does the inviter have to prepare?",
+  "reference": "The inviter prepares: a copy of ID, an Invitation Letter, a Letter of Guarantee (guarantee period: 3 years from entry date), a Pledge for Prevention of Illegal Stay or Employment, and proof of residence (lease agreement, etc.). (Proof of family relation in Korea and in the home country are listed separately.)",
+  "answer": "When applying to provide child-raising support, the inviter must prepare a copy of ID, an Invitation Letter, a Letter of Guarantee (guarantee period: 3 years from entry date), a Pledge for Prevention of Illegal Stay or Employment, and proof of residence such as a lease agreement [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: F-1-5 결혼이민자본국가족",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "f415f16dc88c",
+  "type": "multi_hop",
+  "question": "If a D-4-1 applicant who finished school in Ukraine is required to have the diploma notarized, which forms of notarization does the D-4-1 guide accept, and which Ukrainian authorities are designated to issue apostilles?",
+  "reference": "The D-4-1 guide accepts (a) documents proving the degree/credential certified with an Apostille, or (b) documents confirmed by a Korean consul stationed in the country where the school is located or by a consul of that country stationed in the ROK (option (c), the Chinese verification report, applies only to China). Ukraine's designated apostille authorities are the Ministry of Education and Science of Ukraine, the Ministry of Foreign Affairs of Ukraine and the Ministry of Justice of Ukraine.",
+  "answer": "For D-4-1 applicants who finished school in Ukraine and require diploma notarization, the guide accepts documents proving a degree certified with an Apostille [1]. The designated Ukrainian authorities to issue apostilles are the Ministry of Education and Science of Ukraine for documents issued by relevant educational authorities [5], the Ministry of Foreign Affairs of Ukraine for all other documents [5], and the Ministry of Justice of Ukraine for documents issued by judicial authorities and courts [4].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: D-4-1 Korean Language Trainee",
+    "page": 0
+   },
+   {
+    "n": 4,
+    "title": "Korean Immigration Apostille Convention Competent Authorities List",
+    "page": 46
+   },
+   {
+    "n": 5,
+    "title": "Korean Immigration Apostille Convention Competent Authorities List",
+    "page": 4
+   }
+  ]
+ },
+ {
+  "gid": "6bfc2c17fd59",
+  "type": "table",
+  "question": "Under the April 2022 re-entry permit announcement, nationals of which 'Exempted Countries' do not need a re-entry permit, and until when can they re-enter?",
+  "reference": "13 countries: Republic of Suriname, Netherlands, Norway, Denmark, Germany, Luxembourg, Belgium, Sweden, Switzerland, Liechtenstein, France, Finland, and Chile (listed as \"Chile (D-7, D-8, D-9)\"). Their nationals may re-enter within their authorized period of stay.",
+  "answer": "Nationals from the following 13 Exempted Countries do not need a re-entry permit: Republic of Suriname, Netherlands, Norway, Denmark, Germany, Luxembourg, Belgium, Sweden, Switzerland, Liechtenstein, France, Finland, and Chile (D-7, D-8, D-9) [1, 3, 4]. They are allowed re-entry within the authorized period of stay [1, 3, 4].",
+  "cited_passages": []
+ },
+ {
+  "gid": "815ea398d9d1",
+  "type": "lookup",
+  "question": "What documents does an executive, senior manager or specialist dispatched to a Korean branch need for a D-7-1 intra-company transferee Confirmation of Visa Issuance (Case 1)?",
+  "reference": "(1) Application form for Confirmation of Visa Issuance (Form No. 21), a copy of passport and a standard photo; (2) a Statement of Invitation; (3) a document demonstrating that you are a highly required specialist (i.e. resume, certificate of employment history); (4) proof of your current employment status from your company; (5) a dispatch order from your organization; (6) a document relevant to the establishment of the Korean branch (a copy of the permission for the establishment of a Korean branch or a copy of an Acceptance of Declaration); (7) a document demonstrating that the Korean branch or liaison office is operated properly (a record of the inflow of funds or capital to the Korean branch or liaison office; for a newly-established company, a business management outline; a Certificate of Tax Payment, etc.).",
+  "answer": "The required documents for an executive, senior manager, or specialist dispatched to a Korean branch (Case 1) are: ① Application form for Confirmation of Visa Issuance (Form No. 21), a copy of passport, a photo in a standard format [1] ② A Statement of Invitation [1] ③ A document demonstrating you are a highly required specialist (i.e. resume, a certificate of employment history) [1] ④ A proof of an applicant's current employment status from an applicant's company [1] ⑤ A dispatch order from an applicant's organization [1] ⑥ A document relevant to the establishment of a Korean branch - A copy of a permission for the establishment of a Korean branch or a copy of an Acceptance of Declaration [1] ⑦ A document demonstrating that a Korean branch or a liaison office is operated properly - A record of the inflow of funds or capital to a Korean branch or liaison office in ROK; in case of a newly-established company, a business management outline is required to submit; and a Certificate of Tax Payment, etc [1] If a representative is hired, he/she must submit a Power of Attorney from an applicant, his/her employment certificate and A copy of ID Card [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: D-7-1 Intra-Company Transferee (Foreign Company)",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "446b17f29b1b",
+  "type": "lookup",
+  "question": "Which occupations qualify an overseas Korean for the F-4-18 visa category?",
+  "reference": "F-4-18 covers an overseas Korean with the foreign nationality of a country notified by the Minister of Justice who is: an executive or staff member of a multinational corporation; an executive or reporter at a news agency; a lawyer; an accountant; a doctor; a first-level artist authorized by a respective government (level equivalent to university professor) or a second-level artist authorized by a respective government (level equivalent to associate professor); an industrial R&D researcher; an agricultural technician with skills of intermediate level or higher; or an advanced technician with skills in shipbuilding or civil aviation.",
+  "answer": "An overseas Korean with a foreign nationality of a country notified by the Minister of Justice of ROK qualifies if they are an executive or staff member of a multinational corporation, an executive or reporter at news agency, a lawyer, accountant, doctor, first-level artist authorized by a respective government (level equivalent to university professor) or second-level artist authorized by a respective government (level equivalent to associate professor), an industrial R&D researcher, agricultural technician with skills of intermediate-level or higher, or an advanced technician with skills in shipbuilding or civil aviation [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: F-4-18 Multinational Company",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "3b3601b0a452",
+  "type": "lookup",
+  "question": "For the E-4 visa through Confirmation of Visa Issuance under Case 2, the applicant can submit a service transaction contract. What does the guide mean by a 'contractual service'?",
+  "reference": "A contract between a resident and a foreign professional worker in fields including corporate management, financial consultation, payment guarantee, technology and database system support, all of which are recognized as highly required exchange for business under Article 6(2) of the Act for the Coordination of International Tax Affairs.",
+  "answer": "A contractual service refers to a contract between a resident and a foreign professional worker on various fields including corporate management, financial consultation, payment guarantee, technology and database system support, all of which are recognized as highly required exchange for business in accordance with Article 6(2) of the Act for the Coordination of International Tax Affairs [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: E-4 Technical Instructor / Technician",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "ffd9616c4042",
+  "type": "no_answer",
+  "question": "How many employees per year can a Korean company bring to its head office on D-7-2 intra-company transfers?",
+  "reference": "Not in the corpus. The D-7-2 guide describes who is eligible (a person who has worked at least 1 year at an overseas corporation or branch of a public organization or listed company and is dispatched to the head office in Korea) and the required documents, but sets no annual quota or limit on the number of transferees.",
+  "answer": "The provided passage does not state how many employees per year a Korean company can bring to its head office on D-7-2 intra-company transfers.",
+  "cited_passages": []
+ },
+ {
+  "gid": "e3d0120a2c37",
+  "type": "paraphrase",
+  "question": "i finished a vocational high school in china and cant get the CHSI verification report for my diploma. how do i get my education confirmed for the D-4-1 korean language visa?",
+  "reference": "For vocational high school graduates for whom a Verification/Credentials Report is not available, the D-4-1 guide gives two routes: (i) if the diploma was issued by the school, it needs confirmation by the Provincial Office of Education (or Municipal Bureau of Education) and by a Korean consul stationed in China; (ii) if the diploma was issued by the Provincial Office of Education (or Municipal Bureau of Education), it needs confirmation by a Korean consul stationed in China.",
+  "answer": "For a diploma issued by a relevant school, confirmation by the Provincial Office of Education (or Municipal Bureau of Education) and a Korean consul stationed in China is necessary [1]. Alternatively, for a diploma issued by the Provincial Office of Education (or Municipal Bureau of Education), confirmation by a Korean consul stationed in China is necessary to review the highest degree or level of education [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: D-4-1 Korean Language Trainee",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "a29836d9fc06",
+  "type": "no_answer",
+  "question": "What period of stay is granted on a D-2-8 visiting student visa?",
+  "reference": "Not in the corpus. The D-2-8 (visiting student) guide page has only an overview, which repeats the D-2-7 text about enrolling in a master's degree course; it gives no documents, visa validity or period of stay.",
+  "answer": "The period of stay granted on a D-2-8 visiting student visa is not stated in passage [1]. Passage [1] only describes eligible applicants and their activities, not the duration of stay.",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: D-2-8 방문학생",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "3db74752622a",
+  "type": "no_answer",
+  "question": "Was the visa fee waiver for group tourists extended again into 2017?",
+  "reference": "Not in the corpus. The latest document on it, the December 21, 2015 press release, extends the group-tourist visa fee waiver only to the end of 2016; nothing in the corpus mentions a 2017 extension.",
+  "answer": "Yes, the Ministry of Justice agreed to extend the visa fee waiver policy for group tourists to the end of 2016 [1]. The policy was extended through to the end of next year (referring to 2016) by reflecting the opinions of the tourism industry and relevant authorities [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "(Press Release) Visa Fee Waiver Policy for Group Tourists during the“2016 Visit Korea Year”",
+    "page": 1
+   }
+  ]
+ },
+ {
+  "gid": "ee581bd9ad8c",
+  "type": "table",
+  "question": "Under the (temporarily suspended) visa-free programme for Jeju group transfer passengers, a Chinese tour group enters Korea at Gimhae International Airport. From which airports may they depart, and which travel regions may they visit?",
+  "reference": "Airports of departure: Gimhae, Incheon, Gimpo and Jeju International Airports. Travel regions: Busan, Daegu, Ulsan, Gyeongsang-do and the Seoul Capital Area.",
+  "answer": "For Jeju group transfer passengers entering at Gimhae International Airport, they may depart from Gimhae, Incheon, Gimpo, Jeju, or Yangyang International Airports [1]. They may visit Busan, Daegu, Ulsan, Gyeongsang-do, Seoul Capital Area, or Gangwon-do as designated travel regions [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: B-1 Visa Exempted",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "d71c48f795f2",
+  "type": "multi_hop",
+  "question": "A P-3 level officer is joining the Green Climate Fund secretariat, an inter-governmental organization in which Korea is involved, and applies at a Korean embassy. Does he meet the A-1 Embassy Case 3 limitation for such organizations, and if not, which A-2 embassy case covers officials like him?",
+  "reference": "He does not qualify for A-1: under A-1 Embassy Case 3 (officials of an inter-governmental organization in which Korea is involved) eligibility is limited to the Director of the International Vaccine Institute, the Secretary General of the Green Climate Fund and secretariat workers whose position is equivalent to P-5 or higher in the UN position category. A P-3 officer therefore falls under A-2 Embassy Case 3: officials or conference attendees of an inter-governmental organization in which the Republic of Korea is involved who are not qualified for A-1 diplomatic visas (and their immediate family).",
+  "answer": "He does not meet the A-1 Embassy Case 3 limitation because that category is limited to the Director of the International Vaccine Institute, the Secretary General of Green Climate Fund, and secretariat workers whose position is equivalent to P-5 or higher defined in the UN position category approved by the government of ROK [1]. He is covered by A-2 Embassy Case 3, which is for officials or conference attendees of an Inter-governmental organization in which the Republic of Korea is involved, but who are not qualified for A-1 diplomatic visas [2].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: A-1 Diplomat",
+    "page": 0
+   },
+   {
+    "n": 2,
+    "title": "Visa guide: A-2 Foreign Government Official",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "88b67df2a98c",
+  "type": "table",
+  "question": "For the F-5-11 special talent visa at an embassy, whose recommendation letter is needed in each field: science, education, business management, and culture and sports?",
+  "reference": "Science: a recommendation letter from the Minister of Science, ICT and Future Planning (the same item also mentions a letter from the Minister of Education for education). Education: the Minister of Education. Business management: the head of the Korea Chamber of Commerce & Industry, the Korea Trade Investment Promotion Agency, or the Federation of Korean Industry (a multinational manager or executive of a world Top 500 company must also submit a proof of employment or a certificate of career experience). Culture and sports: the Minister of Culture, Sports and Tourism.",
+  "answer": "For the science field, a recommendation letter from the Minister of Science, ICT and Future Planning is needed [1]. For the education field, a recommendation letter from the Minister of Education is needed [1]. For business management, a recommendation letter from the head of the Korea Chamber of Commerce & Industry, the Korea Trade Investment Promotion Agency, or the Federation of Korean Industry is needed [1]. For the culture and sports area, a recommendation letter from the Minister of Culture, Sports and Tourism is needed [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: F-5-11 Special talent",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "24ca9126548c",
+  "type": "multi_hop",
+  "question": "Which countries benefited both from the 2015 visa fee waiver for group tourists and from the December 2018 expansion of 10-year multiple-entry C-3 visas for New Southern Policy countries?",
+  "reference": "Vietnam, the Philippines, Indonesia and Cambodia. The 2015 waiver covered group tourists from China and four Southeast Asian countries (Vietnam, Philippines, Indonesia and Cambodia); the 2018 measure covers nationals of Myanmar, Cambodia, Sri Lanka, Indonesia, Laos, Nepal, Pakistan, the Philippines, Vietnam, India and Bangladesh who need a visa. China appears only in the first list; Myanmar, Sri Lanka, Laos, Nepal, Pakistan, India and Bangladesh only in the second.",
+  "answer": "The countries that benefited from both the 2015 visa fee waiver for group tourists and the December 2018 expansion of 10-year multiple-entry C-3 visas for New Southern Policy countries are Vietnam, Philippines, Indonesia, and Cambodia [1, 3, 5].",
+  "cited_passages": []
+ },
+ {
+  "gid": "053fd4fd7507",
+  "type": "lookup",
+  "question": "What documents does a household assistant of a big foreign investor need for an F-1-22 visa at a Korean embassy?",
+  "reference": "(1) Visa Application Form (Form No. 17), passport, a photo in a standard format, fee; (2) a Foreign Investment Notification form (a certified copy of unabridged Corporate Register or a copy of Business Registration Certificate) or a copy of Certificate of FDI Company Registration (D-8-2 and D-8-4 holders add a business venture or prospective venture confirmation; D-8-4 holders add documents proving industrial property rights or technology rights); (3) the employer's proof of employment (certificate of identification); (4) a document proving the employer's income (receipt for earned income tax withholding, certificate of income amount, payslip, copy of bankbook), with income three times more than the previous year's GNI announced by the Bank of Korea; (5) the household assistant's employment contract; (6) a letter of guarantee; (7) a document proving the household employee's level of education; (8) a document proving the household assistant has been hired by the employer for at least one year (e.g. employment contract, payslip, copy of bankbook).",
+  "answer": "For an F-1-22 visa at a Korean embassy, a household assistant of a big foreign investor must submit the following documents: Visa Application Form (Form No. 17), passport, a photo in a standard format, fee; a Foreign Investment Notification form (a certified copy of unabridged Corporate Register or a copy of Business Registration Certificate) or a copy of Certificate of FDI Company Registration; an employer's proof of employment (i.e. certificate of identification); a document proving the income status of the employer; Employment contract of household assistant; A letter of guarantee; and a document proving a level of education of the household employee [1]. Additional documents required include: a receipt for earned income tax withholding, certificate of income amount, payslip, or a copy of an applicant's bankbook to prove the employer's income status [1]; and a document proving that the household assistant has been hired by the employer for at least one year [1]. The head of Korean diplomatic missions abroad may request additional documents depending on the condition of the country of residence/jurisdiction if deemed necessary for visa evaluation [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: F-1-22 Household assistant of big investor",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "e37f0dc257aa",
+  "type": "no_answer",
+  "question": "How many years of experience must a ship-building supervisor have to get a D-9-3 visa?",
+  "reference": "Not in the corpus. The D-9-3 guide covers a person dispatched to a Korean company by an orderer or a professional service company designated by the orderer to supervise ship building or industrial facilities manufacture, and lists a trade contract, dispatch order, the inviting company's business registration or corporate register and a certificate of annual tax payment; it states no experience requirement.",
+  "answer": "I could not find this in the visa.go.kr documents I have. Please check the Korea Visa Portal or ask the Korean embassy or consulate that handles your application.",
+  "cited_passages": []
+ },
+ {
+  "gid": "aa4a3f8338a9",
+  "type": "lookup",
+  "question": "What documents does an individual foreign businessman need for a D-9-4 visa at a Korean embassy?",
+  "reference": "(1) Visa Application Form (Form No. 17), passport, standard photo, fee; (2) a copy of the Business Registration Certificate, a copy of the business license (not required by all) and a copy of the Certificate of FDI Company Registration (holders only); (3) documents (original and photocopy) of the joint venture contract (not required by all), including details on gross capital, equity and profit sharing allocation method; (4) documents on the business fund (certificate of wire transfer, certificate of foreign currency purchase, customs declaration); (5) a detailed statement of business fund expenditure (receipt of purchased goods, office interior costs, domestic bank statement); (6) documents proving the sales record (trade (import and export) permit, value-added tax or final tax return, etc.), only for those who did sales activities on a general business visitor visa such as C-3-4 before applying; (7) documents confirming the existence of the company (office rental contract, photos of the workplace, offices and signs); (8) a pledge to hire Koreans (if applicable).",
+  "answer": "An applicant for a D-9-4 visa at a Korean embassy must provide the following documents: 1. Visa Application Form (Form No. 17), passport, a photo in a standard format, and fee [1]. 2. A copy of Business Registration Certificate, a copy of business license (not required by all), and a copy of Certificate of FDI Company Registration (holders only) [1]. 3. Documents (both original and photocopy) of joint venture contract (not required by all), which should include details on the gross capital, equity, and profit sharing allocation method [1]. 4. Documents on business fund, including a certificate of wire transfer, certificate of foreign currency purchase, and customs declaration [1]. 5. Detailed statement of business fund expenditure, including receipt of purchased goods, office interior's costs, and domestic bank statement [1]. 6. Any documents proving the sales record, such as trade (import and export) permit or value-added tax or final tax return (limited to those who have engaged in sales activities with a general business visitor visa such as C-3-4 prior to applying for the D-9 visa) [1]. 7. Documents confirming the existence of your company, such as office rental contract, photographic documents of workplace, offices, and signs [1]. 8. Pledge to hire Korean (if applicable) [1]. The head of Korean diplomatic missions abroad may request additional documents depending on the condition of the country of residence/jurisdiction if it is deemed necessary for visa evaluation [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: D-9-4 Individual Foreign Business Man",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "4d51e5e6434b",
+  "type": "paraphrase",
+  "question": "my husband is coming to korea to teach english on an E-2 visa. can i apply for my F-3 dependent visa online as an e-visa, or how do i have to apply?",
+  "reference": "No. The F-3-1 e-visa is only for a spouse or minor child of Professor (E-1), Researcher (E-3), Technical Instructor/Technician (E-4), Professional (E-5) or Foreign National of Special Ability (E-7) visa applicants, so an E-2 teacher's spouse cannot use it. As the spouse of a Foreign Language Instructor (E-2), you can apply at a Korean embassy (Embassy Case 1) or through Confirmation of Visa Issuance, both of which list E-2 holders' spouses and unmarried minor children as eligible.",
+  "answer": "You cannot apply for an F-3 dependent visa online as an e-visa because the provided passages do not state that the F-3 visa is available via e-visa application [1]. The passage indicates that you are eligible to apply if your husband holds a Professional (E-2) visa, but it does not specify the application method or confirm e-visa eligibility for this route [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: F-3-1 Dependent Family",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "d324e09f5661",
+  "type": "no_answer",
+  "question": "What minimum coverage amount must the international student insurance have for a D-4-7 foreign language trainee visa?",
+  "reference": "Not in the corpus. The D-4-7 guide only requires a certificate of an international student insurance policy or National Health Insurance for elementary, middle/junior high and high school students (graduates-to-be excluded) and says the insurance period must be longer than the length of stay in Korea; no coverage amount is given.",
+  "answer": "The passages state that an applicant must submit a certificate of an international student insurance policy or National Health Insurance for elementary, middle/junior high, or high school students, but they do not specify a minimum coverage amount [1]. The figure in the form asked is not stated.",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: D-4-7 Foreign Language Trainee",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "c9864a1bb7d1",
+  "type": "no_answer",
+  "question": "What Korean language test score do I need for an E-9 non-professional employment visa?",
+  "reference": "Not in the corpus. The E-9 guides only say the applicant must meet the employment requirements of the Act on Foreign Workers' Employment and list the Confirmation of Visa Issuance documents; no Korean language test or score is mentioned (TOPIK appears only on the D-3 and F-6-1 pages).",
+  "answer": "I could not find this in the visa.go.kr documents I have. Please check the Korea Visa Portal or ask the Korean embassy or consulate that handles your application.",
+  "cited_passages": []
+ },
+ {
+  "gid": "ed5275203059",
+  "type": "lookup",
+  "question": "How large must the technology agreement between a foreign company and a Korean company be for the foreign company's production employees to qualify as D-3-12 industrial trainees?",
+  "reference": "The foreign company must have signed a technical license agreement or technology partnership agreement worth US $100,000 or more with a Korean company.",
+  "answer": "The technology agreement between the foreign company and the Korean company must be worth US $100,000 or more for production employees to qualify as D-3-12 industrial trainees [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: D-3-12 Industrial Trainee (Technology)",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "c7e78d564bdf",
+  "type": "no_answer",
+  "question": "How many years of experience must a ship-building supervisor have to get a D-9-3 visa?",
+  "reference": "Not in the corpus. The D-9-3 guide covers a person dispatched to a Korean company by an orderer or a professional service company designated by the orderer to supervise ship building or industrial facilities manufacture, and lists a trade contract, dispatch order, the inviting company's business registration or corporate register and a certificate of annual tax payment; it states no experience requirement.",
+  "answer": "The provided passage does not state how many years of experience a ship-building supervisor must have to get a D-9-3 visa. [1]",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: D-9-3 Technician (Ship Building)",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "174e13421279",
+  "type": "paraphrase",
+  "question": "im chinese and my cousin who lives in korea is getting married there next spring. what visa do i get to go to the wedding and how long can i stay?",
+  "reference": "The C-3-1 Short-Term General visa, Embassy Case 1, which covers a family visitor for a wedding, funeral, nursing, etc. (and short-term visits on invitation by relatives residing in Korea). Besides the visa application form (Form No. 17), passport, photo and fee you submit a document (or an invitation letter) demonstrating the purpose of entry. You can apply for a single-entry visa valid for 3 months, with a stay of up to 90 days, or a double-entry visa valid for 6 months, with stays of up to 30 days.",
+  "answer": "For a Chinese citizen attending a wedding in Korea, you are eligible for a C-3-1 Short-Term General visa under Embassy visa application Case 1, item 3 (family visitor for wedding) [1]. You can apply for a single-entry visa valid for 3 months or a double-entry visa valid for 6 months [1]. The period of stay will be granted for up to 90 days for the single-entry visa or 30 days for the double-entry visa [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: C-3-1 Short-Term General",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "bf0b16693182",
+  "type": "paraphrase",
+  "question": "my mom is korean but we can't prove she has custody of me. what can we hand in instead for my F-2-2 visa at the embassy?",
+  "reference": "Under F-2-2 Embassy Case 1 (foreign minor child of a Korean parent), if custodianship cannot be proven you submit an agreement signed by a person with parental rights or by a patron who has the same nationality as the child. If the child has no person with parental rights or patron, you submit official documents or authenticated certificates proving that there is no such person.",
+  "answer": "If you cannot prove a custodianship over the child, you have to submit an agreement signed by a person with parental rights or by a patron who have the same nationality as the child [1]. If the child does not have the person with parental rights or the patron, you have to submit official documents or authenticated certificates proving that you do not have the person with parental rights/the patron [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: F-2-2 Underage children of Korean National",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "de6d7be06ad2",
+  "type": "no_answer",
+  "question": "Am I allowed to work part-time while I'm in Korea on a G-1-10 medical treatment visa?",
+  "reference": "Not in the corpus. The G-1-10 guide covers who is eligible (patients staying 91 days or more for treatment or recuperation, and accompanying family/caregivers), the documents, and the visa validity and stay, but says nothing about permission to work.",
+  "answer": "No, the provided passage does not state whether you are allowed to work part-time while in Korea on a G-1-10 medical treatment visa.[1]",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: G-1-10 Treatment and Recuperation",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "2c6029364ace",
+  "type": "lookup",
+  "question": "A foreigner bought a condominium in a designated investment facility in Korea and completed the ownership registration. If he wants to visit Korea often without alien registration, what route does the C-3-1 guide offer, and with what visa validity and period of stay?",
+  "reference": "C-3-1 through Confirmation of Visa Issuance (CCVI Case 1), for a foreign investor (or an executive or stockholder of a corporation) who has invested a substantial amount of capital in the investment facilities and wishes to travel frequently to Korea without alien registration, together with accompanying family (parents, spouse, children, parents-in-law). It is a multiple-entry visa valid for 3 years, with stays of up to 90 days.",
+  "answer": "The C-3-1 guide offers the Visa Issuance Confirmation (CCVI) application route for this case. For an investor who has completed ownership registration, the visa validity is 3 years [1]. The period of stay granted for this visa is up to 90 days [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: C-3-1 Short-Term General",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "6d381bf01934",
+  "type": "multi_hop",
+  "question": "Compared with an E-6-1 artist who will perform under the Performance Act, which extra documents does an E-6-2 hotel or adult-entertainment performer need for Confirmation of Visa Issuance?",
+  "reference": "Both submit the application form, passport copy, photo, a copy of the Business Registration Certificate, a copy of the employment contract, a performance recommendation letter from the Korea Media Rating Board and an outline (E-6-1: outline of performance; E-6-2: outline for entertainment activities). The E-6-2 performer must additionally submit a certificate of qualification or a certificate of employment history, and a letter of guarantee. Also, the E-6-1 guide exempts the artist from the Korea Media Rating Board letter if the performance is not recommended, while E-6-2 lists the letter without that exemption.",
+  "answer": "An E-6-2 hotel or adult-entertainment performer needs an extra certificate of qualification or a certificate of employment history and a letter of guarantee compared to an E-6-1 artist [2]. An E-6-1 artist does not require these two documents, which are listed only for the E-6-2 visa [2].",
+  "cited_passages": [
+   {
+    "n": 2,
+    "title": "Visa guide: E-6-2 Hotel and Adult Entertainment",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "76288a4aa75f",
+  "type": "paraphrase",
+  "question": "my grandma is chinese and 60 years old. can she get a multiple entry tourist visa for korea just because of her age? how long could she stay each trip?",
+  "reference": "Yes. Under C-3-9 Ordinary Tourist, Embassy Case 3, 'a person aged less than 17 or more than 55' is one of the listed categories under the multiple-entry visa (valid for 5 years) heading. Each stay is granted for up to 90 days. Besides the application form, passport, photo and fee she must submit two different documents proving her identity and financial ability to support herself during the stay.",
+  "answer": "I could not find this in the visa.go.kr documents I have. Please check the Korea Visa Portal or ask the Korean embassy or consulate that handles your application.",
+  "cited_passages": []
+ },
+ {
+  "gid": "f76276d8efd9",
+  "type": "lookup",
+  "question": "For the C-4 short-term employee visa at an embassy under Case 1 (employment recommendation from a minister), in which fields must the applicant be going to work at a Korean company?",
+  "reference": "e-business (i.e. information technology, e-commerce), biotechnology, nanotechnology, advanced materials industry (metal, ceramics, and chemistry), transportation machinery, digital electronics, environment·energy, or technology management; the applicant must also have received an employment recommendation from the minister of the respective department.",
+  "answer": "For the C-4 short-term employee visa under Case 1, the applicant must be going to work in one of the following fields: e-business (i.e., information technology, e-commerce), biotechnology, nanotechnology, advanced materials industry (metal, ceramics, and chemistry), transportation machinery, digital electronics, environment·energy, or technology management [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: C-4 Short-Term Employee",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "e56d3818e976",
+  "type": "multi_hop",
+  "question": "Which countries benefited both from the 2015 visa fee waiver for group tourists and from the December 2018 expansion of 10-year multiple-entry C-3 visas for New Southern Policy countries?",
+  "reference": "Vietnam, the Philippines, Indonesia and Cambodia. The 2015 waiver covered group tourists from China and four Southeast Asian countries (Vietnam, Philippines, Indonesia and Cambodia); the 2018 measure covers nationals of Myanmar, Cambodia, Sri Lanka, Indonesia, Laos, Nepal, Pakistan, the Philippines, Vietnam, India and Bangladesh who need a visa. China appears only in the first list; Myanmar, Sri Lanka, Laos, Nepal, Pakistan, India and Bangladesh only in the second.",
+  "answer": "The countries that benefited from both the 2015 visa fee waiver for group tourists and the December 2018 expansion of 10-year multiple-entry C-3 visas are Vietnam, Indonesia, and the Philippines [1][2]. The 2015 fee waiver policy applied to group tourists from China, Vietnam, Indonesia, the Philippines, and Cambodia [3], while the 2018 expansion granted 10-year multiple entry visas specifically to professionals in countries including Vietnam, the Philippines, and Indonesia [1][2].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Expansion of multiple entry visa issuance",
+    "page": 1
+   },
+   {
+    "n": 2,
+    "title": "Expansion of multiple entry visa issuance",
+    "page": 2
+   },
+   {
+    "n": 3,
+    "title": "(Press Release) Visa Fee Waiver Policy for Group Tourists during the“2016 Visit Korea Year”",
+    "page": 1
+   }
+  ]
+ },
+ {
+  "gid": "87185be9b46c",
+  "type": "lookup",
+  "question": "When a marriage immigrant invites a parent on an F-1-5 visa to help with child-raising, which documents does the inviter have to prepare?",
+  "reference": "The inviter prepares: a copy of ID, an Invitation Letter, a Letter of Guarantee (guarantee period: 3 years from entry date), a Pledge for Prevention of Illegal Stay or Employment, and proof of residence (lease agreement, etc.). (Proof of family relation in Korea and in the home country are listed separately.)",
+  "answer": "The inviter must prepare a copy of ID, an Invitation Letter, a Letter of Guarantee (guarantee period: 3 years from entry date), a Pledge for Prevention of Illegal Stay or Employment, and proof of residence (lease agreement, etc) [1]. Additionally, the inviter must provide the following proof of family relation in Korea: Inviter’s Basic Certificate, Family Relation Certificate, Marriage Relation Certificate, copy of Resident Registration, and a Family Relation Certificate under the name of the inviter’s child (if the inviter is pregnant, a Pregnancy Certificate or maternity note) [1]. If the inviter has two or more children, a Family Relation Certificate must be provided for each child [1]. For inviters with school-age children, a Certificate of Enrollment of the child is also required [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: F-1-5 결혼이민자본국가족",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "eaedca2a832c",
+  "type": "multi_hop",
+  "question": "A Cambodian woman living in Cambodia is applying at the Korean embassy for a C-4 visa to work as a language instructor at an English camp in Korea. Does she have to submit a tuberculosis test certificate?",
+  "reference": "No. The TB certificate is required when nationals of high TB-burden countries (Cambodia is on the list of 18) who live in one of those countries apply at a diplomatic mission for a long-term visa, i.e. a stay period of 91 days or longer. The C-4 English-camp instructor visa (Embassy Case 3) is for teaching for less than 90 days and its period of stay is granted for up to 90 days, so it is not a long-term visa and the TB certificate rule does not apply.",
+  "answer": "She is required to submit a TB test certificate because she is a national of a high TB-burden country (Cambodia) applying for a long-term visa (stay period of 91 days or longer) at a diplomatic mission [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Requirement for Tuberculosis (TB) Test Certificate Submission",
+    "page": 1
+   }
+  ]
+ },
+ {
+  "gid": "5c79f237603b",
+  "type": "multi_hop",
+  "question": "Which countries benefited both from the 2015 visa fee waiver for group tourists and from the December 2018 expansion of 10-year multiple-entry C-3 visas for New Southern Policy countries?",
+  "reference": "Vietnam, the Philippines, Indonesia and Cambodia. The 2015 waiver covered group tourists from China and four Southeast Asian countries (Vietnam, Philippines, Indonesia and Cambodia); the 2018 measure covers nationals of Myanmar, Cambodia, Sri Lanka, Indonesia, Laos, Nepal, Pakistan, the Philippines, Vietnam, India and Bangladesh who need a visa. China appears only in the first list; Myanmar, Sri Lanka, Laos, Nepal, Pakistan, India and Bangladesh only in the second.",
+  "answer": "The 2015 visa fee waiver for group tourists applied to China, Vietnam, Indonesia, the Philippines, and Cambodia [3]. The December 2018 expansion of 10-year multiple-entry C-3 visas applies to nationals from Myanmar, Cambodia, Sri Lanka, Indonesia, Laos, Nepal, Pakistan, the Philippines, Vietnam, India, and Bangladesh [2]. Therefore, the countries that benefited from both measures are Cambodia, Indonesia, the Philippines, and Vietnam.",
+  "cited_passages": [
+   {
+    "n": 2,
+    "title": "Expansion of multiple entry visa issuance",
+    "page": 2
+   },
+   {
+    "n": 3,
+    "title": "(Press Release) Visa Fee Waiver Policy for Group Tourists during the“2016 Visit Korea Year”",
+    "page": 1
+   }
+  ]
+ },
+ {
+  "gid": "70ed28d179bf",
+  "type": "paraphrase",
+  "question": "what happens if i put fake info or fake documents in my korean visa application?",
+  "reference": "According to the notice on the visa application form, providing false information or documents leads to revocation of the visa and permission to stay, and may result in criminal punishments and an entry ban to the Republic of Korea.",
+  "answer": "Providing false information or documents leads to revocation of a visa and permission to stay, and may result in criminal punishments and an entry ban to the Republic of Korea [1, 2, 4]. Your application can be refused, and you can be penalized according to the relevant Act [3, 5, 6]. Even if you are issued a Visa and subsequently admitted to the Republic of Korea, proving false or misleading information could be grounds for deportation according to the Article 46 of the immigration Act [3, 5, 6].",
+  "cited_passages": []
+ },
+ {
+  "gid": "4f0ef0868b03",
+  "type": "table",
+  "question": "On the Application for Certificate of Visa Eligibility (the Confirmation of Visa Issuance form), which purposes of visit can be ticked?",
+  "reference": "Tourism/Transit; Meeting, Conference; Medical Tourism; Business Trip; Study/Training; Work; Trade/Investment/Intra-Corporate Transferee; Diplomatic/Official; Visiting Family/Relatives/Friends; Marriage Migrant; and Other (with details).",
+  "answer": "The purposes of visit that can be ticked on the Application for Certificate of Visa Eligibility are: - 관광/통과 Tourism/Transit [ ] - 행사참석/Meeting, Conference [ ] - 의료관광 Medical Tourism [ ] - 단기상용 Business Trip [ ] - 유학/연수 Study/Training [ ] - 취업활동 Work [ ] - 무역/투자/주재 Trade/Investment/Intra￾Corporate Transferee [ ] - 가족 또는 친지방문 Visiting Family/ Relatives/Friends [ ] - 결혼이민 Marriage Migrant [ ] - 외교/공무 Diplomatic/Official [ ] - 기타 Other [ ] [1]",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "(NEW) APPLICATION FOR CERTIFICATE OF VISA ELIGIBILITY",
+    "page": 3
+   }
+  ]
+ },
+ {
+  "gid": "a6de4d24df6b",
+  "type": "no_answer",
+  "question": "How long does the OASIS programme that D-10-2 startup visa applicants can take part in last?",
+  "reference": "Not in the corpus. The D-10-2 guide only says applicants can participate in the OASIS programs and that respective candidates submit an OASIS program completion certificate or participation confirmation letter; the D-8-4 guide says the completion certificate is issued by the head of the Global Investment Center designated by the Minister of Justice. The programme's length is not stated.",
+  "answer": "The D-10-2 visa allows applicants to participate in OASIS programs, but the passages do not state how long these programs last. [1] The duration of stay granted for the visa itself is up to 6 months initially, but this refers to the period of stay rather than the length of the OASIS program. [1]",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: D-10-2 Business Startup",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "2b74b729d3c1",
+  "type": "no_answer",
+  "question": "What period of stay is granted on a D-2-8 visiting student visa?",
+  "reference": "Not in the corpus. The D-2-8 (visiting student) guide page has only an overview, which repeats the D-2-7 text about enrolling in a master's degree course; it gives no documents, visa validity or period of stay.",
+  "answer": "I could not find this in the visa.go.kr documents I have. Please check the Korea Visa Portal or ask the Korean embassy or consulate that handles your application.",
+  "cited_passages": []
+ },
+ {
+  "gid": "931e706fa0aa",
+  "type": "lookup",
+  "question": "What documents does an executive, senior manager or specialist dispatched to a Korean branch need for a D-7-1 intra-company transferee Confirmation of Visa Issuance (Case 1)?",
+  "reference": "(1) Application form for Confirmation of Visa Issuance (Form No. 21), a copy of passport and a standard photo; (2) a Statement of Invitation; (3) a document demonstrating that you are a highly required specialist (i.e. resume, certificate of employment history); (4) proof of your current employment status from your company; (5) a dispatch order from your organization; (6) a document relevant to the establishment of the Korean branch (a copy of the permission for the establishment of a Korean branch or a copy of an Acceptance of Declaration); (7) a document demonstrating that the Korean branch or liaison office is operated properly (a record of the inflow of funds or capital to the Korean branch or liaison office; for a newly-established company, a business management outline; a Certificate of Tax Payment, etc.).",
+  "answer": "An executive, senior manager, or specialist dispatched to a Korean branch needs the following documents for a D-7-1 intra-company transferee Confirmation of Visa Issuance (Case 1): [1] ① Application form for Confirmation of Visa Issuance (Form No. 21), a copy of passport, and a photo in a standard format; [1] ② A Statement of Invitation; [1] ③ A document demonstrating you are a highly required specialist (i.e., resume, a certificate of employment history); [1] ④ A proof of an applicant's current employment status from an applicant's company; [1] ⑤ A dispatch order from an applicant's organization; [1] ⑥ A document relevant to the establishment of a Korean branch, which includes a copy of a permission for the establishment of a Korean branch or a copy of an Acceptance of Declaration; [1] ⑦ A document demonstrating that a Korean branch or a liaison office is operated properly; [1] ⑧ A record of the inflow of funds or capital to a Korean branch or liaison office in ROK; [1] In case of a newly-established company, a business management outline is required; [1] A Certificate of Tax Payment, etc.; [1] If a representative is hired, he/she must submit a Power of Attorney from an applicant, his/her employment certificate, and a copy of ID Card; [1] The head of Immigration Office may request for additional documents if it is deemed necessary to review the purpose of entry, validity of an invitation, and qualification of an inviting organization or an invitee. [1]",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: D-7-1 Intra-Company Transferee (Foreign Company)",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "606385129d1a",
+  "type": "multi_hop",
+  "question": "When the Ministry of Justice first announced the visa fee exemption for group tourists after the 2015 MERS outbreak, until when was it supposed to last, and what end date does the later December 2015 press release give for that original waiver?",
+  "reference": "The July 1, 2015 announcement exempted group tourists from China and other countries from visa application fees for three months, from July 6 to September 30. The December 21, 2015 press release describes the original waiver for group tourists from the five countries as effective from July 6, 2015 to Dec. 31, 2015.",
+  "answer": "The Ministry of Justice first implemented the visa fee waiver policy for group tourists from five countries from July 6, 2015 to Dec. 31, 2015 [1]. The December 2015 press release states that the Ministry extended the current visa fee waiver policy for group tourists to the end of 2016 [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "(Press Release) Visa Fee Waiver Policy for Group Tourists during the“2016 Visit Korea Year”",
+    "page": 1
+   }
+  ]
+ },
+ {
+  "gid": "e603b57c8efb",
+  "type": "lookup",
+  "question": "Who qualifies for the F-4-20 overseas Korean category?",
+  "reference": "An overseas Korean with the foreign nationality of a country notified by the Minister of Justice who is currently a member of the National Assembly, or who has worked for 5 years or more at a government office/enterprise.",
+  "answer": "To qualify for the F-4-20 overseas Korean category, an applicant must be an overseas Korean with a foreign nationality from a country notified by the Minister of Justice of ROK [1]. The applicant must currently be a member of the National Assembly or have worked for five years or more at a government office or enterprise [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: F-4-20 Government Employee",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "58e45edacb25",
+  "type": "table",
+  "question": "Under Table 1 of the Regulation on Management of Group e-Visa Application Agency, what number or rate of illegal stayers leads to cancellation of an agency's designation, and which violations does the table list in the 'Violation of Article 4, etc.' column beside the Cancellation of Designation row?",
+  "reference": "Cancellation of Designation applies at 11 or more illegal stayers, or a rate of illegal stay of 3% or more. The violations listed beside it are: demanding an unreasonably high fee for acting as a visa application agency; submitting a false document or reporting false information even when it could have been known to be false; occurring absconder incident deliberately or in collusion; lending its name to a non-designated travel agency; having no record of tourist attractions for more than 1 year, or where operation of business is restricted due to membership withdrawal, closure of business, designation revocation, etc.; where the agency had received suspension of agency operation for 6 months in the last 3 months and was found in violation subject to suspension again; making applications for a foreigner who are not eligible for a group e-Visa; and other cases where the degree of violation of obligations set forth in the Regulation is significant. (In the table this violation cell runs on into the Suspension (6 months) row, i.e. it is the most serious tier of violations.)",
+  "answer": "Under Table 1 of the Regulation on Management of Group e-Visa Application Agency, a number of illegal stayers of 11 or more and a rate of illegal stay of 3% or more lead to the cancellation of an agency's designation [1]. The violations listed in the 'Violation of Article 4, etc.' column beside this row include demanding an unreasonably high fee for acting as a visa application agency, submitting a false document or reporting false information even when it could have been known to be false, occurring an absconder incident deliberately or in collusion, lending its name to a non-designated travel agency, having no record of tourist attractions for more than 1 year or where operation is restricted due to membership withdrawal, closure of business, or designation revocation, receiving a suspension of agency operation for 6 months in the last 3 months and being found in violation subject to suspension again, making applications for foreigners not eligible for a group e-Visa, and other cases where the degree of violation is significant [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Regulation on Management of Group e-Visa Application Agency",
+    "page": 12
+   }
+  ]
+ },
+ {
+  "gid": "64e1bc216529",
+  "type": "multi_hop",
+  "question": "How does the Seoul Immigration Office notify a group e-visa application agency of an administrative sanction, and what does the notification state?",
+  "reference": "Once the sanction is concluded, the head of Seoul Immigration Office sends the Notification of Administrative Sanctions (attached Table 2) to the agency by electronic mail, fax, or posting it on the Visa Portal. The notification gives the name of agency, business license number, type of sanction, commencement date (period) and reason(s) for the administrative sanction, states that the sanction is imposed in accordance with Article 6 of the Regulation, and names the executing authority as Seoul Immigration Office.",
+  "answer": "The Seoul Immigration Office notifies a group e-Visa application agency of an administrative sanction by sending the Notification of Administrative Sanctions (Table 2) via electronic mail, fax, or posting it on the Visa Portal [1]. The notification states the name of the agency, business license number, type of sanction, commencement date and period, reasons for the sanction, and serves to inform the imposition of the administrative sanction in accordance with Article 6 [4].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Regulation on Management of Group e-Visa Application Agency",
+    "page": 8
+   },
+   {
+    "n": 4,
+    "title": "Regulation on Management of Group e-Visa Application Agency",
+    "page": 14
+   }
+  ]
+ },
+ {
+  "gid": "a9980e3e3091",
+  "type": "lookup",
+  "question": "In the Korea Visa Portal e-form, what information do you have to fill in under the 'Working' section?",
+  "reference": "(1) Select your occupation; (2) enter the name of your company/organization/school; (3) enter your position/course; (4) enter the address of your company/organization/school; (5) enter the contact number of the company/organization/school.",
+  "answer": "Under the 'Working' section of the Korea Visa Portal e-form, you must select your occupation and then provide specific employment details. You need to enter the name of your company, organization, or school; your position or course; the address of that company, organization, or school; and its contact number [4]. The available options for current personal circumstances include Entrepreneur, Self-Employed, Employed, Civil Servant, Student, Retired, Unemployed, and Other [3]. If you select 'Other', you must provide more details in the given space [5].",
+  "cited_passages": [
+   {
+    "n": 3,
+    "title": "KOREA VISA PORTAL",
+    "page": 3
+   },
+   {
+    "n": 4,
+    "title": "User Manual for Electronic Form (for Visal Portal Users)",
+    "page": 12
+   },
+   {
+    "n": 5,
+    "title": "KOREA VISA PORTAL",
+    "page": 1
+   }
+  ]
+ },
+ {
+  "gid": "ad5348d9a895",
+  "type": "multi_hop",
+  "question": "How does the nationality condition differ between the F-4-11 and F-4-13 overseas Korean categories, and what stay history in Korea does F-4-13 require?",
+  "reference": "F-4-11 is for a person who was previously Korean and has acquired the nationality of a country other than the countries notified by the Minister of Justice (its embassy eligibility line simply says a person who was Korean and has acquired foreign nationality). F-4-13 is for an overseas Korean with the foreign nationality of a country notified by the Minister of Justice, and it requires a history of staying in Korea for more than 6 months as a holder of one of these visas: Korean Arts and Culture (D-1), Long-term News Coverage (D-5), Religious Worker (D-6), Intra-Company Transferee (D-7), Corporate/Foreign Investor (D-8), International Trade (D-9), Professor (E-1), Foreign Language Instructor (E-2), Researcher (E-3), Technology Instructor/Technician (E-4), Professional (E-5), Artist/Athlete (E-6) or Foreign National of Special Ability (E-7).",
+  "answer": "The F-4-13 category requires the applicant to be an overseas Korean with a foreign nationality of a country notified by the Minister of Justice of ROK who has a history of staying in ROK for more than 6 months as a holder of specific visa types [1]. The F-4-11 category applies to a person who was previously Korean and has acquired the nationality of a country other than those notified by the Minister of Justice of ROK [2]. The stay history required for F-4-13 is staying in ROK for more than 6 months as a holder of specific visa types, whereas the F-4-11 category does not specify a stay history requirement in the provided text.",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: F-4-13 Former D or E visa holder",
+    "page": 0
+   },
+   {
+    "n": 2,
+    "title": "Visa guide: F-4-11 Overseas Korean",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "5ee617274fa7",
+  "type": "lookup",
+  "question": "For the C-4 short-term employee visa at an embassy under Case 1 (employment recommendation from a minister), in which fields must the applicant be going to work at a Korean company?",
+  "reference": "e-business (i.e. information technology, e-commerce), biotechnology, nanotechnology, advanced materials industry (metal, ceramics, and chemistry), transportation machinery, digital electronics, environment·energy, or technology management; the applicant must also have received an employment recommendation from the minister of the respective department.",
+  "answer": "The applicant must plan to work at a domestic company in a field of e-business (i.e. information technology, e-commerce), biotechnology, nanotechnology, advanced materials industry (metal, ceramics, and chemistry), transportation machinery, digital electronics, environment·energy, or technology management [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: C-4 Short-Term Employee",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "23da35b6d370",
+  "type": "table",
+  "question": "On the Application for Certificate of Visa Eligibility (the Confirmation of Visa Issuance form), which purposes of visit can be ticked?",
+  "reference": "Tourism/Transit; Meeting, Conference; Medical Tourism; Business Trip; Study/Training; Work; Trade/Investment/Intra-Corporate Transferee; Diplomatic/Official; Visiting Family/Relatives/Friends; Marriage Migrant; and Other (with details).",
+  "answer": "On the Application for Certificate of Visa Eligibility form, the following purposes of visit can be selected: Tourism/Transit, Meeting, Conference, Medical Tourism, Business Trip, Study/Training, Work, Trade/Investment/Intra-Corporate Transferee, Visiting Family/Relatives/Friends, Marriage Migrant, Diplomatic/Official, and Other [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "(NEW) APPLICATION FOR CERTIFICATE OF VISA ELIGIBILITY",
+    "page": 3
+   }
+  ]
+ },
+ {
+  "gid": "196299c6412e",
+  "type": "no_answer",
+  "question": "How many employees per year can a Korean company bring to its head office on D-7-2 intra-company transfers?",
+  "reference": "Not in the corpus. The D-7-2 guide describes who is eligible (a person who has worked at least 1 year at an overseas corporation or branch of a public organization or listed company and is dispatched to the head office in Korea) and the required documents, but sets no annual quota or limit on the number of transferees.",
+  "answer": "I could not find this in the visa.go.kr documents I have. Please check the Korea Visa Portal or ask the Korean embassy or consulate that handles your application.",
+  "cited_passages": []
+ },
+ {
+  "gid": "e3c7db715097",
+  "type": "lookup",
+  "question": "What documents does an individual foreign businessman need for a D-9-4 visa at a Korean embassy?",
+  "reference": "(1) Visa Application Form (Form No. 17), passport, standard photo, fee; (2) a copy of the Business Registration Certificate, a copy of the business license (not required by all) and a copy of the Certificate of FDI Company Registration (holders only); (3) documents (original and photocopy) of the joint venture contract (not required by all), including details on gross capital, equity and profit sharing allocation method; (4) documents on the business fund (certificate of wire transfer, certificate of foreign currency purchase, customs declaration); (5) a detailed statement of business fund expenditure (receipt of purchased goods, office interior costs, domestic bank statement); (6) documents proving the sales record (trade (import and export) permit, value-added tax or final tax return, etc.), only for those who did sales activities on a general business visitor visa such as C-3-4 before applying; (7) documents confirming the existence of the company (office rental contract, photos of the workplace, offices and signs); (8) a pledge to hire Koreans (if applicable).",
+  "answer": "For an individual foreign businessman applying for a D-9-4 visa at a Korean embassy, the required documents are: 1. Visa Application Form (Form No. 17), passport, a photo in a standard format, and fee [1]. 2. A copy of Business Registration Certificate, a copy of business license (not required by all), and a copy of Certificate of FDI Company Registration (holders only) [1]. 3. Documents (both original and photocopy) of joint venture contract (not required by all) [1]. 4. Documents on business fund including a certificate of wire transfer, certificate of foreign currency purchase, and customs declaration [1]. Detailed statement of business fund expenditure including receipt of purchased goods, office interior's costs, and domestic bank statement [1]. Any documents proving the sales record such as Trade(import and export) permit, value-added tax or final tax return, etc. [1]. 7. Documents confirming the existence of your company including Office rental contract, photographic documents of workplace, offices, and signs [1]. Pledge to hire Korean(if applicable) [1]. The specific investment amount required (300 million KRW or 200 million KRW for hiring Korean workers) determines eligibility but is not a document itself [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: D-9-4 Individual Foreign Business Man",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "6d2884bf082f",
+  "type": "no_answer",
+  "question": "Do I need a TEFL or TESOL certificate to get the E-2-1 English teaching visa?",
+  "reference": "Not in the corpus. The E-2-1 guide asks for an authenticated degree/diploma, an authenticated nationwide criminal record, a Self-Assessment Report on Health, an employment contract and documents on the institute, plus other evaluation documents; it does not mention TEFL, TESOL or any teaching certificate.",
+  "answer": "The provided passage does not state whether a TEFL or TESOL certificate is required for the E-2-1 visa. The required documents listed are an authenticated proof of education (such as a degree or diploma), a criminal record, a self-assessment report on health, an employment contract, and other necessary evaluation documents [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: E-2-1 Foreign Language Instructor (General)",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "a71127d9758e",
+  "type": "table",
+  "question": "Which division issued the December 2015 press release on the visa fee waiver for group tourists during the 2016 Visit Korea Year, and who are the contact persons listed with their phone numbers?",
+  "reference": "Visa & Residence Division. Director: Jeon Dal-soo, 02) 2110-4055; Deputy Director (PIC): Lee Moon-han, 02) 2110-4065; Office of Spokesperson: 02) 2110-3717. (Dated Dec. 21, 2015 (Mon.), 1 page, without pictures.)",
+  "answer": "The press release regarding the visa fee waiver for group tourists during the \"2016 Visit Korea Year\" was issued by the Visa & Residence Division of the Ministry of Justice [1]. The contact persons listed are Director Jeon Dal-soo with phone number 02) 2110-4055 and Deputy Director Lee Moon-han with phone number 02) 2110-4065 [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "(Press Release) Visa Fee Waiver Policy for Group Tourists during the“2016 Visit Korea Year”",
+    "page": 1
+   }
+  ]
+ },
+ {
+  "gid": "7b21a5965718",
+  "type": "multi_hop",
+  "question": "I'm a Swiss citizen registered as a foreign resident in Korea. What re-entry period does the April 2022 re-entry permit announcement give specifically for nationals of the exempted countries such as Switzerland, and do I need a visa to re-enter?",
+  "reference": "Switzerland is one of the 13 Exempted Countries in the April 2022 announcement; nationals of those countries are exempted from the re-entry permit for re-entry within their authorized period of stay (the general rule for registered foreigners is re-entry within 1 year from the date of departure). The visa-free entry guide lists Switzerland among the countries with agreements on exemption of re-entry permit holders: citizens of those countries who have completed alien registration are allowed to enter Korea without a visa.",
+  "answer": "Nationals from exempted countries, such as Switzerland, are allowed re-entry within the authorized period of stay [1, 3, 4]. For registered foreign residents, re-entry is allowed within 1 year from the date of departure, or 2 years for permanent residents, without obtaining a Re-entry Permit in advance [1, 2]. If you are a citizen of Switzerland and have completed alien registration, you are allowed to enter Korea without a visa [5, 6].",
+  "cited_passages": []
+ },
+ {
+  "gid": "f7fd13f41a9e",
+  "type": "table",
+  "question": "For an F-6-1 spouse visa at an embassy, which documents does the Korean inviter submit to prove earned income, and what can be used instead if those are too hard to get?",
+  "reference": "Along with the general Amount of Income Certificate (issued by the National Tax Services) and Credit Information Report, earned income is proved with: an Invoice of Withholding Tax (issued by the place of employment); a Certificate of Employment (if currently employed); a Certificate of Career (if employed in the past); and a copy of Business Registration Certificate (if you run the company). If proving income with these is too difficult, a copy of account bank statement, pay check, confirmation of health insurance qualification gain/loss, etc. can be submitted instead.",
+  "answer": "To prove earned income, the inviter must submit an Income Certificate issued by the National Tax Services, and optionally an Invoice of Withholding Tax, a Certificate of Employment (if currently employed), a Certificate of Career (if previously employed), or a copy of a Business Registration Certificate (if running a company) [1]. If it is too difficult to prove income through these documents, the applicant may submit a copy of an account bank statement, a pay check, confirmation of health insurance qualification gain/loss, and other similar documents [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: F-6-1 Spouse of a Korean National",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "b6fd07479b2a",
+  "type": "multi_hop",
+  "question": "I'm the foreign mother of a child born during my marriage to a Korean man, I have custody, and I'll raise the child in Korea. If I apply for the F-6-2 visa and my child applies for the F-2-2 visa (Case 2) at the embassy, what visa validity and period of stay does each of us get?",
+  "reference": "Mother (F-6-2 child raising): a multiple-entry visa valid for 5 years, with a period of stay of up to 90 days. Child (F-2-2 Embassy Case 2, child born from a marriage between a foreigner and a Korean): a single-entry visa valid for 3 months, with a period of stay of up to 90 days.",
+  "answer": "For the F-6-2 visa, you can apply for a multiple-entry visa valid for 5 years, and periods of stay will be granted for up to 90 days [1]. For the F-2-2 visa (Case 2), you can apply for a single-entry visa valid for 3 months, and periods of stay will be granted for up to 90 days [2].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: F-6-2 Child Raising",
+    "page": 0
+   },
+   {
+    "n": 2,
+    "title": "Visa guide: F-2-2 Underage children of Korean National",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "17f195ef119b",
+  "type": "no_answer",
+  "question": "How recent must the health check-up results be for an F-2-3 spouse of a permanent resident visa?",
+  "reference": "Not in the corpus. The F-2-3 guide (Embassy Case 1) requires health check-up results of the married couple issued by a medical institution equivalent to a hospital under the Medical Service Act or the Local Health Act (a foreign spouse may submit similar documents from their own country), but gives no validity period or issue-date limit. (The one-year validity in the TB notice is for the TB Certificate of Health required from high TB-burden nationals, a different document.)",
+  "answer": "I could not find this in the visa.go.kr documents I have. Please check the Korea Visa Portal or ask the Korean embassy or consulate that handles your application.",
+  "cited_passages": []
+ },
+ {
+  "gid": "7ca6647fba47",
+  "type": "multi_hop",
+  "question": "I was divorced before marrying my husband, who is a permanent resident (F-5) of Korea. For my F-2-3 visa at an embassy, what do I have to state about my earlier marriage on the marriage statement, and what does the F-2-3 guide ask me to submit about it?",
+  "reference": "On the Marriage Statement (Personal Details Form for F-2-3 Visa) you answer 'Yes' to having been married before and give, for each previous marriage, the name of the previous spouse, date of birth, nationality and marriage period (and, if you have children from previous marriages, their name, date of birth, nationality and the person charged with custody). The F-2-3 guide (Embassy Case 1) requires documents proving a dissolution of marriage if the applicant was married before, i.e. a Divorce Certificate.",
+  "answer": "On the Marriage Statement, you must indicate if you have ever been married to a person other than your current spouse and provide details about your previous marriages [1]. You must also state if you have children from your previous marriages and provide details about those children [1]. The F-2-3 guide requires you to submit any documents proving a dissolution of marriage if you were married before, such as a Divorce Certificate [2].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Marriage Statement for F-2-3 Visa",
+    "page": 2
+   },
+   {
+    "n": 2,
+    "title": "Visa guide: F-2-3 Spouse of permanent resident",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "b458915d2e2d",
+  "type": "no_answer",
+  "question": "What is the minimum amount I have to invest to get a D-8-2 business venture visa?",
+  "reference": "Not in the corpus. The D-8-2 guide asks for a business registration certificate or corporate register, a Business Venture Confirmation or Prospective Business Venture Confirmation, and proof of intellectual property rights or equivalent skills, but states no investment amount. (Investment amounts in the corpus belong to other visas, e.g. at least 100 million KRW for D-8-1 and 300 million KRW for D-9-4.)",
+  "answer": "I could not find this in the visa.go.kr documents I have. Please check the Korea Visa Portal or ask the Korean embassy or consulate that handles your application.",
+  "cited_passages": []
+ },
+ {
+  "gid": "4e63f331a41d",
+  "type": "lookup",
+  "question": "When a marriage immigrant invites a parent on an F-1-5 visa to help with child-raising, which documents does the inviter have to prepare?",
+  "reference": "The inviter prepares: a copy of ID, an Invitation Letter, a Letter of Guarantee (guarantee period: 3 years from entry date), a Pledge for Prevention of Illegal Stay or Employment, and proof of residence (lease agreement, etc.). (Proof of family relation in Korea and in the home country are listed separately.)",
+  "answer": "The inviter must prepare a copy of ID, an Invitation Letter, a Letter of Guarantee (guarantee period: 3 years from entry date), a Pledge for Prevention of Illegal Stay or Employment, and proof of residence (lease agreement, etc) [1]. Additionally, the inviter must provide the inviter’s Basic Certificate, Family Relation Certificate, Marriage Relation Certificate, copy of Resident Registration, and a Family Relation Certificate under the name of the inviter’s child (or a Pregnancy Certificate or maternity note if the inviter is pregnant) [1]. If the inviter has two or more children, a Family Relation Certificate must be provided for each child [1]. For inviters with school-age children, a Certificate of Enrollment of the child is also required [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: F-1-5 결혼이민자본국가족",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "a3a10edf88f2",
+  "type": "lookup",
+  "question": "A foreigner bought a condominium in a designated investment facility in Korea and completed the ownership registration. If he wants to visit Korea often without alien registration, what route does the C-3-1 guide offer, and with what visa validity and period of stay?",
+  "reference": "C-3-1 through Confirmation of Visa Issuance (CCVI Case 1), for a foreign investor (or an executive or stockholder of a corporation) who has invested a substantial amount of capital in the investment facilities and wishes to travel frequently to Korea without alien registration, together with accompanying family (parents, spouse, children, parents-in-law). It is a multiple-entry visa valid for 3 years, with stays of up to 90 days.",
+  "answer": "The C-3-1 guide offers the Visa Issuance Confirmation (CCVI) application route for this case. You can apply for a multiple-entry visa valid for 3 years [1]. Periods of stay for this visa will be granted for up to 90 days [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: C-3-1 Short-Term General",
+    "page": 0
+   }
+  ]
+ }
+]

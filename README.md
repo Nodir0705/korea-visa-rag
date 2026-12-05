@@ -27,6 +27,8 @@ Measured on held-out questions that were written from the documents and committe
 
 | Question set | Model (GPU) | Main point | Fully right |
 |---|---|---:|---:|
+| Set 6: 103 questions, weighted towards multi-part and unanswerable | gemma4:12b (16 GB) | 92.2% | 82.5% |
+| | qwen3.5:4b (8 GB) | 91.3% | 71.8% |
 | Set 5: 98 questions, more multi-part and cross-document | gemma4:12b (16 GB) | 91.8% | 82.7% |
 | | qwen3.5:4b (8 GB) | 89.8% | 72.4% |
 | Set 4: 58 questions | gemma4:12b (16 GB) | 98.3% | 93.1% |

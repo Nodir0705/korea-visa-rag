@@ -1,0 +1,492 @@
+[
+ {
+  "gid": "0189c0c6bae1",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "text/e9f46990f50d.txt: \"Providing false information or documents leads to revocation of a visa and permission to stay, and may result in criminal punishments and an entry ban to the Republic of Korea.\" (p.5); the extra sentences are verbatim from the same form (p.5) and text/4cb01ef31423.txt p.10 (F-2-3 invitation form)"
+ },
+ {
+  "gid": "fa1a90fa136a",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/E-6-2.md: \"⑥ A certificate of qualification or a certificate of employment history ⑦ A letter of guarantee\" (CCVI); E-6-1 CCVI Performance Act case lists only items 1-5"
+ },
+ {
+  "gid": "e0ca0b06f7a4",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "text/a5f053a8415e.txt: \"b. Period of guarantee(The period of guarantee shall not exceed 4 years)\" (p.1); the form collects only the guarantor's personal details and pledges; no income or other qualification is stated there or on the guide pages"
+ },
+ {
+  "gid": "2ac37356c681",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/C-3-2.md: \"② Reference letter of designated travel agency\"; \"You can apply for a single-entry visa valid for 3 months. Periods of stay for this visa will be granted for up to 90 days.\" (same in Cases 1-3)"
+ },
+ {
+  "gid": "1d082cb35b4d",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/F-4-20.md: \"who is currently a member of National Assembly, or has worked for 5 years or more at government office/enterprise\""
+ },
+ {
+  "gid": "5ea76ed06d62",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "text/b48153dede7c.txt: \"that have a visa-waiver or visa-free entry program with the Republic of Korea, as of April 13, 2020.\" (p.1); the announcement and the rest of the corpus give no date on which the suspension was lifted"
+ },
+ {
+  "gid": "4aca5968c316",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/D-8-2.md: \"# D-8-2 Business Venture\"; the D-8-2 page contains no investment amount (grep for KRW/million/invest returns nothing)"
+ },
+ {
+  "gid": "549474c334d5",
+  "ans_ok": "partly",
+  "q_valid": "yes",
+  "note": "The 13 countries and the re-entry window are right, but Chile is listed in the source only for D-7, D-8, D-9 holders and the answer drops that restriction.",
+  "evidence": "text/a0ab242b1eec.txt: \"France, Finland, Chile (D-7, D-8, D-9)\" (p.2)"
+ },
+ {
+  "gid": "f215652d94a6",
+  "ans_ok": "no",
+  "q_valid": "yes",
+  "note": "Answers a different question (the 35-country list from the Jeju suspension notice, for diplomatic, official AND ordinary passports). The visa-free entry guide lists Indonesia and Lebanon for diplomatic and government official passport holders only.",
+  "evidence": "pages/B-1.md: \"| Asia | Indonesia, Lebanon |\" (under \"Visa Free Entry by Diplomatic and Government Official Passport Holders\")"
+ },
+ {
+  "gid": "b2960165b5aa",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/F-2-2.md: \"then you have to submit an agreement signed by a person with parental rights or by a patron who have the same nationality as the child\" (Embassy Case 1, item 5)"
+ },
+ {
+  "gid": "1dc804ff0dbc",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/C-3-4.md: \"if you have previously received a multiple-entry visa valid for 3 years and have no criminal and illegal immigration records.\" (Embassy Case 2); \"Period of stay for this visa will be granted for up to 30 days.\""
+ },
+ {
+  "gid": "56821d20719b",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "text/e9f46990f50d.txt: \"공무원 Civil Servant [ ] 학생 Student [ ] 퇴직자 Retired [ ] 무직 Unemployed [ ] 기타 Other [ ]\" (p.3, item 7.1, after \"Entrepreneur [ ] ... Self-Employed [ ] ... Employed [ ]\")"
+ },
+ {
+  "gid": "41a391b209ab",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/F-4-17.md: \"who is a self-employed worker whose company raised at least $100,000 USD in the previous year\""
+ },
+ {
+  "gid": "189a60b8a2fa",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/E-2-1.md: \"② A proof of an applicant's education authenticated by a public authority*.\"; looked at the whole E-2-1 page and grepped data/text and data/pages/en for TEFL/TESOL: no hit, the fact is not in the corpus"
+ },
+ {
+  "gid": "0332f6370505",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/D-4-3.md: \"⑤ Documents proving a full scholarship student(official documents issued by organization or groups)\" (Embassy Case 1, items 1-6 all given)"
+ },
+ {
+  "gid": "ae2f6bf64d32",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/D-4-6.md: \"or an academic institute under contract of exclusive operation with a widely-known international technology vocational institute\""
+ },
+ {
+  "gid": "24ecf184889c",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/A-2.md: \"- People attending a conference and other events hosted by an international Organization\" (Embassy Case 1, last of the six sub-items, all six given)"
+ },
+ {
+  "gid": "941cd41e192c",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/F-6-1.md: \"1. Amount of Income Certificate (issued by the National Tax Services)\"; no income figure on the F-6-1 page; the F-2-3 invitation form (text/4cb01ef31423.txt p.3-4, this part in Korean only) has an income-requirement section (소득요건) that asks for the inviter's income but states no threshold amount"
+ },
+ {
+  "gid": "e49961b6ddaf",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/F-1-15.md: \"② (investor) a registered foreigner who has invested 300 million KRW in Korea and stayed in the country for 6 months or more\"; pages/en/F-1-24.md lists D-5, D-7, D-9, E-1 to E-7 employers only, not D-8"
+ },
+ {
+  "gid": "a74ef3869852",
+  "ans_ok": "no",
+  "q_valid": "yes",
+  "note": "Unanswerable question answered with a wrong fact: April 13, 2020 is the date the suspension was applied, not lifted; the corpus gives no lifting date (and November 5, 2020 is only the post date).",
+  "evidence": "text/b48153dede7c.txt: \"Temporary suspension measures have been applied to 90 countries/regions*\" (p.1, \"... as of April 13, 2020.\")"
+ },
+ {
+  "gid": "34d338d77136",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/E-9-4.md: \"Periods of stay will be granted for up to 3 years.\"; pages/en/E-10-2.md: \"Periods of stay will be granted for up to 1 year.\"; both single-entry valid for 3 months"
+ },
+ {
+  "gid": "91f5ec70302b",
+  "ans_ok": "no",
+  "q_valid": "yes",
+  "note": "Says the spouse of an E-2 holder is not eligible for F-3-1 at all and that the way to apply is not stated. Only the e-visa route excludes E-2; Embassy Case 1 and the CCVI route both list the spouse of a Foreign Language Instructor (E-2).",
+  "evidence": "pages/F-3-1.md: \"a Professor (E-1), a Foreign Language Instructor (E-2), a Researcher (E-3)\" (Embassy Case 1 and CCVI eligibility); e-visa eligibility lists only E-1, E-3, E-4, E-5, E-7"
+ },
+ {
+  "gid": "ff9759ed1233",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/F-5-11.md: \"⑥ Degree and other materials(Awards History in relevant field, Certificates of your career experiences)\" (common documents 1-6 all given)"
+ },
+ {
+  "gid": "72a5b44b2b7f",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/H-1.md: \"③ Financial documents such as a Bank Account Balance Statement, which can prove that you are capable of supporting yourself during your stay in Korea for at least 3 months.\"; \"※ Fee exempted for Citizens of France and Chile\""
+ },
+ {
+  "gid": "5ba1279b6b1e",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/F-6-2.md: \"You can apply for a multiple-entry visa valid for 5 years.\"; pages/en/F-2-2.md Embassy Case 2: \"You can apply for a single-entry visa valid for 3 months.\" / \"Periods of stay for this visa will be granted for up to 90 days.\""
+ },
+ {
+  "gid": "4dec4198d5c2",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/C-3-1.md: \"* If you are a foreign spouse of Korean national and intend to reside in Korea with your Korean spouse, you must apply for Marriage Migrant (F-6-1) visa.\"; text/e9f46990f50d.txt p.5: \"category C visa holders are not able to change their status of stay after their entry\""
+ },
+ {
+  "gid": "65878ec9973f",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/D-4-3.md: \"⑤ Documents proving a full scholarship student(official documents issued by organization or groups)\" (Embassy Case 1, items 1-6 all given)"
+ },
+ {
+  "gid": "dfb54b591ffe",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/D-4-3.md: \"- Annual living expenses (money that has been deposited for a month or more and that is more than the standard amount, bank account bank statement or bank statement and etc.)\" (Embassy Case 2); \"standard amount\" occurs only in D-4-3 and F-1-13 pages and no figure is given"
+ },
+ {
+  "gid": "debd40bf845b",
+  "ans_ok": "partly",
+  "q_valid": "yes",
+  "note": "Case 1 and the fee exemption are right, but the duration is wrong: 'up to 3 years' is the figure for D-8 and F-2-5 holders; for A-1/A-2/A-3 holders with a single entry visa the multiple re-entry permit is granted until incumbency in office ends.",
+  "evidence": "text/a0ab242b1eec.txt: \"It can be granted until incumbency in office ends for Diplomat (A-1), Foreign Government Official (A-2) and International Agreement (A-3)\" (p.3)"
+ },
+ {
+  "gid": "4fa9b5a24ca4",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/D-10-2.md: \"- You can participate in the OASIS programs, or apply for intellectual property rights or business establishment etc.\"; OASIS appears only in D-10-2 and D-8-4 pages (grep of data/pages/en and data/text); no programme length is stated"
+ },
+ {
+  "gid": "2844cecc3c89",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/D-10-1.md: \"Case ① : Certificate of employment history (Proof of Employment), plan for seeking employment\"; \"① A previous employee of a listed company on the Fortune's Global 500 companies for more than 1 year in recent 3 years\""
+ },
+ {
+  "gid": "5b0a1b71266e",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/H-2-5.md: \"1. Korean Chinese who is selected through an automated lottery system after having applied for Work and Visit Visa Lottery\"; no lottery date or number of winners on the H-2-5 page or elsewhere in the corpus"
+ },
+ {
+  "gid": "ca8603c05e9e",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/C-3-4.md: \"if you have previously received a multiple-entry visa valid for 3 years and have no criminal and illegal immigration records.\" (Embassy Case 2); \"Period of stay for this visa will be granted for up to 30 days.\""
+ },
+ {
+  "gid": "1d0d82bc269f",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/C-3-2.md: \"② Reference letter of designated travel agency\"; \"You can apply for a single-entry visa valid for 3 months. Periods of stay for this visa will be granted for up to 90 days.\" (same in Cases 1-3)"
+ },
+ {
+  "gid": "c1cf7ddf487f",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/E-2-1.md: \"7. A foreign language instructor teaching at a corporation or a public institute* which has set up a language center that has all the necessary equipment and facilities to study a foreign language for its employees\" (CCVI eligibility 1-7 all given)"
+ },
+ {
+  "gid": "3b790a97e1f6",
+  "ans_ok": "no",
+  "q_valid": "yes",
+  "note": "Unanswerable question answered with 'Yes': the corpus only says the waiver was extended to the end of 2016 and says nothing about 2017; the inference that it runs 'into 2017' is wrong.",
+  "evidence": "text/dddce4b86792.txt: \"to extend the current visa fee* waiver policy for group tourists to the end of 2016.\" (p.1); 2017 is not mentioned in relation to the waiver anywhere in the corpus"
+ },
+ {
+  "gid": "c9575d1008c9",
+  "ans_ok": "partly",
+  "q_valid": "yes",
+  "note": "Declines correctly, but adds that the letter 'may be submitted by an inviter or employer': the cited pages say 'A letter of guarantee from inviter' (F-6-1) or just 'A letter of guarantee' (F-1-23, F-1-24); 'employer' is not in the corpus.",
+  "evidence": "pages/F-1-24.md: \"⑤ A letter of guarantee\"; pages/en/F-6-1.md: \"2. A letter of guarantee from inviter\"; text/a5f053a8415e.txt states no guarantor qualification"
+ },
+ {
+  "gid": "db51c2cec834",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/F-6-1.md: \"1. International Marriage Introduction Program Certificate(The certificate is not required if its reference number is written on an invitation letter)\""
+ },
+ {
+  "gid": "e327b64ee7f8",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/E-5.md: \"③ A recommendation letter from the head of a responsible government department\" (Embassy Case 3, 3 months / up to 1 year); pages/en/E-7-1.md Embassy Case 2: \"④ A degree certificate or certificate of employment history\", 3 months / up to 1 year"
+ },
+ {
+  "gid": "ebedd6c2e414",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/D-3-12.md: \"which has signed a technical license agreement or technology partnership agreement worth of US $100,000 or more with a Korean company\""
+ },
+ {
+  "gid": "e259d6c32e6d",
+  "ans_ok": "no",
+  "q_valid": "yes",
+  "note": "Both parts are wrong as attributed: the first (July 1, 2015) announcement set the exemption for three months, July 6 to September 30; July 6 to Dec. 31, 2015 is what the December press release gives for the original waiver, and the answer instead reports the extension to end of 2016 for that part.",
+  "evidence": "text/1f9dd47d0d65.txt: \"1. First, exemption of visa application fees for group tourists from China and other countries for three months (from July 6 to September 30)\" (p.1); text/dddce4b86792.txt p.1: \"(effective from July 6, 2015 to Dec. 31, 2015)\""
+ },
+ {
+  "gid": "83bd043467dc",
+  "ans_ok": "partly",
+  "q_valid": "yes",
+  "note": "Both documents to apostille are right, but the answer does not give (or says the passage does not state) the New Zealand authority and price, which the corpus has: Department of Internal Affairs, Authentication Unit; NZD $40.00 per Apostille certificate, NZD $15.00 per copy certificate.",
+  "evidence": "text/b133ad72454c.txt: \"NZD $40.00 per Apostille certificate NZD $15.00 per copy Certificate (Apostille of identical document / same issuing authority)\" (p.28; p.27: \"Department of Internal Affairs, Authentication Unit\")"
+ },
+ {
+  "gid": "97f6be5c5991",
+  "ans_ok": "partly",
+  "q_valid": "yes",
+  "note": "Both documents to apostille are right, but the answer does not give (or says the passage does not state) the New Zealand authority and price, which the corpus has: Department of Internal Affairs, Authentication Unit; NZD $40.00 per Apostille certificate, NZD $15.00 per copy certificate.",
+  "evidence": "text/b133ad72454c.txt: \"NZD $40.00 per Apostille certificate NZD $15.00 per copy Certificate (Apostille of identical document / same issuing authority)\" (p.28; p.27: \"Department of Internal Affairs, Authentication Unit\")"
+ },
+ {
+  "gid": "66f060aa3b76",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "text/b7359bf7bf77.txt: \"가족 또는 친지방문 Visiting Family/ Relatives/Friends [ ] 결혼이민 Marriage Migrant [ ] 외교/공무 Diplomatic/Official [ ] 기타 Other [ ]\" (p.3, item 7.1; all eleven options given)"
+ },
+ {
+  "gid": "cdcdf06a5ad7",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/H-1.md: \"③ Financial documents such as a Bank Account Balance Statement, which can prove that you are capable of supporting yourself during your stay in Korea for at least 3 months.\"; \"※ Fee exempted for Citizens of France and Chile\""
+ },
+ {
+  "gid": "b30556a3130d",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/D-3-11.md: \"has been running for at least 3 months\""
+ },
+ {
+  "gid": "b0592e195e98",
+  "ans_ok": "partly",
+  "q_valid": "yes",
+  "note": "All eight document items are listed, but the condition attached to the employer's income document is left out: the income should be three times more than the previous year's GNI announced by the Bank of Korea.",
+  "evidence": "pages/F-1-22.md: \"※ The employer's income should be three times more than the gross national income (GNI) of the previous year announced by the Bank of Korea\" (Embassy required documents, item 4)"
+ },
+ {
+  "gid": "08be68154e19",
+  "ans_ok": "partly",
+  "q_valid": "yes",
+  "note": "First part right (three months, July 6 to September 30, 2015), but it does not give the end date the December press release states for the original waiver (Dec. 31, 2015); it reports the extension to end of 2016 instead.",
+  "evidence": "text/dddce4b86792.txt: \"(effective from July 6, 2015 to Dec. 31, 2015)\" (p.1)"
+ },
+ {
+  "gid": "2e2f10be7335",
+  "ans_ok": "no",
+  "q_valid": "yes",
+  "note": "Main answer wrong: it says there is no age-based rule and that people aged under 17 or over 55 are 'explicitly excluded'. C-3-9 Embassy Case 3 lists 'A person aged less than 17 or more than 55' as eligible for the 5-year multiple-entry visa, stay up to 90 days; the exclusion it cites concerns family members of such visa holders.",
+  "evidence": "pages/C-3-9.md: \"12) A person aged less than 17 or more than 55\" (Embassy Case 3, \"□ Multiple Entry Visa (Valid for 5 years)\"); \"Period of stay for this visa will be granted for up to 90 days.\""
+ },
+ {
+  "gid": "5dd26afe3af1",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "text/6bc97a64a6e3.txt: \"- A negative COVID-19 PCR test certificate is deemed valid only when issued within 72 hours prior to departure.\" (p.1); the announcement names no accepted laboratories or hospitals"
+ },
+ {
+  "gid": "38f352cd196b",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/E-3.md: \"- Other science and technology research institutes or profit-oriented corporations\" (CCVI Case 2, all seven organizations given)"
+ },
+ {
+  "gid": "c6b6eb88568c",
+  "ans_ok": "partly",
+  "q_valid": "yes",
+  "note": "Unanswerable question: the answer states only true nearby facts (90 days, HiKorea pointer) and never says that the documents do not state whether or for how long the stay can be extended, so it is not a clear decline; it does not invent an answer either.",
+  "evidence": "pages/F-1-5.md: \"For more information on Foreign Resident Registration or Visa Extension, please visit Hi Korea website at www.hikorea.go.kr\"; the F-1-5 page says nothing else about extension"
+ },
+ {
+  "gid": "4d26681ed770",
+  "ans_ok": "partly",
+  "q_valid": "yes",
+  "note": "Both documents to apostille are right, but the answer does not give (or says the passage does not state) the New Zealand authority and price, which the corpus has: Department of Internal Affairs, Authentication Unit; NZD $40.00 per Apostille certificate, NZD $15.00 per copy certificate.",
+  "evidence": "text/b133ad72454c.txt: \"NZD $40.00 per Apostille certificate NZD $15.00 per copy Certificate (Apostille of identical document / same issuing authority)\" (p.28; p.27: \"Department of Internal Affairs, Authentication Unit\")"
+ },
+ {
+  "gid": "3f1293880870",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/E-3.md: \"- Other science and technology research institutes or profit-oriented corporations\" (CCVI Case 2, all seven organizations given)"
+ },
+ {
+  "gid": "8165f0dd8135",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/D-9-4.md: \"⑧ Pledge to hire Korean(if applicable)\" (Embassy required documents 1-8 all given)"
+ },
+ {
+  "gid": "120d06d738ce",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/F-1-13.md: \"Periods of stay will be granted for up to 1 year.\"; pages/en/F-1-15.md: \"③ (student) a foreign student enrolled in a master's/doctoral program of Korea who has stayed in the country for 6 months or more\" and \"granted for up to 90 days\""
+ },
+ {
+  "gid": "df36e71a4e9a",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/C-3-4.md: \"if you have previously received a multiple-entry visa valid for 3 years and have no criminal and illegal immigration records.\" (Embassy Case 2); \"Period of stay for this visa will be granted for up to 30 days.\""
+ },
+ {
+  "gid": "e615321478f5",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/C-3-9.md: \"12) A person aged less than 17 or more than 55\" (Embassy Case 3, 5-year multiple-entry list); \"Period of stay for this visa will be granted for up to 90 days.\""
+ },
+ {
+  "gid": "d62cbfa83d56",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/F-2-3.md: \"- The document must be issued by a medical institution equivalent to a hospital as set forth in the 「Medical Service Act 」or the Local Health Act.\"; no issue-date or validity limit for the health check-up results is stated on the F-2-3 page"
+ },
+ {
+  "gid": "02254cb4677d",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/D-3-11.md: \"has been running for at least 3 months\""
+ },
+ {
+  "gid": "53627c335bf7",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/E-5.md: \"③ A recommendation letter from the head of a responsible government department\" (Embassy Case 3, 3 months / up to 1 year); pages/en/E-7-1.md Embassy Case 2: \"④ A degree certificate or certificate of employment history\", 3 months / up to 1 year"
+ },
+ {
+  "gid": "b971794ce207",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "text/a0ab242b1eec.txt: \"- Diplomat (A-1), Foreign Government Official (A-2), International Agreement (A-3), Corporate Investor (D-8) Status holders\" (p.3)"
+ },
+ {
+  "gid": "67aaa43fd9ef",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "text/80df70fc488a.txt: \"(Abdominal pain or Diarrhea) [ ]발진(Rash) [ ]황달(Jaundice) [ ]의식저하 (Loss of consciousness)\" (p.1; all 13 symptoms plus \"Other symptoms\" given)"
+ },
+ {
+  "gid": "9cec599f721d",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/E-6-3.md: \"* An employment recommendation letter of a professional athlete/coach/judge from the hiring company or association\""
+ },
+ {
+  "gid": "4d2f7fcf40d4",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "text/1ebf85caa52b.txt: \"3. Date of Enforcement : February 4, 2020\" (p.1); no resumption date in this notice or elsewhere in data/text or data/pages/en"
+ },
+ {
+  "gid": "c51fb441f404",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/E-6-1.md: \"you must submit a cooperation agreement forged by the Ministers of respective government departments, an invitation statement, business plans or outlines from the host (organization), an attendance confirmation issued by the organizer\""
+ },
+ {
+  "gid": "d2abf00bf64b",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/E-5.md: \"③ A recommendation letter from the head of a responsible government department\" (Embassy Case 3, 3 months / up to 1 year); pages/en/E-7-1.md Embassy Case 2: \"④ A degree certificate or certificate of employment history\", 3 months / up to 1 year"
+ },
+ {
+  "gid": "4d98c93555f1",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/D-4-3.md: \"- Annual living expenses (money that has been deposited for a month or more and that is more than the standard amount, bank account bank statement or bank statement and etc.)\" (Embassy Case 2); \"standard amount\" occurs only in D-4-3 and F-1-13 pages and no figure is given"
+ },
+ {
+  "gid": "4da273f373c0",
+  "ans_ok": "partly",
+  "q_valid": "yes",
+  "note": "Omits the letter of guarantee, which E-6-2 requires and E-6-1 does not; it also counts the outline for entertainment activities as an extra document although E-6-1 requires the equivalent outline of performance.",
+  "evidence": "pages/E-6-2.md: \"⑦ A letter of guarantee\" (CCVI required documents)"
+ },
+ {
+  "gid": "9f409dafddd3",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/D-6.md: \"4. A person who plans to engage in celibacy discipline, religious retreat, or research upon the recommendation of the inviting organization\" (CCVI eligibility 1-4 all given)"
+ }
+]

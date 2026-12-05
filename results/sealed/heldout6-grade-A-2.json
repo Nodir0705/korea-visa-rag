@@ -1,0 +1,499 @@
+[
+ {
+  "gid": "c2ecbf232e92",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/en/A-1.md Embassy Case 1: \"Head of State, Cabinet member, head of legislature (including both heads of houses in a country with a bicameral system), member of foreign delegation to attend a meeting hosted by the government of ROK\" / \"② A document demonstrating your current employment status and overseas assignment, or an official letter of cooperation written by the Minister of Foreign Affairs\""
+ },
+ {
+  "gid": "e5ccc5dbb1d9",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/en/H-2-5.md: \"Korean Chinese who is selected through an automated lottery system after having applied for Work and Visit Visa Lottery\"; no lottery dates or number selected."
+ },
+ {
+  "gid": "147407be9ada",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/en/D-2-6.md: only \"⑦ Documents proving that you have completed at least one semester\"; no grade or GPA requirement appears."
+ },
+ {
+  "gid": "762ea6f12691",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/en/F-1-13.md: \"elementary, middle/junior high, high school ... Periods of stay will be granted for up to 1 year.\"; pages/en/F-1-15.md: \"③ (student) a foreign student enrolled in a master's/doctoral program of Korea who has stayed in the country for 6 months or more\" / \"Periods of stay for this visa will be granted for up to 90 days.\""
+ },
+ {
+  "gid": "8d3409cef277",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/en/C-3-2.md Cases 1-3: \"② Reference letter of designated travel agency\" / \"You can apply for a single-entry visa valid for 3 months. Periods of stay for this visa will be granted for up to 90 days.\""
+ },
+ {
+  "gid": "9fea22fe7620",
+  "ans_ok": "no",
+  "q_valid": "yes",
+  "note": "Says the documents have no information on dependent visas for a D-8-2 applicant's family, but F-3-1 Embassy Case 3 covers exactly this (single-entry, 3 months, initial stay up to 1 year); only the husband's D-8-2 visa and stay are given correctly.",
+  "evidence": "pages/en/F-3-1.md Embassy Case 3: \"- Dependent family of a Business Venture (D-8-2) visa holder - Dependent family of a person who has obtained confirmation of a preparatory Business Venture (D-8-2) visa\" / \"single-entry visa valid for 3 months. Periods of stay for this visa will be granted initially for up to 1 year.\""
+ },
+ {
+  "gid": "da1b78e5e10a",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/en/G-1-10.md: read all sections (eligibility, documents, validity); no statement about part-time work or employment permission, so the fact is not there."
+ },
+ {
+  "gid": "0d0387a61f14",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/en/E-10-3.md has only the overview (\"a seafarer assistant ... cruise ship of 2,000 tons or heavier\"); no required-documents section exists."
+ },
+ {
+  "gid": "d0cbd1b27e99",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/en/E-6-1.md: \"you must submit a cooperation agreement forged by the Ministers of respective government departments, an invitation statement, business plans or outlines from the host (organization), an attendance confirmation issued by the organizer\""
+ },
+ {
+  "gid": "53de33b7ba85",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/en/E-10-2.md: \"single-entry visa valid for 3 months. Periods of stay will be granted for up to 1 year.\"; pages/en/E-9-4.md: \"single-entry visa valid for 3 months. Periods of stay will be granted for up to 3 years.\""
+ },
+ {
+  "gid": "afa8b4755e0b",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/en/E-2-1.md required documents ①-⑥ (degree, criminal record, \"A Self-Assessment Report on Heath\", employment contract...); grep of the corpus for TEFL/TESOL returns nothing."
+ },
+ {
+  "gid": "38124774d192",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "text/1f9dd47d0d65.txt: \"for three months (from July 6 to September 30)\"; text/dddce4b86792.txt: \"(effective from July 6, 2015 to Dec. 31, 2015)\""
+ },
+ {
+  "gid": "4e723b8bd3d9",
+  "ans_ok": "partly",
+  "q_valid": "yes",
+  "note": "The eight items are named, but the conditional documents under item ② are left out (business venture/prospective venture confirmation for D-8-2 and D-8-4 holders; proof of industrial property rights for D-8-4), as is the income threshold of three times GNI.",
+  "evidence": "pages/en/F-1-22.md Embassy: \"※ If you are a visa holder of Business Venture (D-8-2) and Technology and Business Startup (D-8-4), Business venture confirmation or a prospective venture confirmation\" / \"※ The employer's income should be three times more than the gross national income (GNI)\""
+ },
+ {
+  "gid": "49553ef08f8b",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "text/45ad877e4898.txt p.2: \"1.1 Diplomatic office selection & Visa categories 1.2 Inviting company ... 1.10 Visit expenses 1.11 Help in filling out the form\""
+ },
+ {
+  "gid": "09cfa680b586",
+  "ans_ok": "partly",
+  "q_valid": "yes",
+  "note": "Correctly says she must apply for F-6-1, but never answers whether she can enter on C-3-1 and switch; the application form notice says category C visa holders cannot change status of stay after entry.",
+  "evidence": "pages/en/C-3-1.md Embassy Case 2: \"If you are a foreign spouse of Korean national and intend to reside in Korea with your Korean spouse, you must apply for Marriage Migrant (F-6-1) visa.\"; text/78db7641ce7e.txt (Form No. 17 notice): \"category C visa holders are not able to change their status of stay after their entry\""
+ },
+ {
+  "gid": "523a452b1687",
+  "ans_ok": "partly",
+  "q_valid": "yes",
+  "note": "The three main documents are right, but the sea salt farming item leaves out the footnote: a salt farm leaseholder must submit a lease contract and a confirmation of sea salt farming issued by the mayor or head of a local village.",
+  "evidence": "pages/en/E-9-4.md: \"- Sea salt farming: a permit of sea salt farming* * For a salt farm leaseholder, you must submit a lease contract and a confirmation of sea salt farming issued by the mayor or the head of a local village\""
+ },
+ {
+  "gid": "a1d3f3110e03",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/en/D-4-7.md: \"⑦ A certificate of an international student insurance policy or National Health Insurance\" / \"** The period of insurance policy must be longer than the length of stay in ROK\"; no coverage amount stated."
+ },
+ {
+  "gid": "4963487be330",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "text/9682b7cb7978.txt (Application for Invalidation of Group e-Visa) and text/8b0fb6d60b72.txt: grep for \"refund\" returns nothing; the form only has agency names, reasons and list of applicants."
+ },
+ {
+  "gid": "a1128e25c340",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/en/F-4-17.md: \"who is a self-employed worker whose company raised at least $100,000 USD in the previous year\""
+ },
+ {
+  "gid": "eeac01de7fae",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/en/F-1-5.md: \"Periods of stay will be granted for up to 90 days.\" plus the HiKorea referral; nothing on whether or how long the stay can be extended."
+ },
+ {
+  "gid": "5c12ed29c200",
+  "ans_ok": "partly",
+  "q_valid": "yes",
+  "note": "Opens correctly (re-entry within the authorized period of stay; no visa needed), but then applies the general 1-year rule to the Swiss national, ties the no-visa answer to returning within one year, and asserts \"your stay ... is less than 1 year\", which the announcement says only of persons whose period of stay is under 1 year.",
+  "evidence": "text/a0ab242b1eec.txt p.2: \"(Those from Exempted Countries) For re-entry of nationals from Exempted Countries* within authorized period of stay\"; pages/en/B-1.md Re-Entry Permit Holders: \"If you are a citizen of the following countries and you have completed alien registration, you are allowed to enter Korea without a visa.\""
+ },
+ {
+  "gid": "f803f1dceaf2",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/en/E-9-4.md: \"- Sea salt farming: a permit of sea salt farming* * For a salt farm leaseholder, you must submit a lease contract and a confirmation of sea salt farming issued by the mayor or the head of a local village\""
+ },
+ {
+  "gid": "5228419c73f4",
+  "ans_ok": "partly",
+  "q_valid": "yes",
+  "note": "Divorce Certificate requirement is right, but it does not say what the form asks about the earlier marriage (name of previous spouse, date of birth, nationality, marriage period), and it attributes the \"statement stating the reason\" note to the guide when it is a general notice on the Marriage Statement form.",
+  "evidence": "text/0648afd6fef6.txt p.2: \"Name of previous spouse 생년월일 Date of birth 배우자의 국적 Nationality 혼인기간 Marriage period\"; pages/en/F-2-3.md Case 1: \"⑩ Any documents proving a dissolution of marriage if the applicant was married before (i.e. Divorce Certificate)\""
+ },
+ {
+  "gid": "ceedb69d1828",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/en/F-6-1.md section B: \"If you want to prove your Earned Income 3. Invoice of Withholding Tax (issued by the place of employment) 4. Certificate of Employment (If you are currently employed) 5. Certificate of Career (If you were employed in the past) 6. A copy of Business Registration Certificate (If you run the company) ※ If it is too difficult ... copy of account bank statement, pay check, confirmation of health insurance qualification gain/loss, and etc.\""
+ },
+ {
+  "gid": "c6a1a23e0ea8",
+  "ans_ok": "no",
+  "q_valid": "yes",
+  "note": "Implies the e-visa is not available but then says the documents do not state that an E-2 holder's spouse can apply for F-3-1 and gives no way to apply; F-3-1 Embassy Case 1 and the CCVI route both list the spouse of a Foreign Language Instructor (E-2).",
+  "evidence": "pages/en/F-3-1.md Embassy Case 1: \"A spouse or an unmarried minor child of ... a Professor (E-1), a Foreign Language Instructor (E-2), a Researcher (E-3)...\"; E-visa: \"A spouse or minor child of a Professor (E-1), a Researcher (E-3), a Technical Instructor/Technician (E-4), a Professional (E-5), or a Foreign National of Special Ability (E-7) visa applicants\""
+ },
+ {
+  "gid": "3ae5d2fbe97f",
+  "ans_ok": "partly",
+  "q_valid": "yes",
+  "note": "Gives Vietnam, Philippines and Indonesia but omits Cambodia, which is in both lists.",
+  "evidence": "text/1f9dd47d0d65.txt: \"four Southeast Asian countries (Vietnam, Philippines, Indonesia and Cambodia)\"; text/02997dfa266b.txt: \"Nationals of Myanmar, Cambodia, Sri Lanka, Indonesia, Laos, Nepal, Pakistan, the Philippines, Vietnam, India, and Bangladesh\""
+ },
+ {
+  "gid": "af8a1693405d",
+  "ans_ok": "no",
+  "q_valid": "yes",
+  "note": "Unanswerable question answered with substantive facts: it presents the C-3-1 Embassy Case 4 document list (from the page for Chinese applicants, including a 5,000,000 yuan asset item) as what a Da Nang resident must submit; the 2018 press release lists no documents.",
+  "evidence": "text/02997dfa266b.txt: \"entry procedures will be simplified for residents of Hanoi, Ho Chi Minh City, Da Nang in Vietnam who have relatively high income, by issuing them multiple entry visas\" (no document list); the documents quoted are from pages/en/C-3-1.md Embassy Case 4 (page fetched for China, \"worth more than 5,000,000 yuan\")."
+ },
+ {
+  "gid": "1c33c98060c5",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/en/E-7-1.md: only \"Documents proving the level of your education and career\" / \"certificate of degree, certificate of career, resume, license\"; no minimum years of experience stated."
+ },
+ {
+  "gid": "b11fca238b4b",
+  "ans_ok": "partly",
+  "q_valid": "yes",
+  "note": "Documents and substitutes are right, but it calls the earned-income documents (withholding tax invoice, employment/career certificate, business registration) \"optional\"; the page lists them as the documents for proving earned income, each with its own condition, not as optional extras.",
+  "evidence": "pages/en/F-6-1.md section B: \"If you want to prove your Earned Income 3. Invoice of Withholding Tax (issued by the place of employment) 4. Certificate of Employment (If you are currently employed) 5. Certificate of Career (If you were employed in the past) 6. A copy of Business Registration Certificate (If you run the company) ※ If it is too difficult ... copy of account bank statement, pay check, confirmation of health insurance qualification gain/loss, and etc.\""
+ },
+ {
+  "gid": "df1212c56e62",
+  "ans_ok": "partly",
+  "q_valid": "yes",
+  "note": "Lists ten purposes but leaves out the \"Other\" tick box (with details) that the form also offers.",
+  "evidence": "text/78db7641ce7e.txt p.3 item 8.1: \"외교/공무 Diplomatic/Official [ ] 기타 Other [ ] → If 'Other', please provide details\""
+ },
+ {
+  "gid": "b99d0becfc91",
+  "ans_ok": "partly",
+  "q_valid": "yes",
+  "note": "Lesotho is right for the visa-waiver table, but the five African visa-free countries on page 2 (Mauritius, South Africa, Botswana, Seychelles, Eswatini) are missing.",
+  "evidence": "text/b48153dede7c.txt p.1: \"Middle East (4) Morocco, UAE, Israel, Tunisia Africa (1) Lesotho\"; p.2: \"Africa (5) Mauritius, South Africa, Botswana, Seychelles, Eswatini (Swaziland)\""
+ },
+ {
+  "gid": "db9e52ca76c8",
+  "ans_ok": "partly",
+  "q_valid": "yes",
+  "note": "Opens correctly (re-entry within the authorized period of stay; no visa needed), but then applies the general 1-year rule to the Swiss national, ties the no-visa answer to returning within one year, and asserts \"your stay ... is less than 1 year\", which the announcement says only of persons whose period of stay is under 1 year.",
+  "evidence": "text/a0ab242b1eec.txt p.2: \"(Those from Exempted Countries) For re-entry of nationals from Exempted Countries* within authorized period of stay\"; pages/en/B-1.md Re-Entry Permit Holders: \"If you are a citizen of the following countries and you have completed alien registration, you are allowed to enter Korea without a visa.\""
+ },
+ {
+  "gid": "5cada17ef622",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/en/F-2-2.md Case 1: \"single-entry visa valid for 3 months. Periods of stay for this visa will be granted for up to 90 days.\"; pages/en/F-2-3.md Case 2: \"single-entry visa valid for 3 months. Periods of stay for this visa will be granted for up to 1 year.\""
+ },
+ {
+  "gid": "2081ea97ac89",
+  "ans_ok": "no",
+  "q_valid": "yes",
+  "note": "The list is wrong: it puts Morocco, UAE, Israel and Tunisia under Africa, but the announcement lists those four under Middle East; Africa is Lesotho (visa-waiver) plus Mauritius, South Africa, Botswana, Seychelles and Eswatini (visa-free).",
+  "evidence": "text/b48153dede7c.txt p.1: \"Middle East (4) Morocco, UAE, Israel, Tunisia Africa (1) Lesotho\"; p.2: \"Africa (5) Mauritius, South Africa, Botswana, Seychelles, Eswatini (Swaziland)\""
+ },
+ {
+  "gid": "842a66b9d9b3",
+  "ans_ok": "partly",
+  "q_valid": "yes",
+  "note": "The document part (degree and criminal records, apostille or Korean consul) is right, but the second half of the question is not answered: the corpus names the Department of Internal Affairs, Authentication Unit, at NZD $40.00 per Apostille certificate.",
+  "evidence": "text/b133ad72454c.txt (New Zealand): \"Department of Internal Affairs, Authentication Unit\" / \"NZD $40.00 per Apostille certificate NZD $15.00 per copy Certificate\"; pages/en/C-4.md Case 3: \"③ Criminal Records (authenticated by the Apostille Convention or consul of Korean diplomatic missions abroad)\""
+ },
+ {
+  "gid": "cecd3c66f1cd",
+  "ans_ok": "no",
+  "q_valid": "yes",
+  "note": "Names Jordan and Turkmenistan and cites the Jeju suspension notice; the visa-free entry guide table lists only Indonesia and Lebanon for diplomatic/official passport holders.",
+  "evidence": "pages/en/B-1.md \"Visa Free Entry by Diplomatic and Government Official Passport Holders | Asia | Indonesia, Lebanon |\""
+ },
+ {
+  "gid": "b6e370e1ab8d",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/en/E-1.md CCVI Case 1: \"The head of a university (i.e. chancellor, or dean), a professor, associate professor, assistant professor, lecturer with concurrent posts, honorary professor, visiting scholar, or an exchange professor who plans to teach or research at a community college or above for at least 91 days.\""
+ },
+ {
+  "gid": "dc59a8d955ef",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/en/F-6-1.md section B: \"If you want to prove your Earned Income 3. Invoice of Withholding Tax (issued by the place of employment) 4. Certificate of Employment (If you are currently employed) 5. Certificate of Career (If you were employed in the past) 6. A copy of Business Registration Certificate (If you run the company) ※ If it is too difficult ... copy of account bank statement, pay check, confirmation of health insurance qualification gain/loss, and etc.\""
+ },
+ {
+  "gid": "12f107aae0cc",
+  "ans_ok": "partly",
+  "q_valid": "yes",
+  "note": "F-6-1 is right, but it says the documents give no information on switching from C-3-1; the visa application form notice states category C visa holders cannot change their status of stay after entry.",
+  "evidence": "pages/en/C-3-1.md Embassy Case 2: \"If you are a foreign spouse of Korean national and intend to reside in Korea with your Korean spouse, you must apply for Marriage Migrant (F-6-1) visa.\"; text/78db7641ce7e.txt (Form No. 17 notice): \"category C visa holders are not able to change their status of stay after their entry\""
+ },
+ {
+  "gid": "7cb3f8986d08",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "text/336de610abfb.txt (Certificate of Health): \"1. 非特異所見(Non-specific) □ 2. 非活動性結核(Inactive TB) □ 3. 活動性結核 (Active TB) □ → 3-1. 傳染性(Infective) □, 非傳染性(Non-infective) □ → 3-2. 感受性結核(Drug-sensitive TB) □, 多劑耐性結核(MDR TB)\""
+ },
+ {
+  "gid": "ed83fd3de406",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/en/A-1.md Embassy Case 3: \"secretariat worker whose position is equivalent to P-5 or higher\"; pages/en/A-2.md Embassy Case 3: \"Officials or conference attendees of an Inter-governmental organization in which the Republic of Korea is involved, but who are not qualified for A-1 diplomatic visas\""
+ },
+ {
+  "gid": "15f11ffd99df",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/en/D-4-1.md: \"single-entry visa valid for 3 months. Periods of stay for this visa will be granted initially for up to 6 months.\"; pages/en/D-2-3.md Case 1: \"single-entry visa valid for 3 months. Periods of stay for this visa will be granted initially for up to 2 years.\""
+ },
+ {
+  "gid": "489c449e8815",
+  "ans_ok": "partly",
+  "q_valid": "yes",
+  "note": "Both routes are named but the deciding condition is dropped: consular plus Provincial/Municipal education office confirmation applies when the diploma was issued by the school; Korean consul confirmation alone applies when the diploma was issued by the Provincial Office (or Municipal Bureau) of Education.",
+  "evidence": "pages/en/D-4-1.md: \"ⅰ) For a diploma issued by a relevant school, confirmation by Provincial Office of Education (or Municipal Bureau of Education) and a Korean consul stationed in China is necessary, or ⅱ) For a diploma issued by Provincial Office of Education (or Municipal Bureau of Education), confirmation by a Korean consul stationed in China is necessary\""
+ },
+ {
+  "gid": "d4fbb76a68c2",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/en/D-7-1.md CCVI Case 1: \"⑦ A document demonstrating that a Korean branch or a liaison office is operated properly - A record of the inflow of funds or capital ... - In case of a newly-established company, a business management outline ... - A Certificate of Tax Payment, etc\""
+ },
+ {
+  "gid": "52396176eee4",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/en/C-3-1.md Embassy Case 2: \"If you are a foreign spouse of Korean national and intend to reside in Korea with your Korean spouse, you must apply for Marriage Migrant (F-6-1) visa.\"; text/78db7641ce7e.txt (Form No. 17 notice): \"category C visa holders are not able to change their status of stay after their entry\""
+ },
+ {
+  "gid": "4637da8dc340",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/en/C-3-2.md Cases 1-3: \"② Reference letter of designated travel agency\" / \"You can apply for a single-entry visa valid for 3 months. Periods of stay for this visa will be granted for up to 90 days.\""
+ },
+ {
+  "gid": "e2d3f8e2d00b",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/en/F-4-17.md: \"who is a self-employed worker whose company raised at least $100,000 USD in the previous year\""
+ },
+ {
+  "gid": "526b66297c9a",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "text/8b0fb6d60b72.txt Art. 4: \"Where some of group members, due to unavoidable circumstances, fail to enter the Republic of Korea with the relevant group, the group leader shall explain the reasons to an immigration control official at the time of entry inspection\""
+ },
+ {
+  "gid": "c9a306e426d5",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/en/E-9-1..E-9-10.md: searched for change of workplace/employer/transfer; only CCVI documents and validity are given, the fact is not there."
+ },
+ {
+  "gid": "b5dca2962049",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "text/8b0fb6d60b72.txt p.12 Table 1: \"Cancellation of Designation | 11 or more 3% or more | · Demanding an unreasonably high fee ...\"; p.13: \"When the average number of tourists was 300 people or more in the last 3 months, the rate of illegal stay will be calculated; when less than 300, number of illegal stayers will be counted\""
+ },
+ {
+  "gid": "c977121b7f9a",
+  "ans_ok": "partly",
+  "q_valid": "yes",
+  "note": "Violations list is complete, but it states the threshold as a joint condition (\"when the number ... is 11 or more and the rate ... is 3% or more\"); the table gives two alternative measures (number is counted for under 300 tourists, rate for 300 or more).",
+  "evidence": "text/8b0fb6d60b72.txt p.12 Table 1: \"Cancellation of Designation | 11 or more 3% or more | · Demanding an unreasonably high fee ...\"; p.13: \"When the average number of tourists was 300 people or more in the last 3 months, the rate of illegal stay will be calculated; when less than 300, number of illegal stayers will be counted\""
+ },
+ {
+  "gid": "7b91ba6ff21a",
+  "ans_ok": "no",
+  "q_valid": "yes",
+  "note": "Says no age-based multiple-entry tourist visa exists and talks about H-2 visas; C-3-9 Embassy Case 3 lists \"A person aged less than 17 or more than 55\" under the 5-year multiple-entry visa, with stays of up to 90 days.",
+  "evidence": "pages/en/C-3-9.md Embassy Case 3: \"□ Multiple Entry Visa (Valid for 5 years) ... 12) A person aged less than 17 or more than 55\" / \"Period of stay for this visa will be granted for up to 90 days.\""
+ },
+ {
+  "gid": "c353c73f538c",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/en/E-6-3.md: \"④ An employment recommendation letter from a respective government department* or any documents proving the necessity of the employment * An employment recommendation letter of a professional athlete/coach/judge from the hiring company or association\""
+ },
+ {
+  "gid": "37a9ab6e27ca",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "text/378ca86d6953.txt p.1: \"(Visa Application Center may issue the document on behalf of the Embassy)\"; no fee for the Visa Grant Notice is stated there or in text/48ed2e3d214a.txt."
+ },
+ {
+  "gid": "525dc6625a1d",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/en/F-4-20.md: \"who is currently a member of National Assembly, or has worked for 5 years or more at government office/enterprise\""
+ },
+ {
+  "gid": "4a8c7accbaf4",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/en/E-2-1.md CCVI eligibility 1-7: \"1. An instructor at an English Academy ... 7. A foreign language instructor teaching at a corporation or a public institute* which has set up a language center\""
+ },
+ {
+  "gid": "3348d09544df",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/en/F-1-21.md Embassy: \"② Official documents sent from a foreign diplomatic missions abroad for cooperation ③ An employment contract ④ A copy of employer identification\""
+ },
+ {
+  "gid": "19452c79dc5c",
+  "ans_ok": "partly",
+  "q_valid": "yes",
+  "note": "Countries and the \"within authorized period of stay\" answer are right, but Chile is listed without its limitation to D-7, D-8 and D-9 status holders.",
+  "evidence": "text/a0ab242b1eec.txt p.2: \"* (13 Countries) Republic of Suriname, Netherlands, Norway, Denmark, Germany, Luxembourg, Belgium, Sweden, Switzerland, Liechtenstein, France, Finland, Chile (D-7, D-8, D-9)\""
+ },
+ {
+  "gid": "0dfa5a3202ec",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/en/F-6-1.md section D: \"1. International Marriage Introduction Program Certificate(The certificate is not required if its reference number is written on an invitation letter) 2. Criminal Record Check ... 3. Health Examination Report\""
+ },
+ {
+  "gid": "0902d0ca7ba5",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/en/F-1-22.md Embassy: items ①-⑧, e.g. \"⑧ A document proving that the household assistant has been hired by the employer for at least one year ※ e.g. employment contract, payslip, a copy of bankbook\""
+ },
+ {
+  "gid": "7e92d0ead6c4",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "text/8b0fb6d60b72.txt Art. 4: \"Where some of group members, due to unavoidable circumstances, fail to enter the Republic of Korea with the relevant group, the group leader shall explain the reasons to an immigration control official at the time of entry inspection\""
+ },
+ {
+  "gid": "15ca53adf2f8",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/en/F-6-1.md section B lists only income documents (\"Amount of Income Certificate (issued by the National Tax Services)\"); no minimum income amount is stated."
+ },
+ {
+  "gid": "c9f9aef3253f",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/en/D-9-4.md Embassy: \"② A copy of Business Registration Certificate, a copy of business license (not required by all), a copy of Certificate of FDI Company Registration (holders only) ... ⑧ Pledge to hire Korean(if applicable)\""
+ },
+ {
+  "gid": "fb37574afb1d",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "text/9682b7cb7978.txt (Application for Invalidation of Group e-Visa) and text/8b0fb6d60b72.txt: grep for \"refund\" returns nothing; the form only has agency names, reasons and list of applicants."
+ },
+ {
+  "gid": "e79b64aa793c",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/en/F-1-13.md: \"elementary, middle/junior high, high school ... Periods of stay will be granted for up to 1 year.\"; pages/en/F-1-15.md: \"③ (student) a foreign student enrolled in a master's/doctoral program of Korea who has stayed in the country for 6 months or more\" / \"Periods of stay for this visa will be granted for up to 90 days.\""
+ },
+ {
+  "gid": "db0dc879d80a",
+  "ans_ok": "no",
+  "q_valid": "yes",
+  "note": "Refuses, although the corpus answers it: D-8-2 gives a single-entry visa valid 3 months with stay up to 1 year, and F-3-1 Embassy Case 3 covers the dependent family with the same visa and an initial stay of up to 1 year.",
+  "evidence": "pages/en/F-3-1.md Embassy Case 3: \"- Dependent family of a Business Venture (D-8-2) visa holder - Dependent family of a person who has obtained confirmation of a preparatory Business Venture (D-8-2) visa\" / \"single-entry visa valid for 3 months. Periods of stay for this visa will be granted initially for up to 1 year.\""
+ },
+ {
+  "gid": "d07a9d8b100c",
+  "ans_ok": "no",
+  "q_valid": "yes",
+  "note": "Unanswerable question answered with substantive facts: it presents the C-3-1 Embassy Case 4 document list (from the page for Chinese applicants, including a 5,000,000 yuan asset item) as what a Da Nang resident must submit; the 2018 press release lists no documents.",
+  "evidence": "text/02997dfa266b.txt: \"entry procedures will be simplified for residents of Hanoi, Ho Chi Minh City, Da Nang in Vietnam who have relatively high income, by issuing them multiple entry visas\" (no document list); the documents quoted are from pages/en/C-3-1.md Embassy Case 4 (page fetched for China, \"worth more than 5,000,000 yuan\")."
+ },
+ {
+  "gid": "d2d17f82f07b",
+  "ans_ok": "partly",
+  "q_valid": "yes",
+  "note": "Gives F-5-7 and the invitation documents of item ⑤, but omits the other Case 4 documents: Visa Application Form/passport/photo/fee, official document verifying overseas Korean status, criminal record certificate and Physical Condition Sheet.",
+  "evidence": "pages/en/H-2-1.md Embassy Case 4: \"② Official document of the country of citizenship verifying you are overseas Koreans with foreign nationality ③ Criminal record certificate ④ Physical Condition Sheet ⑤ In case that Permanent Resident(F-5-7) invites ...\""
+ },
+ {
+  "gid": "35054cc011ac",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/en/F-1-21.md Embassy: \"② Official documents sent from a foreign diplomatic missions abroad for cooperation ③ An employment contract ④ A copy of employer identification\""
+ },
+ {
+  "gid": "0eba0506c9bc",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/en/A-2.md Embassy Case 1: \"Administrative, technical or service staff of a foreign diplomatic mission in Korea ... People attending a conference and other events hosted by an international Organization\""
+ },
+ {
+  "gid": "609c5965a0ec",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/en/D-4-1.md: \"ⓐ Documents proving a degree (credential) certified with Apostille ⓑ Documents ... confirmed by a Korean consul stationed in the country where the school is located or by a consul of the country concerned stationed in the ROK\"; text/b133ad72454c.txt (Ukraine): \"54. Ministry of Education and Science of Ukraine 55. Ministry of Foreign Affairs of Ukraine 56. Ministry of Justice of Ukraine\""
+ }
+]
