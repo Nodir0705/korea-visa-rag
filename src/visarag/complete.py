@@ -57,7 +57,7 @@ SUBHEAD = re.compile(r"^\s*[<\[【].{3,120}[>\]】]\s*$")
 # The question asks for a part of the list or for a difference between two lists.
 PART_OF_LIST = re.compile(
     r"\b(extra|additional(ly)?|compared?|comparison|differ\w*|instead|other than|besides|apart from|which of|which one|"
-    r"\w+-specific|common|only)\b",
+    r"\w+-specific|common|only|to (prove|show|verify|demonstrate|confirm)|proof of|as (proof|evidence))\b",
     re.IGNORECASE,
 )
 # The question plainly asks for everything a case requires ("what must X submit ... (Case 4)?").

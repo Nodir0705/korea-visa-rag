@@ -275,6 +275,8 @@ def scope_filter(question: str, hits: list[Hit]) -> tuple[list[Hit], list[str]]:
                 or (relatives and any(_code_fits(c, asked) for c in _codes(h.body)))]
         if len(kept) < len(hits):
             flags.append("scoped_to_visa_code")
+        if any(h.source == "page" and not _code_fits(h.doc_id.removeprefix("page-"), asked) for h in kept):
+            flags.append("kept_relatives_page")
         hits = kept
     named = [heading for rx, heading in ROUTES.values() if rx.search(question)]
     if len(named) == 1:

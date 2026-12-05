@@ -517,8 +517,8 @@ def test_scope_filter_keeps_the_relatives_page_that_names_the_asked_code():
 
     hits = [page("D-8-2", "Business venture"), page("F-3-1", "Dependent family of a Business Venture (D-8-2) visa holder"),
             page("D-9-1", "International trade")]
-    kept, _ = scope_filter("My husband applies for D-8-2. Can our family come with him on a dependent visa?", hits)
-    assert [h.doc_id for h in kept] == ["page-D-8-2", "page-F-3-1"]
+    kept, flags = scope_filter("My husband applies for D-8-2. Can our family come with him on a dependent visa?", hits)
+    assert [h.doc_id for h in kept] == ["page-D-8-2", "page-F-3-1"] and "kept_relatives_page" in flags
     kept, _ = scope_filter("What documents are needed for D-8-2?", hits)
     assert [h.doc_id for h in kept] == ["page-D-8-2"]
 
@@ -552,6 +552,9 @@ def test_list_guard_gives_the_whole_list_when_a_named_case_is_asked_for():
               "receipt for earned income tax withholding, a certificate of income amount or a payslip [1].")
     text, flags = list_guard("What must the household assistant submit at an embassy (Case 4)?", answer, [_guide_hit(page)])
     assert flags and all(mark in text for mark in "①②③⑤⑥") and "three times" in text
+    # A question about one purpose of the list is not a question for the whole list.
+    text, flags = list_guard("What must she submit to prove the employer's income (Case 4)?", answer, [_guide_hit(page)])
+    assert "①" not in text and "⑥" not in text
     # Without the case named, an answer that lists one item is taken as an answer to a narrower question.
     text, flags = list_guard("What must the household assistant submit?", answer, [_guide_hit()])
     assert "①" not in text
