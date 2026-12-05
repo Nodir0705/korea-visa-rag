@@ -53,8 +53,11 @@ Rules:
 - If the question asks for a figure in a particular form (for example an amount in won) and the
   passages state it only in another form, give what they state and say that the figure in the form
   asked is not stated.
-- Otherwise be brief: 1-4 sentences. Answer only what was asked: do not add related rules,
-  exceptions, conditions or background the question did not ask about.
+- When you list a document or another item, keep the condition or note the passage attaches to that
+  same item (who has to submit it, a threshold, what it must show, which statuses it applies to).
+- If the question asks two or more things, answer each of them in turn.
+- Otherwise be brief: 1-4 sentences. Answer only what was asked: do not add rules, exceptions or
+  background from other items, sections or documents that the question did not ask about.
 - End every sentence that states a fact with the number of the passage that states it, like [2].
   Cite only passages that actually state that fact.
 - Use only facts written in the passages. No outside knowledge, no guessing, no filling gaps.
