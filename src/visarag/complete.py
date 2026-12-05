@@ -52,6 +52,7 @@ GENERIC_NOTE = re.compile(
     r"\brepresentative\b|for more information|hi ?korea",
     re.IGNORECASE,
 )
+ALTERNATIVE = re.compile(r"^[-*※•＊\s]*(when|if|in case|in the case|where|for (those|a|an|the))\b", re.IGNORECASE)
 PREAMBLE = re.compile(r"^you are eligible to apply for this visa if you are\b", re.IGNORECASE)
 SUBHEAD = re.compile(r"^\s*[<\[【].{3,120}[>\]】]\s*$")
 # The question asks for a part of the list or for a difference between two lists.
@@ -180,6 +181,10 @@ def _missing(block: Block, answer: set[str], question: set[str], items_too: bool
             notes = [ln for ln in notes if ln[0] == "※"]  # conditions only, never the other categories
         gaps = [ln for ln in notes if _coverage(ln, answer) < LINE_COVERED]
         covered += has_head + len(notes) - len(gaps)
+        if len(gaps) < len(notes):
+            # The answer gives one of the item's alternatives ("- when making investment in kind, ...");
+            # the alternatives for other situations are not missing.
+            gaps = [ln for ln in gaps if not ALTERNATIVE.match(ln)]
         if _coverage(it.head, question) >= LINE_COVERED:
             continue  # the question itself names this item (often to set it aside)
         if has_head and gaps:

@@ -558,3 +558,15 @@ def test_list_guard_gives_the_whole_list_when_a_named_case_is_asked_for():
     # Without the case named, an answer that lists one item is taken as an answer to a narrower question.
     text, flags = list_guard("What must the household assistant submit?", answer, [_guide_hit()])
     assert "①" not in text
+
+
+def test_list_guard_does_not_add_the_alternative_for_another_situation():
+    from visarag.complete import list_guard
+
+    page = GUIDE_LIST.replace("- A receipt for earned income tax withholding, certificate of income amount, payslip",
+                              "- when paid in cash, a receipt or confirmation of wire transfer\n"
+                              "- when paid in kind, a customs confirmation of an export permit")
+    answer = ("A document proving the income status of the employer is needed; when paid in kind, this is a customs "
+              "confirmation of an export permit [1].")
+    text, _ = list_guard("Which documents prove the employer's income when it is paid in kind?", answer, [_guide_hit(page)])
+    assert "wire transfer" not in text and "three times" in text
