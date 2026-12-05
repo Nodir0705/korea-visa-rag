@@ -402,3 +402,135 @@ def test_may_be_multi_part():
     assert may_be_multi_part("The B-2-2 guide allows visa-free entry to Jeju. Does anything else change this?")
     assert not may_be_multi_part("What is the fee, and who must pay it?")
     assert not may_be_multi_part("What documents are needed for a C-3-4 visa at an embassy?")
+
+
+GUIDE_LIST = """## Overview (eligible applicants / activities)
+
+A person who plans to work for a heavy investor as a household assistant
+
+## Embassy visa application
+
+### Eligibility
+You are eligible to apply for this visa if you are
+
+A household assistant of a foreign investor who has invested $500,000 or more
+※ The household assistant must have been employed for at least 1 year by the same foreign investor in other countries.
+
+### Required documents
+① Visa Application Form (Form No. 17), passport, a photo in a standard format, fee
+② A Foreign Investment Notification form or a copy of Certificate of FDI Company Registration
+③ An employer's proof of employment (i.e. certificate of identification)
+④ A document proving the income status of the employer
+- A receipt for earned income tax withholding, certificate of income amount, payslip
+※ The employer's income should be three times more than the gross national income (GNI) of the previous year
+⑤ Employment contract of household assistant
+⑥ A letter of guarantee
+
+※ The head of Korean diplomatic missions abroad may request for additional documents if it is deemed necessary.
+
+### Visa validity and period of stay
+You can apply for a single-entry visa valid for 3 months.
+"""
+
+
+def _page(body=GUIDE_LIST):
+    return Hit(chunk_id="p", doc_id="page-F-1-22", title="Visa guide: F-1-22", file_name="F-1-22.md", post_date="",
+               source_url="", pdf_path="", page=0, pages=[], headings="", text=body, body=body, score=0.9, source="page")
+
+
+def test_guide_blocks_keep_notes_with_their_item():
+    from visarag.complete import blocks
+
+    docs = next(b for b in blocks(GUIDE_LIST) if b.kind == "documents")
+    assert [it.head[0] for it in docs.items] == list("①②③④⑤⑥") + ["※"]
+    assert len(docs.items[3].notes) == 2 and "three times" in docs.items[3].notes[1]
+    eligible = next(b for b in blocks(GUIDE_LIST) if b.kind == "eligible")
+    assert len(eligible.items) == 1 and eligible.items[0].notes[0].startswith("※")
+
+
+def test_list_guard_appends_a_dropped_condition_word_for_word():
+    from visarag.complete import list_guard
+
+    answer = ("You need the Visa Application Form (Form No. 17), passport, a photo and the fee [1]. "
+              "You also need a Foreign Investment Notification form or a copy of the Certificate of FDI Company "
+              "Registration [1], the employer's proof of employment (certificate of identification) [1], a document "
+              "proving the income status of the employer such as a receipt for earned income tax withholding, a "
+              "certificate of income amount or a payslip [1], the employment contract of the household assistant [1] "
+              "and a letter of guarantee [1].")
+    text, flags = list_guard("What documents does a household assistant need for an F-1-22 visa?", answer, [_page()])
+    assert flags == ["list_completed_1"]
+    assert text.startswith(answer)
+    assert "※ The employer's income should be three times more than the gross national income (GNI)" in text
+    assert text.rstrip().endswith("[1]") and "additional documents" not in text
+
+
+def test_list_guard_appends_a_dropped_item_only_when_the_whole_list_is_given():
+    from visarag.complete import list_guard
+
+    whole = ("Visa Application Form (Form No. 17), passport, photo in a standard format and fee [1]. A Foreign "
+             "Investment Notification form or a copy of Certificate of FDI Company Registration [1]. An employer's "
+             "proof of employment (certificate of identification) [1]. A document proving the income status of the "
+             "employer: a receipt for earned income tax withholding, certificate of income amount, payslip; the "
+             "employer's income should be three times more than the gross national income (GNI) of the previous "
+             "year [1]. Employment contract of household assistant [1].")
+    text, flags = list_guard("What documents are required for the F-1-22 visa at an embassy?", whole, [_page()])
+    assert flags == ["list_completed_1"] and "⑥ A letter of guarantee [1]" in text
+    # A narrower question: the answer names one item, so no other item is added.
+    one = "The employer's income is proved with a document proving the income status of the employer [1]."
+    text, flags = list_guard("Which document proves the employer's income for F-1-22?", one, [_page()])
+    assert "⑥" not in text and "①" not in text
+    # A question about a difference never gets whole items.
+    text, flags = list_guard("Which extra documents does F-1-22 need compared with F-1-24?", whole, [_page()])
+    assert "⑥" not in text
+
+
+def test_list_guard_leaves_other_answers_alone():
+    from visarag.complete import list_guard
+
+    assert list_guard("How long is the F-1-22 visa valid?", "It is valid for 3 months [1].", [_page()]) == (
+        "It is valid for 3 months [1].", [])
+    declined = "The passages do not state which documents are needed [1]."
+    assert list_guard("What documents are needed?", declined, [_page()]) == (declined, [])
+    pdf = dataclasses_replace(_page(), source="pdf")
+    cited_pdf = "A letter of guarantee and an employment contract of household assistant are needed [1]."
+    assert list_guard("What documents are needed?", cited_pdf, [pdf]) == (cited_pdf, [])
+
+
+def dataclasses_replace(h, **kw):
+    import dataclasses
+
+    return dataclasses.replace(h, **kw)
+
+
+def test_asks_several():
+    from visarag.answer import asks_several
+
+    assert asks_several("Which of my documents need an apostille, and which authority issues apostilles?")
+    assert asks_several("can i apply for my F-3 visa online as an e-visa, or how do i have to apply?")
+    assert asks_several("Can I switch once I am there, and if not, which visa should I apply for?")
+    assert not asks_several("What documents are needed for a C-3-4 visa at an embassy?")
+    assert not asks_several("Which countries are on the visa waiver and visa-free lists?")
+
+
+def test_scope_filter_keeps_the_relatives_page_that_names_the_asked_code():
+    from visarag.answer import scope_filter
+
+    def page(code, body):
+        return Hit(chunk_id=code, doc_id=f"page-{code}", title=code, file_name=f"{code}.md", post_date="",
+                   source_url="", pdf_path="", page=0, pages=[], headings="", text=body, body=body, score=0.5, source="page")
+
+    hits = [page("D-8-2", "Business venture"), page("F-3-1", "Dependent family of a Business Venture (D-8-2) visa holder"),
+            page("D-9-1", "International trade")]
+    kept, _ = scope_filter("My husband applies for D-8-2. Can our family come with him on a dependent visa?", hits)
+    assert [h.doc_id for h in kept] == ["page-D-8-2", "page-F-3-1"]
+    kept, _ = scope_filter("What documents are needed for D-8-2?", hits)
+    assert [h.doc_id for h in kept] == ["page-D-8-2"]
+
+
+def test_markers_with_several_numbers_are_split():
+    from visarag.answer import MARKER, MULTI_MARKER
+    import re
+
+    text = MULTI_MARKER.sub(lambda m: "".join(f"[{n}]" for n in re.findall(r"\d+", m.group(0))),
+                            "Both get 3 months [1, 2]. See also [3] and [4 and 5].")
+    assert MARKER.findall(text) == ["1", "2", "3", "4", "5"]

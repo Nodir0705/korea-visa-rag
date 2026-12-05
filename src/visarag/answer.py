@@ -15,6 +15,11 @@ Flow for one question:
    invented citation; the answer is regenerated once with a correction, and if
    it is still wrong the invalid markers are removed and the answer flagged.
    Sentences without any marker are counted (citation coverage) and reported.
+5. A question that asks several things gets a second lookup when the draft leaves one of them
+   out (says it is not stated, refuses, or answers from a single document): the missing part is
+   searched and answered on its own and the result is appended (``_fill_gaps``).
+6. Lists copied from a guide page are checked line by line against the page, and the lines the
+   answer left out are appended word for word (``complete.list_guard``).
 """
 from __future__ import annotations
 
@@ -25,6 +30,7 @@ import re
 import time
 from dataclasses import asdict, dataclass, field
 
+from visarag.complete import list_guard
 from visarag.config import settings
 from visarag.index import _not_english
 from visarag.ollama import Ollama, OllamaError
@@ -53,11 +59,8 @@ Rules:
 - If the question asks for a figure in a particular form (for example an amount in won) and the
   passages state it only in another form, give what they state and say that the figure in the form
   asked is not stated.
-- When you list a document or another item, keep the condition or note the passage attaches to that
-  same item (who has to submit it, a threshold, what it must show, which statuses it applies to).
-- If the question asks two or more things, answer each of them in turn.
-- Otherwise be brief: 1-4 sentences. Answer only what was asked: do not add rules, exceptions or
-  background from other items, sections or documents that the question did not ask about.
+- Otherwise be brief: 1-4 sentences. Answer only what was asked: do not add related rules,
+  exceptions, conditions or background the question did not ask about.
 - End every sentence that states a fact with the number of the passage that states it, like [2].
   Cite only passages that actually state that fact.
 - Use only facts written in the passages. No outside knowledge, no guessing, no filling gaps.
@@ -112,6 +115,7 @@ CIRCLED = "①②③④⑤⑥⑦⑧⑨⑩⑪⑫⑬⑭⑮⑯⑰⑱⑲⑳"
 HOW_MANY = re.compile(r"\b(how many|number of)\b", re.IGNORECASE)
 OLD_SOURCE_BEFORE = "2023-11-24"  # sources older than ~3 years are flagged for the reader
 MARKER = re.compile(r"\[(\d+)\]")
+MULTI_MARKER = re.compile(r"\[\d+(?:\s*(?:,|and|&)\s*\d+)+\]")
 SENTENCE = re.compile(r"(?<=[.!?])\s+(?=[A-Z(\-•*])|\n+")
 
 
@@ -149,6 +153,41 @@ SPLIT_SCHEMA = {
     "properties": {"searches": {"type": "array", "items": {"type": "string"}, "minItems": 1, "maxItems": 3}},
     "required": ["searches"],
 }
+
+
+# A question that asks two or more things ("..., and which authority issues it?"). Such a question
+# is not split up front (one page often answers all of it); it gets a second lookup only when the
+# draft leaves a part out.
+ASKS_SEVERAL = re.compile(
+    r"\b(and|or)\s+(also\s+|then\s+|if (not|so),?\s+)?"
+    r"(what|which|who|whose|whom|how|when|where|why|can|could|do|does|did|is|are|will|would|should|must|may|"
+    r"for how long|until when|at what)\b",
+    re.IGNORECASE,
+)
+GAP_PROMPT = """A user asked a question about Korean visas and got the draft answer below.
+
+Question: {question}
+
+Draft answer: {draft}
+
+Does the draft leave a part of the question unanswered, or say that something the question asks for is
+not stated? If so, write one search question for exactly that missing part. It must stand alone and use
+only names, visa codes and terms that appear in the user's question; never add a form number, country
+or name of your own. If the draft answers every part of the question, return an empty string.
+
+Reply with JSON only: {{"missing": "..."}}"""
+GAP_SCHEMA = {"type": "object", "properties": {"missing": {"type": "string"}}, "required": ["missing"]}
+PART_RULE = "Answer only this part of the question: {part}\nLeave the other parts of the question out."
+# The question is about relatives who come with a visa holder; their visa is on another guide page.
+DEPENDENTS = re.compile(
+    r"\b(dependents?|accompany\w*|(come|comes|coming|join|joins|joining|live|stay) (with|along)|"
+    r"bring (my|his|her|their|our|the|a) (famil\w+|wife|husband|spouse|child\w*|kids?|sons?|daughters?|parents?))\b",
+    re.IGNORECASE,
+)
+
+
+def asks_several(question: str) -> bool:
+    return bool(ASKS_SEVERAL.search(question)) or question.count("?") >= 2
 
 
 def may_be_multi_part(question: str) -> bool:
@@ -206,7 +245,11 @@ def scope_filter(question: str, hits: list[Hit]) -> tuple[list[Hit], list[str]]:
     asked = _codes(question)
     pages = [h for h in hits if h.source == "page"]
     if asked and any(_code_fits(h.doc_id.removeprefix("page-"), asked) for h in pages):
-        kept = [h for h in hits if h.source != "page" or _code_fits(h.doc_id.removeprefix("page-"), asked)]
+        # A question about the family that comes with a visa holder needs the family's own page
+        # (F-3-1 "Dependent family of a Business Venture (D-8-2) visa holder"), which names the code.
+        relatives = bool(DEPENDENTS.search(question))
+        kept = [h for h in hits if h.source != "page" or _code_fits(h.doc_id.removeprefix("page-"), asked)
+                or (relatives and any(_code_fits(c, asked) for c in _codes(h.body)))]
         if len(kept) < len(hits):
             flags.append("scoped_to_visa_code")
         hits = kept
@@ -619,7 +662,9 @@ class Answerer:
             num_predict=4096 if settings.think else 600,
             think=settings.think,
         )
-        return data["message"]["content"].strip(), data
+        # "[1, 3]" is one marker to the model but none to MARKER: write it as "[1][3]".
+        return MULTI_MARKER.sub(lambda m: "".join(f"[{n}]" for n in re.findall(r"\d+", m.group(0))),
+                                data["message"]["content"].strip()), data
 
     def _verify(self, question: str, text: str, hits: list[Hit]) -> tuple[str, list[str], float]:
         """Second pass over the answer: keep only sentences their cited passages state."""
@@ -644,10 +689,10 @@ class Answerer:
             "_latency_s", 0.0
         )
 
-    def _split(self, question: str) -> list[str]:
+    def _split(self, question: str, force: bool = False) -> list[str]:
         """The separate lookups a question needs (usually just the question itself)."""
         self._split_s = 0.0
-        if not settings.split_questions or not may_be_multi_part(question):
+        if not settings.split_questions or not (force or may_be_multi_part(question)):
             return [question]
         try:
             data = self.llm.chat(
@@ -667,6 +712,78 @@ class Answerer:
             if len(q) >= 12 and q.lower() not in {p.lower() for p in parts}:
                 parts.append(q)
         return parts[:3] if len(parts) > 1 else [question]
+
+    def _missing_part(self, question: str, draft: str) -> str:
+        """A search question for the part of ``question`` the draft does not answer, or ""."""
+        try:
+            data = self.llm.chat(
+                self.model,
+                [{"role": "user", "content": GAP_PROMPT.format(question=question, draft=draft)}],
+                schema=GAP_SCHEMA,
+                num_predict=120,
+            )
+            self._gap_s += data.get("_latency_s", 0.0)
+            raw = data["message"]["content"]
+            missing = json.loads(raw[raw.index("{") : raw.rindex("}") + 1])["missing"]
+        except (OllamaError, ValueError, KeyError, TypeError):  # an unusable reply must never block the answer
+            return ""
+        missing = " ".join(str(missing).split())
+        return missing if len(missing) >= 12 and missing.lower() != question.lower() else ""
+
+    def _fill_gaps(self, question: str, text: str, hits: list[Hit], valid: set[int],
+                   mode: str) -> tuple[str, list[Hit], list[str]]:
+        """Second hop for a question that asks several things, when the draft leaves one out.
+
+        The signal is in the draft itself: it refused, it says something is not stated, or it
+        answers a several-part question from one document. The missing part is then searched
+        and answered on its own (the full question stays in the prompt, so the asker's situation
+        is kept) and the result is appended; nothing in the draft is rewritten. Without a stated
+        gap the addition is kept only if it cites a document the draft did not use.
+        """
+        self._gap_s = 0.0
+        cited_docs = {hits[n - 1].doc_id for n in valid}
+        stated = bool(text) and bool(NOT_STATED.search(text))
+        if text and not stated and len(cited_docs) > 1:
+            return text, hits, []
+        if text:
+            part = self._missing_part(question, text)
+            parts = [part] if part else []
+        else:
+            parts = self._split(question, force=True)
+            self._gap_s += self._split_s
+            parts = parts if len(parts) > 1 else []
+        flags: list[str] = []
+        key = lambda h: (h.doc_id, h.body[:200])  # noqa: E731
+        for part in parts:
+            found, _ = self._context(part, mode)
+            ctx = cap_context(found)
+            if not ctx or max(h.score for h in ctx) < settings.min_rerank_score:
+                continue
+            sub, raw = self._generate(question, ctx, correction=PART_RULE.format(part=part))
+            self._gap_s += raw.get("_latency_s", 0.0)
+            used, bad, _ = check_citations(sub, len(ctx))
+            first = SENTENCE.split(sub)[0] if sub else ""
+            if not sub or NOT_FOUND in sub or bad or not used or NOT_STATED.search(first):
+                continue
+            if text and not stated and not {ctx[n - 1].doc_id for n in used} - cited_docs:
+                continue  # no stated gap and nothing from a new document: the draft already had it
+            number: dict[int, int] = {}
+            for n in sorted(used):
+                h = ctx[n - 1]
+                at = next((i for i, x in enumerate(hits, 1) if key(x) == key(h)), 0)
+                if not at:
+                    hits = [*hits, h]
+                    at = len(hits)
+                number[n] = at
+            sub = MARKER.sub(lambda m: f"[{number[int(m.group(1))]}]", sub)
+            text = f"{text} {sub}".strip()
+            cited_docs |= {ctx[n - 1].doc_id for n in used}
+            flags.append("filled_part")
+        if flags and stated:
+            # The draft's bare "... is not stated" sentence is now answered.
+            kept = [x for x in SENTENCE.split(text) if x.strip() and not (NOT_STATED.search(x) and not MARKER.search(x))]
+            text = " ".join(kept) or text
+        return text, hits, flags
 
     def _context(self, question: str, mode: str) -> tuple[list[Hit], list[str]]:
         """Passages for one lookup: retrieve, widen to pages / table rows / guide sections, scope."""
@@ -735,10 +852,9 @@ class Answerer:
         if prompt_tokens >= settings.num_ctx - 16:
             flags.append("context_possibly_truncated")
 
-        if text.startswith(NOT_FOUND) or not text or (NOT_FOUND in text and not valid):
-            return Answer(question, REFUSAL, True, [], passages, confidence, timings, flags + ["model_refused"], self.model)
-        text = text.replace(NOT_FOUND, "").strip()
-        if settings.follow_codes:
+        refused = text.startswith(NOT_FOUND) or not text or (NOT_FOUND in text and not valid)
+        text = "" if refused else text.replace(NOT_FOUND, "").strip()
+        if text and settings.follow_codes:
             # Second hop: the draft names a visa code (a status to change to, the principal's visa)
             # whose guide page the model has not seen, so it cannot give that visa's terms.
             have = {h.doc_id for h in hits}
@@ -761,6 +877,15 @@ class Answerer:
                     hits, text, valid = more, second.strip(), v2
                     passages = [_citation(i, h) for i, h in enumerate(hits, 1)]
                     flags.append("followed_visa_code")
+        if settings.fill_gaps and mode == "hybrid+rerank" and asks_several(question):
+            text, hits, more_flags = self._fill_gaps(question, text, hits, set() if refused else valid, mode)
+            timings["gap_s"] = round(self._gap_s, 3)
+            timings["total_s"] = round(time.perf_counter() - t0, 3)
+            if more_flags:
+                flags += more_flags
+                passages = [_citation(i, h) for i, h in enumerate(hits, 1)]
+        if not text:
+            return Answer(question, REFUSAL, True, [], passages, confidence, timings, flags + ["model_refused"], self.model)
         if settings.verify:
             text, vflags, vlat = self._verify(question, text, hits)
             flags += vflags
@@ -768,6 +893,9 @@ class Answerer:
             timings["total_s"] = round(time.perf_counter() - t0, 3)
         text, guard_flags = amount_guard(question, text, hits)
         flags += guard_flags
+        if settings.list_guard:
+            text, list_flags = list_guard(question, text, hits)
+            flags += list_flags
         valid, _, coverage = check_citations(text, len(hits))
         if not valid and not any(f.startswith("amount_") for f in flags):
             flags.append("no_citations")
