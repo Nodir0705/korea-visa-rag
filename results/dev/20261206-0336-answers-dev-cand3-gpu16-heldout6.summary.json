@@ -1,0 +1,18 @@
+{
+  "generator": "gemma4:12b",
+  "questions": 103,
+  "answered_when_answerable": 1.0,
+  "refused_when_unanswerable": 0.846,
+  "refused_or_said_not_stated_when_unanswerable": 0.923,
+  "unanswerable_answered_with_claims": [
+    "VB50",
+    "VB55"
+  ],
+  "answers_citing_a_gold_page": 0.987,
+  "citation_precision_gold_page": 0.938,
+  "invalid_citation_flags": 0,
+  "latency_p50_s": 3.91,
+  "latency_p95_s": 7.19,
+  "generation_p50_s": 2.82,
+  "mean_prompt_tokens": 2396
+}

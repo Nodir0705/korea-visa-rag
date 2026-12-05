@@ -38,7 +38,7 @@ Measured on held-out questions that were written from the documents and committe
 
 Generation takes about 1.4 s (16 GB) or 0.8 s (8 GB) at the median. Most misses are incomplete lists, questions that need facts from two documents, and questions the documents can't answer where the model answers with related facts instead of saying so. The answers, the grades and the scoring script are in [`results/`](results/README.md).
 
-The questions and the grading were both done by LLMs, not by people. The guide pages show requirements as displayed for one nationality (mostly US), and answers say so.
+Set 7 is graded more strictly than the earlier sets: a two-part question with one part answered wrongly counts as wrong. The questions and the grading were both done by LLMs, not by people. The guide pages show requirements as displayed for one nationality (mostly US), and answers say so.
 
 ## Run it
 
