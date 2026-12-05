@@ -1,0 +1,787 @@
+[
+ {
+  "gid": "ffb0e4f770d8",
+  "type": "multi_hop",
+  "question": "For citizens of Oman: under which passport type does the February 2020 notice on Jeju visa-free entry list Oman among the countries required to obtain permission for extension of sojourn areas, and was Oman affected by the April 13, 2020 suspension of visa-waiver and visa-free entry?",
+  "reference": "The Jeju notice lists Oman under \"Ordinary Passports\" among the countries required to obtain permission for extension of sojourn areas. Yes: Oman is listed among the visa-free countries (Middle East: Bahrain, Oman, Saudi Arabia, Qatar, Kuwait) subject to the April 13, 2020 suspension, so Omani passport holders had to obtain a visa from a Korean diplomatic mission.",
+  "answer": "For citizens of Oman, the February 2020 notice on Jeju visa-free entry lists Oman among the countries required to obtain permission for extension of sojourn areas only under an Ordinary Passport [1]. Oman was affected by the April 13, 2020 suspension of visa-waiver and visa-free entry because it is listed as a Visa-waiver Country subject to the suspension measure [2].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "(notice) Temporary Suspension of Jeju Visa-free Entry (February 4, 2020)",
+    "page": 1
+   },
+   {
+    "n": 2,
+    "title": "Announcement on Temporary Suspension of Visa-waiver and Visa-free entry programs",
+    "page": 1
+   }
+  ]
+ },
+ {
+  "gid": "f986f24436fa",
+  "type": "multi_hop",
+  "question": "For citizens of Oman: under which passport type does the February 2020 notice on Jeju visa-free entry list Oman among the countries required to obtain permission for extension of sojourn areas, and was Oman affected by the April 13, 2020 suspension of visa-waiver and visa-free entry?",
+  "reference": "The Jeju notice lists Oman under \"Ordinary Passports\" among the countries required to obtain permission for extension of sojourn areas. Yes: Oman is listed among the visa-free countries (Middle East: Bahrain, Oman, Saudi Arabia, Qatar, Kuwait) subject to the April 13, 2020 suspension, so Omani passport holders had to obtain a visa from a Korean diplomatic mission.",
+  "answer": "Oman is listed under Ordinary Passports (25 countries) for those required to obtain permission for extension of sojourn areas in the February 2020 notice [1]. Oman was subject to the suspension of visa-waiver and visa-free entry programs as of April 13, 2020 [2][3].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "(notice) Temporary Suspension of Jeju Visa-free Entry (February 4, 2020)",
+    "page": 1
+   },
+   {
+    "n": 2,
+    "title": "Announcement on Temporary Suspension of Visa-waiver and Visa-free entry programs",
+    "page": 1
+   },
+   {
+    "n": 3,
+    "title": "Announcement on Temporary Suspension of Visa-waiver and Visa-free entry programs",
+    "page": 2
+   }
+  ]
+ },
+ {
+  "gid": "10706aa48053",
+  "type": "paraphrase",
+  "question": "i finished my degree two years ago at a university that's on the times higher education world ranking list and now i want to look for a job in korea. what do i need to give the embassy for the job seeker visa?",
+  "reference": "For the D-10-1 Job Seeker visa (graduate of a university listed on the Times' Higher World University Rankings in the recent 3 years): the Visa Application Form (Form No. 17), passport, a photo in a standard format and the fee, plus proof of education and a plan for seeking employment. For the proof of education choose one of: the degree (or a document confirming that you will receive a degree in the future), a Certificate of Education, or a certificate of your degree. The head of the Korean diplomatic mission may request additional documents.",
+  "answer": "To apply for the D-10-1 Job Seeker visa, you must submit the following documents to the embassy: 1. Visa Application Form (Form No. 17), passport, a photo in a standard format, and the fee [1]. 2. Proof of Education (you may choose one of the following: Degree, a document confirming that you will receive a degree in the future, or a Certificate of Education) [1]. 3. A plan for seeking employment [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: D-10-1 Job Seeker",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "ce73872ce47e",
+  "type": "paraphrase",
+  "question": "i finished my degree two years ago at a university that's on the times higher education world ranking list and now i want to look for a job in korea. what do i need to give the embassy for the job seeker visa?",
+  "reference": "For the D-10-1 Job Seeker visa (graduate of a university listed on the Times' Higher World University Rankings in the recent 3 years): the Visa Application Form (Form No. 17), passport, a photo in a standard format and the fee, plus proof of education and a plan for seeking employment. For the proof of education choose one of: the degree (or a document confirming that you will receive a degree in the future), a Certificate of Education, or a certificate of your degree. The head of the Korean diplomatic mission may request additional documents.",
+  "answer": "For the D-10-1 Job Seeker visa, you must submit a Visa Application Form (Form No. 17), passport, a photo in a standard format, and a fee [1]. You also need to provide proof of education, which includes your degree or a document confirming you will receive a degree in the future, along with a Certificate of Education and a Certificate of your degree (choose one) [1]. Additionally, you must submit a plan for seeking employment [1]. Your university being on the Times' Higher World University Rankings in recent 3 years makes you eligible under Case ②, but this eligibility does not change the required documents listed above [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: D-10-1 Job Seeker",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "489b0ab9066f",
+  "type": "multi_hop",
+  "question": "The E-4 guide has two Confirmation of Visa Issuance cases. Who is eligible under Case 1, and who under Case 2?",
+  "reference": "Case 1: a person who plans to provide Korean citizens or Korean companies with technologies in accordance with a license agreement under the Foreign Investment Promotion Act. Case 2: a person who plans to provide a Korean public/private company with highly advanced industrial technology which cannot be acquired in ROK, other than a technology under a license agreement set forth in the Foreign Investment Promotion Act - namely a person providing technology in a special industrial sector who is dispatched from an overseas labor service provider, or a person providing special technology adopted by a domestic industrial company.",
+  "answer": "Under Case 1, you are eligible if you are a person who plans to provide Korean citizens or Korean companies with technologies in accordance with a license agreement under the Foreign Investment Promotion Act [1]. Under Case 2, you are eligible if you are a person who plans to provide a Korean public/private company with the highly advanced industrial technology which cannot be acquired in ROK other than a technology under a license agreement set forth in the Foreign Investment Promotion Act [1]. This includes a person providing technology in a special industrial sector who is dispatched from an overseas labor service provider, and a person providing special technology adopted by a domestic industrial company [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: E-4 Technical Instructor / Technician",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "343d2a603990",
+  "type": "multi_hop",
+  "question": "The E-4 guide has two Confirmation of Visa Issuance cases. Who is eligible under Case 1, and who under Case 2?",
+  "reference": "Case 1: a person who plans to provide Korean citizens or Korean companies with technologies in accordance with a license agreement under the Foreign Investment Promotion Act. Case 2: a person who plans to provide a Korean public/private company with highly advanced industrial technology which cannot be acquired in ROK, other than a technology under a license agreement set forth in the Foreign Investment Promotion Act - namely a person providing technology in a special industrial sector who is dispatched from an overseas labor service provider, or a person providing special technology adopted by a domestic industrial company.",
+  "answer": "Under Case 1 of the Visa Issuance Confirmation (CCVI) application, you are eligible if you are a person who plans to provide Korean citizens or Korean companies with technologies in accordance with a license agreement under the Foreign Investment Promotion Act [1]. Under Case 2, you are eligible if you are a person who plans to provide a Korean public/private company with highly advanced industrial technology which cannot be acquired in ROK other than a technology under a license agreement set forth in the Foreign Investment Promotion Act [1], or a person providing technology in a special industrial sector who is dispatched from an overseas labor service provider [1], or a person providing special technology adopted by a domestic industrial company [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: E-4 Technical Instructor / Technician",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "084f6adb77fc",
+  "type": "no_answer",
+  "question": "How many days does the immigration office take to process an application for a multiple re-entry permit?",
+  "reference": "Not in the corpus. The April 2022 re-entry permit announcement only says that applications through the HiKorea e-Application service are available until 3 days prior to the departure date (excluding holidays); it gives no processing time.",
+  "answer": "I could not find this in the visa.go.kr documents I have. Please check the Korea Visa Portal or ask the Korean embassy or consulate that handles your application.",
+  "cited_passages": []
+ },
+ {
+  "gid": "06ace41e49f4",
+  "type": "multi_hop",
+  "question": "According to the C-3-2 Group Tourist guide, who is eligible for the e-visa route? And in the definitions of the Regulation on Management of Group e-Visa Application Agency, who designates a 'Group Visa application agency' and who designates a 'Group e-Visa Application Agency'?",
+  "reference": "C-3-2 e-visa: a person who is part of a tour group and gets the visa through a travel agency designated by the head of a Korean diplomatic mission abroad and approved by the Minister of Justice. Regulation, Article 2: a 'Group Visa application agency' is a travel agency, agency or other entity located in the country of residence that is designated by the head of an overseas diplomatic mission to apply for group visas; a 'Group e-Visa Application Agency' is an application agency designated to apply for group visas by the head of the Immigration office in charge of the E-Visa Center.",
+  "answer": "You are eligible to apply for this visa if you are part of a tour group who gets your visa through a travel agency designated by the head of Korean diplomatic mission abroad and approved by the Minister of Justice [1]. The head of an overseas diplomatic mission designates a \"Group Visa application agency\" [2]. The head of Immigration office in charge of the E-Visa Center designates a \"Group e-Visa Application Agency\" [2].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: C-3-2 Group Tourist",
+    "page": 0
+   },
+   {
+    "n": 2,
+    "title": "Regulation on Management of Group e-Visa Application Agency",
+    "page": 2
+   }
+  ]
+ },
+ {
+  "gid": "e83307a8dd15",
+  "type": "multi_hop",
+  "question": "According to the C-3-2 Group Tourist guide, who is eligible for the e-visa route? And in the definitions of the Regulation on Management of Group e-Visa Application Agency, who designates a 'Group Visa application agency' and who designates a 'Group e-Visa Application Agency'?",
+  "reference": "C-3-2 e-visa: a person who is part of a tour group and gets the visa through a travel agency designated by the head of a Korean diplomatic mission abroad and approved by the Minister of Justice. Regulation, Article 2: a 'Group Visa application agency' is a travel agency, agency or other entity located in the country of residence that is designated by the head of an overseas diplomatic mission to apply for group visas; a 'Group e-Visa Application Agency' is an application agency designated to apply for group visas by the head of the Immigration office in charge of the E-Visa Center.",
+  "answer": "According to the C-3-2 Group Tourist guide, you are eligible for the e-visa route if you are part of a tour group who gets your visa through a travel agency designated by the head of Korean diplomatic mission abroad and approved by the Minister of Justice [1]. In the Regulation on Management of Group e-Visa Application Agency, the head of an overseas diplomatic mission designates a 'Group Visa application agency' [2][3]. The head of Immigration office in charge of the E-Visa Center designates a 'Group e-Visa Application Agency' [2][3].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: C-3-2 Group Tourist",
+    "page": 0
+   },
+   {
+    "n": 2,
+    "title": "Regulation on Management of Group e-Visa Application Agency",
+    "page": 2
+   },
+   {
+    "n": 3,
+    "title": "Regulation on Management of Group e-Visa Application Agency",
+    "page": 3
+   }
+  ]
+ },
+ {
+  "gid": "7c08c74b8099",
+  "type": "lookup",
+  "question": "A relative lives together with a foreign diplomat (A-1) posted in Korea but does not officially belong to the diplomat's household. Which documents does the F-1-3 guide list for the embassy visa application?",
+  "reference": "① Visa Application Form (Form No. 17), passport, a photo in a standard format, fee; ② documents proving relative relation (household register booklet or hukou, Resident registration card, etc.); ③ documents proving the necessity to live together or stay for a long time.",
+  "answer": "The required documents for the F-1-3 embassy visa application are: ① Visa Application Form (Form No. 17), passport, a photo in a standard format, fee [1]. ② Documents proving relative relation (household register booklet or hukou, Resident registration card, and etc.) [1]. ③ Documents proving the necessity to live together or stay for a long time [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: F-1-3 Cohabitee of diplomat/foreign government official",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "c3cab365ceb4",
+  "type": "lookup",
+  "question": "A relative lives together with a foreign diplomat (A-1) posted in Korea but does not officially belong to the diplomat's household. Which documents does the F-1-3 guide list for the embassy visa application?",
+  "reference": "① Visa Application Form (Form No. 17), passport, a photo in a standard format, fee; ② documents proving relative relation (household register booklet or hukou, Resident registration card, etc.); ③ documents proving the necessity to live together or stay for a long time.",
+  "answer": "For the F-1-3 visa application, the required documents are: ① Visa Application Form (Form No. 17), passport, a photo in a standard format, fee [1]. ② Documents proving relative relation (household register booklet or hukou, Resident registration card, and etc.) [1]. ③ Documents proving the necessity to live together or stay for a long time [1]. The F-1-3 guide does not list documents demonstrating current employment status or official letters of cooperation, which are required for A-1 visa applicants [2].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: F-1-3 Cohabitee of diplomat/foreign government official",
+    "page": 0
+   },
+   {
+    "n": 2,
+    "title": "Visa guide: A-1 Diplomat",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "e381ab1182c2",
+  "type": "no_answer",
+  "question": "Within how many days must the head of Seoul Immigration Office decide on a group e-Visa application agency's objection to an administrative sanction?",
+  "reference": "Not in the corpus. Article 7 of the Regulation only sets a 10-day deadline for the agency to submit its objection and says the head of Seoul Immigration Office shall review it and notify the result; it gives no deadline for the decision.",
+  "answer": "I could not find this in the visa.go.kr documents I have. Please check the Korea Visa Portal or ask the Korean embassy or consulate that handles your application.",
+  "cited_passages": []
+ },
+ {
+  "gid": "2141c40b9594",
+  "type": "no_answer",
+  "question": "Within how many days must the head of Seoul Immigration Office decide on a group e-Visa application agency's objection to an administrative sanction?",
+  "reference": "Not in the corpus. Article 7 of the Regulation only sets a 10-day deadline for the agency to submit its objection and says the head of Seoul Immigration Office shall review it and notify the result; it gives no deadline for the decision.",
+  "answer": "The provided passages do not state how many days the head of Seoul Immigration Office has to decide on an objection; they only specify that the agency must submit the Application of Objection within 10 days [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Regulation on Management of Group e-Visa Application Agency",
+    "page": 9
+   }
+  ]
+ },
+ {
+  "gid": "c4f44382c222",
+  "type": "no_answer",
+  "question": "How long is the visa valid and how long is the period of stay for an E-10-1 coastal crew visa?",
+  "reference": "Not in the corpus. The E-10-1 guide page only describes who the visa is for (a seafarer assistant with a seafarer labor contract of 6 months or more with an employer in coast-wide passenger or cargo transport service) and gives no visa validity or period of stay.",
+  "answer": "I could not find this in the visa.go.kr documents I have. Please check the Korea Visa Portal or ask the Korean embassy or consulate that handles your application.",
+  "cited_passages": []
+ },
+ {
+  "gid": "bfda1e38a5ca",
+  "type": "table",
+  "question": "According to the list of apostille competent authorities, which two authorities issue apostilles in Hungary, for which documents is each responsible, and what does each charge?",
+  "reference": "The Minister of Justice is competent for public documents and legalizations executed by judicial authorities and charges 2,000 HUF (about 8 euros). The Minister for Foreign Affairs is competent for public documents and legalizations executed by other authorities and charges 5,000 HUF (equivalent of 20 euros).",
+  "answer": "The Minister of Justice of the Hungarian People's Republic is responsible for public documents and legalizations executed by judicial authorities and charges 2,000 HUF (Hungarian Forints - about 8) [1][2]. The Minister for Foreign Affairs of the Hungarian People's Republic is responsible for public documents and legalizations executed by other authorities and charges a fee of 5,000 HUF (equivalent of 20) [1][2].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Korean Immigration Apostille Convention Competent Authorities List",
+    "page": 17
+   },
+   {
+    "n": 2,
+    "title": "Korean Immigration Apostille Convention Competent Authorities List",
+    "page": 18
+   }
+  ]
+ },
+ {
+  "gid": "1e7616a8f359",
+  "type": "table",
+  "question": "According to the list of apostille competent authorities, which two authorities issue apostilles in Hungary, for which documents is each responsible, and what does each charge?",
+  "reference": "The Minister of Justice is competent for public documents and legalizations executed by judicial authorities and charges 2,000 HUF (about 8 euros). The Minister for Foreign Affairs is competent for public documents and legalizations executed by other authorities and charges 5,000 HUF (equivalent of 20 euros).",
+  "answer": "In Hungary, the Minister of Justice issues apostilles for public documents and legalizations executed by judicial authorities [1]. The Minister for Foreign Affairs issues apostilles for public documents and legalizations executed by other authorities [1]. The Minister of Justice charges 2,000 HUF (Hungarian Forints) [2]. The Minister for Foreign Affairs charges 5,000 HUF (equivalent of 20 €) [2].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Korean Immigration Apostille Convention Competent Authorities List",
+    "page": 17
+   },
+   {
+    "n": 2,
+    "title": "Korean Immigration Apostille Convention Competent Authorities List",
+    "page": 18
+   }
+  ]
+ },
+ {
+  "gid": "8d9816a78296",
+  "type": "multi_hop",
+  "question": "Through Confirmation of Visa Issuance, who can apply for the A-1 Diplomat visa and who for the A-2 Foreign Government Official visa, and what do the two guides say about whether the visa is single- or multiple-entry and how long the holder can stay?",
+  "reference": "A-1 (CCVI): officials and conference attendees of an international organization located in Korea, and their immediate family members. A-2 (CCVI): officials and conference attendees of an international organization located in Korea who are not qualified for A-1 diplomatic visas, and their immediate family members. Both guides say the same about the visa: if you want to work at the embassy/consulate of your country in Korea you can apply for a multiple-entry visa and will be allowed to stay until the end of your assignment; if you are just visiting Korea on a short-term assignment you can apply for a single-entry visa (contact the Korean Embassy or Consulate General for more information).",
+  "answer": "For the A-1 Diplomat visa, applicants eligible for Confirmation of Visa Issuance (CCVI) are officials and conference attendees of an international organization located in Korea who are not qualified for A-1 diplomatic visas, along with their immediate family members [2]. For the A-2 Foreign Government Official visa, eligible applicants are officials and conference attendees of an international organization located in Korea who are not qualified for A-1 diplomatic visas, plus their immediate family members [1]. Both guides state that if one wants to work at an embassy or consulate in Korea, a multiple-entry visa can be applied for, allowing the holder to stay until the end of their assignment [1][2]. If one is only visiting on a short-term assignment, a single-entry visa can be applied for [1][2].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: A-2 Foreign Government Official",
+    "page": 0
+   },
+   {
+    "n": 2,
+    "title": "Visa guide: A-1 Diplomat",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "b73201ea310e",
+  "type": "multi_hop",
+  "question": "Through Confirmation of Visa Issuance, who can apply for the A-1 Diplomat visa and who for the A-2 Foreign Government Official visa, and what do the two guides say about whether the visa is single- or multiple-entry and how long the holder can stay?",
+  "reference": "A-1 (CCVI): officials and conference attendees of an international organization located in Korea, and their immediate family members. A-2 (CCVI): officials and conference attendees of an international organization located in Korea who are not qualified for A-1 diplomatic visas, and their immediate family members. Both guides say the same about the visa: if you want to work at the embassy/consulate of your country in Korea you can apply for a multiple-entry visa and will be allowed to stay until the end of your assignment; if you are just visiting Korea on a short-term assignment you can apply for a single-entry visa (contact the Korean Embassy or Consulate General for more information).",
+  "answer": "For the A-1 Diplomat visa, officials and conference attendees of an international organization located in Korea and their immediate family members are eligible to apply through Confirmation of Visa Issuance (CCVI) [1]. For the A-2 Foreign Government Official visa, officials and conference attendees of an international organization located in Korea who are not qualified for A-1 diplomatic visas and their immediate family members are eligible to apply through CCVI [2]. Regarding the visa type and period of stay, both guides state that if the holder wants to work at the embassy/consulate of their country in Korea, they can apply for a multiple-entry visa and will be allowed to stay in Korea until the end of their assignment [1][2]. However, if the holder is just visiting Korea on a short-term assignment, they can apply for a single-entry visa [1][2].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: A-1 Diplomat",
+    "page": 0
+   },
+   {
+    "n": 2,
+    "title": "Visa guide: A-2 Foreign Government Official",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "76b883f347ad",
+  "type": "multi_hop",
+  "question": "The F-6-1 guide lists a Marriage Migrant Personal Statement among the basic documents. In which languages may it be written, and according to the notice on the Personal Details Form for a Marriage Migrant Visa, who must complete that form and what is the evaluation of the visa application based on?",
+  "reference": "The F-6-1 guide says the Marriage Migrant Personal Statement is written in either Korean or English. The notice on the Personal Details Form says it must be completed by the person who applies for a marriage migrant visa or a change of visa status, and that in principle the evaluation of the visa application will be based on the information provided on this form.",
+  "answer": "The Marriage Migrant Personal Statement may be written in either Korean or English [3]. The form must be completed by a person who applies for a marriage migrant visa or a change of visa status [1]. In principle, the evaluation of the visa application will be based on the information provided on this personal details form [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Personal Details Form for a Marriage Migrant Visa",
+    "page": 1
+   },
+   {
+    "n": 3,
+    "title": "Visa guide: F-6-1 Spouse of a Korean National",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "0da7efceb6c1",
+  "type": "multi_hop",
+  "question": "The F-6-1 guide lists a Marriage Migrant Personal Statement among the basic documents. In which languages may it be written, and according to the notice on the Personal Details Form for a Marriage Migrant Visa, who must complete that form and what is the evaluation of the visa application based on?",
+  "reference": "The F-6-1 guide says the Marriage Migrant Personal Statement is written in either Korean or English. The notice on the Personal Details Form says it must be completed by the person who applies for a marriage migrant visa or a change of visa status, and that in principle the evaluation of the visa application will be based on the information provided on this form.",
+  "answer": "The Marriage Migrant Personal Statement may be written in either Korean or English [3]. The Personal Details Form for a Marriage Migrant Visa must be completed by a person who apply for a marriage migrant visa or a change of visa status [1]. In principle, the evaluation of the visa application will be based on the information provided on this personal details form [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Personal Details Form for a Marriage Migrant Visa",
+    "page": 1
+   },
+   {
+    "n": 3,
+    "title": "Visa guide: F-6-1 Spouse of a Korean National",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "071740e438d5",
+  "type": "no_answer",
+  "question": "Under which agreements, or for nationals of which countries, is the C-3-5 Business Visitor (Agreement) visa issued?",
+  "reference": "Not in the corpus. The C-3-5 guide only says it is for a person who plans to enter ROK for short-term business in accordance with an agreement with ROK; it does not name the agreements or countries (the only other mention is the note 'Chile (C-3-5, D-7, D-8, D-9)' in the visa-free entry guide's list of re-entry permit exemption countries).",
+  "answer": "I could not find this in the visa.go.kr documents I have. Please check the Korea Visa Portal or ask the Korean embassy or consulate that handles your application.",
+  "cited_passages": []
+ },
+ {
+  "gid": "fe69e9093b14",
+  "type": "no_answer",
+  "question": "Under which agreements, or for nationals of which countries, is the C-3-5 Business Visitor (Agreement) visa issued?",
+  "reference": "Not in the corpus. The C-3-5 guide only says it is for a person who plans to enter ROK for short-term business in accordance with an agreement with ROK; it does not name the agreements or countries (the only other mention is the note 'Chile (C-3-5, D-7, D-8, D-9)' in the visa-free entry guide's list of re-entry permit exemption countries).",
+  "answer": "No. The C-3-5 Business Visitor (Agreement) visa is issued for persons who plan to enter ROK for short-term business in accordance with an agreement with ROK [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: C-3-5 Business Visitor (Agreement)",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "ec158d1e7d6f",
+  "type": "paraphrase",
+  "question": "im american and need an apostille on my documents for my korea visa. how much does the state department charge, and is it the same price if i get it from my state?",
+  "reference": "According to the list of apostille competent authorities, the US Department of State charges US $6. Prices vary in every state: the fees range from US $2 (Alaska) to US $25 (New Jersey).",
+  "answer": "The US Department of State charges US $6 for an apostille, though prices vary by state ranging from US $2 in Alaska to US $25 in New Jersey [1]. The US Department of State charges US $6 [1]. The fee is not the same for every state, as prices vary from US $2 in Alaska to US $25 in New Jersey [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Korean Immigration Apostille Convention Competent Authorities List",
+    "page": 59
+   }
+  ]
+ },
+ {
+  "gid": "3bf7f08ac20e",
+  "type": "paraphrase",
+  "question": "im american and need an apostille on my documents for my korea visa. how much does the state department charge, and is it the same price if i get it from my state?",
+  "reference": "According to the list of apostille competent authorities, the US Department of State charges US $6. Prices vary in every state: the fees range from US $2 (Alaska) to US $25 (New Jersey).",
+  "answer": "The US Department of State charges US $6 for an apostille, though prices vary by state ranging from US $2 in Alaska to US $25 in New Jersey [1]. The specific price charged by your state is not stated in the passages provided.",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Korean Immigration Apostille Convention Competent Authorities List",
+    "page": 59
+   }
+  ]
+ },
+ {
+  "gid": "85602f82eeff",
+  "type": "paraphrase",
+  "question": "im american and need an apostille on my documents for my korea visa. how much does the state department charge, and is it the same price if i get it from my state?",
+  "reference": "According to the list of apostille competent authorities, the US Department of State charges US $6. Prices vary in every state: the fees range from US $2 (Alaska) to US $25 (New Jersey).",
+  "answer": "The Department of State charges US $6 [1]. Prices vary on every State, with fees ranging from US $2 (Alaska) to US $25 (New Jersey) [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Korean Immigration Apostille Convention Competent Authorities List",
+    "page": 59
+   }
+  ]
+ },
+ {
+  "gid": "15b04059d515",
+  "type": "table",
+  "question": "Which fields does the Application of Objection form (Table 3) attached to the Regulation on Management of Group e-Visa Application Agency contain, and to whom is the form addressed?",
+  "reference": "The form (Application of Objection to Administrative Sanction) has the fields Name of Agency, Business License Number, Type of Sanction, Commencement Date (Period) and Reason(s) for Objection, followed by the date and the name and signature of the applicant. It states that the objection is applied for in accordance with Article 7 of the Regulation and is addressed 'To the Head of Seoul Immigration Office'.",
+  "answer": "The Application of Objection (Table 3) contains the following fields: Name of Agency, Business License Number, Type of Sanction, Commencement Date (Period), and Reason(s) for Objection [2]. The form is addressed to the Head of Seoul Immigration Office [2].",
+  "cited_passages": [
+   {
+    "n": 2,
+    "title": "Regulation on Management of Group e-Visa Application Agency",
+    "page": 14
+   }
+  ]
+ },
+ {
+  "gid": "a70dc41afe20",
+  "type": "table",
+  "question": "Which fields does the Application of Objection form (Table 3) attached to the Regulation on Management of Group e-Visa Application Agency contain, and to whom is the form addressed?",
+  "reference": "The form (Application of Objection to Administrative Sanction) has the fields Name of Agency, Business License Number, Type of Sanction, Commencement Date (Period) and Reason(s) for Objection, followed by the date and the name and signature of the applicant. It states that the objection is applied for in accordance with Article 7 of the Regulation and is addressed 'To the Head of Seoul Immigration Office'.",
+  "answer": "The Application of Objection form (Table 3) contains the following fields: Name of Agency, Business License Number, Type of Sanction, Commencement Date (Period), Reason(s) for Objection, and Name of Applicant with a signature [2]. The form is addressed to the Head of Seoul Immigration Office [2].",
+  "cited_passages": [
+   {
+    "n": 2,
+    "title": "Regulation on Management of Group e-Visa Application Agency",
+    "page": 14
+   }
+  ]
+ },
+ {
+  "gid": "ada4e5e2a3e3",
+  "type": "multi_hop",
+  "question": "Who is eligible to apply for the E-1 professor visa at an embassy, and who is eligible to apply for it as an e-visa?",
+  "reference": "Embassy: a person who is hired as a professor, an associate professor, an assistant professor, or a visiting professor in accordance with the KAIST law. E-visa: a person who plans to teach or research at a community college or higher, or an institution equivalent to the level of college, in accordance with the Higher Education Act.",
+  "answer": "For an embassy visa application, you are eligible if you are a person who is hired as a professor, an associate professor, an assistant professor, or a visiting professor in accordance with the KAIST law [1]. For an e-visa application, you are eligible if you are a person who plans to teach or research at a community college or higher, or an institution which is equivalent to the level of college, in accordance with the Higher Education Act [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: E-1 Professor",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "38f65245dfa7",
+  "type": "multi_hop",
+  "question": "Who is eligible to apply for the E-1 professor visa at an embassy, and who is eligible to apply for it as an e-visa?",
+  "reference": "Embassy: a person who is hired as a professor, an associate professor, an assistant professor, or a visiting professor in accordance with the KAIST law. E-visa: a person who plans to teach or research at a community college or higher, or an institution equivalent to the level of college, in accordance with the Higher Education Act.",
+  "answer": "For an embassy visa application, you are eligible if you are hired as a professor, associate professor, assistant professor, or visiting professor in accordance with KAIST law [1]. For an e-visa application, you are eligible if you plan to teach or research at a community college or higher, or an institution equivalent to the level of college, in accordance with the Higher Education Act [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: E-1 Professor",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "a040d0df97a0",
+  "type": "table",
+  "question": "Which European countries were still eligible for visa-free entry to Korea after April 13, 2020, both among the visa-waiver countries and among the visa-free countries/regions?",
+  "reference": "Visa-waiver countries (3): Malta, Ireland, United Kingdom. Visa-free countries/regions (6): Monaco, Vatican City State, San Marino, Andorra, Albania, Slovenia.",
+  "answer": "After April 13, 2020, seven European countries were eligible for visa-waiver entry: Malta, Ireland, and the United Kingdom [2]. Additionally, six European countries/regions were eligible for visa-free entry after that date: Monaco, Vatican City State, San Marino, Andorra, Albania, and Slovenia [2].",
+  "cited_passages": [
+   {
+    "n": 2,
+    "title": "Announcement on Temporary Suspension of Visa-waiver and Visa-free entry programs",
+    "page": 2
+   }
+  ]
+ },
+ {
+  "gid": "b49fb7535dc1",
+  "type": "table",
+  "question": "Which European countries were still eligible for visa-free entry to Korea after April 13, 2020, both among the visa-waiver countries and among the visa-free countries/regions?",
+  "reference": "Visa-waiver countries (3): Malta, Ireland, United Kingdom. Visa-free countries/regions (6): Monaco, Vatican City State, San Marino, Andorra, Albania, Slovenia.",
+  "answer": "The European countries still eligible for visa-free entry after April 13, 2020, among the visa-waiver countries are Malta, Ireland, and United Kingdom [2]. The European countries still eligible for visa-free entry after April 13, 2020, among the visa-free countries/regions are Monaco, Vatican City State, San Marino, Andorra, Albania, and Slovenia [2].",
+  "cited_passages": [
+   {
+    "n": 2,
+    "title": "Announcement on Temporary Suspension of Visa-waiver and Visa-free entry programs",
+    "page": 2
+   }
+  ]
+ },
+ {
+  "gid": "01c5d8253d62",
+  "type": "no_answer",
+  "question": "Which countries have a working holiday agreement with Korea so that their citizens can apply for the H-1 visa?",
+  "reference": "Not in the corpus. The H-1 guide only says the applicant must be a citizen of a country that has signed a working holiday agreement or memorandum of understanding (MOU) with the Republic of Korea; it names some countries only in connection with fee, insurance and criminal record rules, not a list of agreement countries.",
+  "answer": "Citizens of countries that have signed a memorandum of understanding (MOU) or other agreement regarding the Working Holiday policy are eligible to apply for the H-1 visa [1]. The specific list of countries with such agreements is not provided in the passage, so the exact countries cannot be identified from the text.",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: H-1 Working Holiday",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "7f9acd87a8d4",
+  "type": "no_answer",
+  "question": "Which countries have a working holiday agreement with Korea so that their citizens can apply for the H-1 visa?",
+  "reference": "Not in the corpus. The H-1 guide only says the applicant must be a citizen of a country that has signed a working holiday agreement or memorandum of understanding (MOU) with the Republic of Korea; it names some countries only in connection with fee, insurance and criminal record rules, not a list of agreement countries.",
+  "answer": "The passages do not list the specific countries that have signed a working holiday agreement or memorandum of understanding (MOU) with the Republic of Korea [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: H-1 Working Holiday",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "c75c39d37eaf",
+  "type": "multi_hop",
+  "question": "For the F-1-23 household assistant of a high-tech investor, how do the embassy route and the Confirmation of Visa Issuance route differ in (a) the amount the foreign investor must have invested and (b) the period of stay granted?",
+  "reference": "(a) Embassy: the foreign investor has invested $100,000 or more in high tech information business; Confirmation of Visa Issuance: the investor has invested more than $100,000 and less than $500,000 in an advanced IT business (in both, the investor has acquired D-8, F-2 or F-5 status). (b) Embassy: period of stay granted initially for up to 1 year; Confirmation of Visa Issuance: up to 90 days. Both give a single-entry visa valid for 3 months.",
+  "answer": "For the F-1-23 household assistant visa, the foreign investor investment amount differs by route: the embassy route requires an investment of $100,000 or more [1], while the CCVI route requires an investment more than $100,000 and less than $500,000 [2]. The period of stay granted also differs: the embassy route grants up to 1 year initially [1], whereas the CCVI route grants up to 90 days [2].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: F-1-23 Household assistant of high-tech investor",
+    "page": 0
+   },
+   {
+    "n": 2,
+    "title": "Visa guide: F-1-23 Household assistant of high-tech investor",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "0e85c07f732c",
+  "type": "multi_hop",
+  "question": "For the F-1-23 household assistant of a high-tech investor, how do the embassy route and the Confirmation of Visa Issuance route differ in (a) the amount the foreign investor must have invested and (b) the period of stay granted?",
+  "reference": "(a) Embassy: the foreign investor has invested $100,000 or more in high tech information business; Confirmation of Visa Issuance: the investor has invested more than $100,000 and less than $500,000 in an advanced IT business (in both, the investor has acquired D-8, F-2 or F-5 status). (b) Embassy: period of stay granted initially for up to 1 year; Confirmation of Visa Issuance: up to 90 days. Both give a single-entry visa valid for 3 months.",
+  "answer": "For the F-1-23 household assistant of a high-tech investor, the differences are as follows: (a) Investment Amount: For the embassy visa application, the foreign investor must have invested $100,000 or more [1]. For the Visa Issuance Confirmation (CCVI) application, the foreign investor must have invested more than $100,000 and less than $500,000 [2]. (b) Period of Stay: For the embassy visa application, periods of stay will be granted initially for up to 1 year [1]. For the Visa Issuance Confirmation (CCVI) application, periods of stay will be granted for up to 90 days [2].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: F-1-23 Household assistant of high-tech investor",
+    "page": 0
+   },
+   {
+    "n": 2,
+    "title": "Visa guide: F-1-23 Household assistant of high-tech investor",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "5dd97fb4f7b7",
+  "type": "table",
+  "question": "According to the list of apostille competent authorities, who issues apostilles for federal documents in Mexico, how are state documents handled, and what price is given?",
+  "reference": "For federal documents the designated authorities (as per 30 November 2004) are the Dirección de Coordinación Política con los Poderes de la Unión and the Subdirección de Formalización y Control (at the Secretaría de Gobernación). For state documents there are 32 competent authorities designated to issue apostilles (the 31 states and the Federal District). The price given is 442.00 pesos mexicanos per apostille for federal documents; state prices are not listed in the document (it only refers to a separate link).",
+  "answer": "For federal documents in Mexico, the Dirección de Coordinación Política con los Poderes de la Unión and the Subdirección de Formalización y Control are the designated competent authorities [3]. State documents are handled by 32 competent authorities, with contact details available via a link to access information for all states and the Federal District [3]. The price for federal document apostilles is 442.00 Mexican pesos per document [1]. There is no charge for apostilles issued by local district or prefecture courts in Spain, though judicial documents there incur a fee of 0.50 € [4].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Korean Immigration Apostille Convention Competent Authorities List",
+    "page": 25
+   },
+   {
+    "n": 3,
+    "title": "Korean Immigration Apostille Convention Competent Authorities List",
+    "page": 24
+   },
+   {
+    "n": 4,
+    "title": "Korean Immigration Apostille Convention Competent Authorities List",
+    "page": 17
+   }
+  ]
+ },
+ {
+  "gid": "c53c560fad43",
+  "type": "table",
+  "question": "According to the list of apostille competent authorities, who issues apostilles for federal documents in Mexico, how are state documents handled, and what price is given?",
+  "reference": "For federal documents the designated authorities (as per 30 November 2004) are the Dirección de Coordinación Política con los Poderes de la Unión and the Subdirección de Formalización y Control (at the Secretaría de Gobernación). For state documents there are 32 competent authorities designated to issue apostilles (the 31 states and the Federal District). The price given is 442.00 pesos mexicanos per apostille for federal documents; state prices are not listed in the document (it only refers to a separate link).",
+  "answer": "The Dirección de Coordinación Política con los Poderes de la Unión and the Subdirección de Formalización y Control issue apostilles for federal documents in Mexico [3]. There are 32 competent authorities designated to issue apostilles for state documents [3]. The price for federal documents is 442.00 pesos mexicanos per apostille [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Korean Immigration Apostille Convention Competent Authorities List",
+    "page": 25
+   },
+   {
+    "n": 3,
+    "title": "Korean Immigration Apostille Convention Competent Authorities List",
+    "page": 24
+   }
+  ]
+ },
+ {
+  "gid": "2c6caa5ec562",
+  "type": "no_answer",
+  "question": "Do my Korean husband and I have to attend an interview at the embassy for the F-6-1 spouse visa?",
+  "reference": "Not in the corpus. The F-6-1 guide lists the required documents (basic documents, income and residency, language, international marriage introduction program) and the visa validity, but says nothing about an interview.",
+  "answer": "No, the passages do not state that applicants for the F-6-1 spouse visa must attend an interview at the embassy. The document lists required documents and eligibility criteria but does not mention an interview requirement [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: F-6-1 Spouse of a Korean National",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "44f47049d7e2",
+  "type": "no_answer",
+  "question": "Do my Korean husband and I have to attend an interview at the embassy for the F-6-1 spouse visa?",
+  "reference": "Not in the corpus. The F-6-1 guide lists the required documents (basic documents, income and residency, language, international marriage introduction program) and the visa validity, but says nothing about an interview.",
+  "answer": "I could not find this in the visa.go.kr documents I have. Please check the Korea Visa Portal or ask the Korean embassy or consulate that handles your application.",
+  "cited_passages": []
+ },
+ {
+  "gid": "5d97cd2a3326",
+  "type": "no_answer",
+  "question": "What documents do I need to apply for the E-2-2 teaching assistant visa?",
+  "reference": "Not in the corpus. The E-2-2 guide page only gives an overview (a person who has signed an employment contract with the Minister of Education or the superintendent of a school district to teach foreign language at an elementary, middle or high school as an assistant teacher) and lists no required documents.",
+  "answer": "I could not find this in the visa.go.kr documents I have. Please check the Korea Visa Portal or ask the Korean embassy or consulate that handles your application.",
+  "cited_passages": []
+ },
+ {
+  "gid": "938c7c72ceb4",
+  "type": "paraphrase",
+  "question": "my korean partner and i never registered our marriage but we lived together and had a daughter. we split up, she lives with me and i want to raise her in korea. for the child raising visa what do i hand in to prove shes our kid?",
+  "reference": "For the F-6-2 visa you submit documents proving the family (biological) relation: the Basic Certificate of the child, a Birth Certificate, a DNA test result confirmation or a family relation certificate. Because the child was born through a de facto couple, you must also submit documents proving the related facts.",
+  "answer": "To prove your child's relation for the Child Raising visa (F-6-2), you must submit documents proving the family (biological) relation, which include a Basic Certificate of the child, Birth Certificate, DNA test result confirmation, or a family relation certificate [1]. If your daughter was born through a de facto couple, you must also submit documents proving related facts [1]. Note that these requirements apply to the F-6-2 visa for parents raising a minor child born after a marriage with a Korean (including de facto marriage) who does not qualify for an F-6-1 spouse visa [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: F-6-2 Child Raising",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "b538a1126054",
+  "type": "paraphrase",
+  "question": "my korean partner and i never registered our marriage but we lived together and had a daughter. we split up, she lives with me and i want to raise her in korea. for the child raising visa what do i hand in to prove shes our kid?",
+  "reference": "For the F-6-2 visa you submit documents proving the family (biological) relation: the Basic Certificate of the child, a Birth Certificate, a DNA test result confirmation or a family relation certificate. Because the child was born through a de facto couple, you must also submit documents proving the related facts.",
+  "answer": "To prove the child's relation for the F-6-2 Child Raising visa, you must submit documents proving the family (biological) relation, which include the Basic Certificate of the child, Birth Certificate, DNA test result confirmation, or family relation certificate [1]. Because the child was born through a de facto couple, you must also submit documents proving related facts [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: F-6-2 Child Raising",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "dfd8217e8619",
+  "type": "multi_hop",
+  "question": "Which F-4 category covers the president of an overseas Koreans organization, which covers a middle school teacher, and what nationality condition do both categories share?",
+  "reference": "F-4-19 (Representative of overseas Koreans organization) covers the president or vice president of a culture and arts organization, or of an organization of overseas Koreans notarized by the responsible country. F-4-21 (Teacher) covers a university professor (including associate professor and lecturer) or a teacher at an elementary/middle/high school. Both are for an overseas Korean with a foreign nationality of a country notified by the Minister of Justice of ROK.",
+  "answer": "The F-4-19 Representative of overseas Koreans organization category covers the president of an overseas Koreans organization [1]. The F-4-21 Teacher category covers a teacher at an elementary/middle/high school [2]. Both categories share the condition of being an Overseas Korean with a foreign nationality of a country notified by the Minister of Justice of ROK [1][2].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: F-4-19 Representative of overseas Koreans organization",
+    "page": 0
+   },
+   {
+    "n": 2,
+    "title": "Visa guide: F-4-21 Teacher",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "51e9d840179f",
+  "type": "multi_hop",
+  "question": "Which F-4 category covers the president of an overseas Koreans organization, which covers a middle school teacher, and what nationality condition do both categories share?",
+  "reference": "F-4-19 (Representative of overseas Koreans organization) covers the president or vice president of a culture and arts organization, or of an organization of overseas Koreans notarized by the responsible country. F-4-21 (Teacher) covers a university professor (including associate professor and lecturer) or a teacher at an elementary/middle/high school. Both are for an overseas Korean with a foreign nationality of a country notified by the Minister of Justice of ROK.",
+  "answer": "The F-4-19 category covers the president of an overseas Korean organization [1]. The F-4-21 category covers a teacher at a middle school [2]. Both categories require the applicant to be an Overseas Korean with a foreign nationality of a country notified by the Minister of Justice of ROK [1][2].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: F-4-19 Representative of overseas Koreans organization",
+    "page": 0
+   },
+   {
+    "n": 2,
+    "title": "Visa guide: F-4-21 Teacher",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "44857bd95d82",
+  "type": "lookup",
+  "question": "What documents are required for an E-5 professional visa applied for through Confirmation of Visa Issuance?",
+  "reference": "① Application form for Confirmation of Visa Issuance (Form No. 21), a copy of passport, a photo in a standard format; ② a document explaining the purpose of the invitation; ③ a degree certificate and a copy of the license; ④ a recommendation letter from the head of a respective government organization, or a document proving the necessity of the employment (if you wish to work in a Korean Free Economic Zone, you must submit an employment recommendation letter or a document proving the necessity of employment issued by the respective mayor or provincial governor); ⑤ an employment contract.",
+  "answer": "The required documents for an E-5 professional visa applied through Confirmation of Visa Issuance are: 1. Application form for Confirmation of Visa Issuance (Form No. 21), a copy of passport, and a photo in a standard format [1]. 2. A document explaining the purpose of an invitation [1]. 3. A degree certificate and a copy of license [1]. A recommendation letter from the head of a respective government organization, or a document proving the necessity of the employment [1]. 5. An employment contract [1]. If you wish to work in a Korean Free Economic Zone, you must submit an employment recommendation letter or a document proving the necessity of employment issued by the respective mayor or provincial governor [1]. If a representative is hired, they must submit a Power of Attorney from the applicant, their employment certificate, and a copy of ID Card [1]. The head of Immigration Office may request additional documents if deemed necessary to review the purpose of entry, validity of an invitation, and qualification of the inviting organization or invitee [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: E-5 Professional",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "d330b80304b6",
+  "type": "lookup",
+  "question": "What documents are required for an E-5 professional visa applied for through Confirmation of Visa Issuance?",
+  "reference": "① Application form for Confirmation of Visa Issuance (Form No. 21), a copy of passport, a photo in a standard format; ② a document explaining the purpose of the invitation; ③ a degree certificate and a copy of the license; ④ a recommendation letter from the head of a respective government organization, or a document proving the necessity of the employment (if you wish to work in a Korean Free Economic Zone, you must submit an employment recommendation letter or a document proving the necessity of employment issued by the respective mayor or provincial governor); ⑤ an employment contract.",
+  "answer": "The required documents are: ① Application form for Confirmation of Visa Issuance (Form No. 21), a copy of passport, a photo in a standard format [1]. ② A document explaining the purpose of an invitation [1]. ③ A degree certificate and a copy of license [1]. ④ A recommendation letter from the head of a respective government organization, or a document proving the necessity of the employment [1]. - If you wish to work in Korean Free Economic Zone, you must submit an employment recommendation letter or a document proving the necessity of employment issued by the respective mayor or provincial governor [1]. ⑤ An employment contract [1]. If a representative is hired, he/she must submit a Power of Attorney from an applicant, his/her employment certificate and A copy of ID Card [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: E-5 Professional",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "7a6778fea4ce",
+  "type": "table",
+  "question": "According to the February 2016 notice on the TB test certificate, which persons are exempt from submitting the certificate, and under what conditions?",
+  "reference": "Exempt are: Diplomat (A-1), Foreign Government Official (A-2) and International Agreement (A-3) status holders; children aged 5 and under; Non-professional (E-9), Maritime Crew (E-10), Work and Visit (H-2) and other visa holders who already submitted the certificate including the TB test result when applying for alien registration on March 2, 2016 or after (however, those who applied for alien registration on March 1, 2016 or before still have to submit the certificate to extend their stay period); Marriage Migrant (F-6), spouse of a permanent resident (F-2-3) or other visa holders who already submitted the certificate including the TB test result to acquire the status (granted on March 2, 2016 or after) and apply for extension of stay period, etc.; and short-term status holders who apply for extension of stay period.",
+  "answer": "According to the February 2016 notice, persons exempt from submitting the TB test certificate include diplomats (A-1), foreign government officials (A-2), and international agreement holders (A-3) [1]. Children aged 5 and under are also exempt [1]. Nationals of high TB-burden countries who live in one of those countries and apply for a long-term visa (stay period of 91 days or longer) at a diplomatic mission are required to submit the certificate, but nationals living outside high TB-burden countries are not required to submit it [2]. Short-term status holders who already submitted the certificate including the TB test result when applying for alien registration on March 2, 2016, or after, are exempt from submission [1]. However, if they applied for alien registration on March 1, 2016, or before, they must still submit the certificate to extend their stay period [1]. Non-professional (E-9), maritime crew (E-10), work and visit (H-2) visa holders who already submitted the certificate including the TB test result when applying for alien registration on March 2, 2016, or after, are exempt from submission [1]. If they applied for alien registration on March 1, 2016, or before, they must still submit the certificate to extend their stay period [1]. Marriage migrant (F-6) visa holders, spouses of permanent residents (F-2-3), and other visa holders who already submitted the certificate including the TB test result to acquire a status granted on March 2, 2016, or after, and apply for an extension of stay period, are exempt from submission [1]. Short-term status holders who apply for an extension of stay period are also exempt from submission [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Requirement for Tuberculosis (TB) Test Certificate Submission",
+    "page": 2
+   },
+   {
+    "n": 2,
+    "title": "Requirement for Tuberculosis (TB) Test Certificate Submission",
+    "page": 1
+   }
+  ]
+ },
+ {
+  "gid": "cfee0fae5f69",
+  "type": "table",
+  "question": "According to the February 2016 notice on the TB test certificate, which persons are exempt from submitting the certificate, and under what conditions?",
+  "reference": "Exempt are: Diplomat (A-1), Foreign Government Official (A-2) and International Agreement (A-3) status holders; children aged 5 and under; Non-professional (E-9), Maritime Crew (E-10), Work and Visit (H-2) and other visa holders who already submitted the certificate including the TB test result when applying for alien registration on March 2, 2016 or after (however, those who applied for alien registration on March 1, 2016 or before still have to submit the certificate to extend their stay period); Marriage Migrant (F-6), spouse of a permanent resident (F-2-3) or other visa holders who already submitted the certificate including the TB test result to acquire the status (granted on March 2, 2016 or after) and apply for extension of stay period, etc.; and short-term status holders who apply for extension of stay period.",
+  "answer": "The following persons are exempt from submitting the certificate: - Diplomat (A-1), Foreign Government Official (A-2), and International Agreement (A-3) status holders [1]. - Children aged 5 and under [1]. - Non-professional (E-9), Maritime Crew (E-10), Work and Visit (H-2), and other visa holders who already submitted the certificate including TB test result when applying for alien registration on March 2, 2016 or after [1]. - Marriage Migrant (F-6), spouse of a permanent resident (F-2-3), or other visa holders who already submitted the certificate including TB test result to acquired the status (granted on March 2, 2016 or after) and apply for extension of stay period, etc. [1]. - Short-term status holders who apply for extension of stay period [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Requirement for Tuberculosis (TB) Test Certificate Submission",
+    "page": 2
+   }
+  ]
+ },
+ {
+  "gid": "6d7b18bd9b9b",
+  "type": "no_answer",
+  "question": "How much training allowance must a host company pay a D-3-11 industrial trainee per month?",
+  "reference": "Not in the corpus. The D-3-11 guide lists the trainee requirements and required documents (training course plan, letter of guarantee from the inviter, etc.) but states no allowance amount.",
+  "answer": "I could not find this in the visa.go.kr documents I have. Please check the Korea Visa Portal or ask the Korean embassy or consulate that handles your application.",
+  "cited_passages": []
+ },
+ {
+  "gid": "851e0034567b",
+  "type": "table",
+  "question": "On the Personal Details Form for a Marriage Migrant Visa, which columns does the family table in section 2 have, whom must it cover, and what do you do if there is not enough space?",
+  "reference": "The table has the columns Relations, Family name, Given name, Date of birth, and Whether aware of your marriage or not (Know / Doesn't Know). It has rows for the father and the mother and further rows for others: if you have any siblings or children you give brief details on each of them, and if you need more space you attach another sheet of paper. (For a deceased family member, \"DECEASED\" is written in the Date of birth column.)",
+  "answer": "The family table in section 2 of the Personal Details Form for a Marriage Migrant Visa has columns for: Family name, Given name, Date of birth, Whether aware of your marriage or not, Father (Know/Doesn't Know), Mother (Know/Doesn't Know), Name of previous spouse, Date of birth of previous spouse, Nationality of previous spouse, Marriage period, Name of child, Date of birth of child, Nationality of child, Person charged with custody of child, and Relation to you [1]. The table must cover all parents, brothers, sisters, and children if the applicant has any siblings or children [1]. If there is not enough space on the form, you must attach another sheet of paper [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Personal Details Form for a Marriage Migrant Visa",
+    "page": 2
+   }
+  ]
+ },
+ {
+  "gid": "d57a4d835525",
+  "type": "table",
+  "question": "On the Personal Details Form for a Marriage Migrant Visa, which columns does the family table in section 2 have, whom must it cover, and what do you do if there is not enough space?",
+  "reference": "The table has the columns Relations, Family name, Given name, Date of birth, and Whether aware of your marriage or not (Know / Doesn't Know). It has rows for the father and the mother and further rows for others: if you have any siblings or children you give brief details on each of them, and if you need more space you attach another sheet of paper. (For a deceased family member, \"DECEASED\" is written in the Date of birth column.)",
+  "answer": "The family table in section 2 of the Personal Details Form for a Marriage Migrant Visa includes the columns for Relation to you, Family name, Given name, Date of birth, and Whether aware of your marriage or not [1]. It must cover the applicant's parents, brothers or sisters, and children [1]. If there is not enough space, you should attach another sheet of paper [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Personal Details Form for a Marriage Migrant Visa",
+    "page": 2
+   }
+  ]
+ },
+ {
+  "gid": "22948eb010c2",
+  "type": "no_answer",
+  "question": "How many working days does the US Department of State take to issue an apostille?",
+  "reference": "Not in the corpus. The United States entry in the list of apostille competent authorities gives the authorities, contact details and the fee (the Department of State charges US $6) but no processing time.",
+  "answer": "I could not find this in the visa.go.kr documents I have. Please check the Korea Visa Portal or ask the Korean embassy or consulate that handles your application.",
+  "cited_passages": []
+ }
+]

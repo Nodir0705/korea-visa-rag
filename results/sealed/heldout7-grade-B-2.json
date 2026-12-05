@@ -1,0 +1,373 @@
+[
+ {
+  "gid": "90a3ecb67329",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/F-1-13.md (CCVI): \"④ Documents demonstrating the living expenses (i.e. a Balance Statement proving that the standard amount of money has been deposited for at least 1 month)\""
+ },
+ {
+  "gid": "5b6a73bd3861",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/F-1-13.md (CCVI): \"④ Documents demonstrating the living expenses (i.e. a Balance Statement proving that the standard amount of money has been deposited for at least 1 month)\""
+ },
+ {
+  "gid": "206fa02d20f7",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/C-3-1.md (CCVI Case 1): \"⑦ A certificate of family relations (only when you apply for accompanying family)\"; \"② Certified copy of real estate register, a real-estate contract (for a person registered)\""
+ },
+ {
+  "gid": "cb06e6d30251",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/C-3-1.md (CCVI Case 1): \"⑦ A certificate of family relations (only when you apply for accompanying family)\"; \"② Certified copy of real estate register, a real-estate contract (for a person registered)\""
+ },
+ {
+  "gid": "3e49a5a8a54a",
+  "ans_ok": "partly",
+  "q_valid": "yes",
+  "note": "The list leaves out item 3.6 Status of Stay; the form section has six items (3.1 to 3.6).",
+  "evidence": "text/707f31dc69f0.txt p.1: \"3.5 ... Change of Passport(within recent 3 months) ... 3.6 체류자격 Status of Stay\""
+ },
+ {
+  "gid": "8fdb2e0cc4f6",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "text/707f31dc69f0.txt p.1: \"3.1 사증발급인정번호 Confirmation No. 3.2 발급일 Issue Date ... 3.6 체류자격 Status of Stay\""
+ },
+ {
+  "gid": "34e074ea21d0",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/C-3-9.md (Embassy Case 3): \"one of the OECD member countries (22 in total) holding a Visitor visa (excluding Group visa)\"; searched data/pages/en and data/text for \"OECD\": no list of the 22 countries anywhere."
+ },
+ {
+  "gid": "7cc531317c14",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/C-3-9.md (Embassy Case 3): \"one of the OECD member countries (22 in total) holding a Visitor visa (excluding Group visa)\"; searched data/pages/en and data/text for \"OECD\": no list of the 22 countries anywhere."
+ },
+ {
+  "gid": "10cfeba060cf",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/C-4.md (Embassy Case 5): \"** An employment recommendation letter from respective athletic clubs (associations) for athletes, coaches, judges OR an official document requesting for a visa cooperation from the Minister of respective departments OR a document explaining the purposes and outlines of invitations/businesses OR a confirmation issuance from the host institution\""
+ },
+ {
+  "gid": "3d3820348e6f",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/C-4.md (Embassy Case 5): \"** An employment recommendation letter from respective athletic clubs (associations) for athletes, coaches, judges OR an official document requesting for a visa cooperation from the Minister of respective departments OR a document explaining the purposes and outlines of invitations/businesses OR a confirmation issuance from the host institution\""
+ },
+ {
+  "gid": "b91b980b4111",
+  "ans_ok": "no",
+  "q_valid": "yes",
+  "note": "Says the table lists no European countries; the table has a Europe row with 11 entries, three marked 90 days (Croatia, Slovenia, Serbia).",
+  "evidence": "pages/B-2-1.md: \"| Europe | Andorra, Monaco, San Marino, Cyprus, Albania, Croatia(90days), Slovenia(90days), Vatican, Bosnia and Herzegovina, Serbia(90days), Montenegro |\""
+ },
+ {
+  "gid": "4c4e6fd9e8b3",
+  "ans_ok": "no",
+  "q_valid": "yes",
+  "note": "Refuses although the guide table has a Europe row: 11 entries, with Croatia, Slovenia and Serbia marked 90 days.",
+  "evidence": "pages/B-2-1.md: \"| Europe | Andorra, Monaco, San Marino, Cyprus, Albania, Croatia(90days), Slovenia(90days), Vatican, Bosnia and Herzegovina, Serbia(90days), Montenegro |\""
+ },
+ {
+  "gid": "578b371cdf35",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/D-4-5.md: \"a cooking academy in ROK which has been designated by the Minister of Food, Agriculture, Forestry and Fisheries (MIFAFF)\"; searched data/pages/en and data/text for cooking academy / Korean cuisine: no academy is named."
+ },
+ {
+  "gid": "919dae7aa824",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/D-4-5.md: \"a cooking academy in ROK which has been designated by the Minister of Food, Agriculture, Forestry and Fisheries (MIFAFF)\"; searched data/pages/en and data/text for cooking academy / Korean cuisine: no academy is named."
+ },
+ {
+  "gid": "0ed650fbd114",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/E-3.md (CCVI Case 3): \"④ An employment recommendation from the Minister of Education, Science and Technology of ROK\"; \"③ An employment contract, or confirmation of prospective employment\""
+ },
+ {
+  "gid": "fbabb505c789",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/E-3.md (CCVI Case 3): \"④ An employment recommendation from the Minister of Education, Science and Technology of ROK\"; \"③ An employment contract, or confirmation of prospective employment\""
+ },
+ {
+  "gid": "0508e9f4e307",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/F-3-1.md (Embassy): \"if you are applying together with the principal applicant of a certain type of D-category visa), you can submit other financial documents instead.\""
+ },
+ {
+  "gid": "ab97ae154be3",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/F-3-1.md (Embassy): \"if you are applying together with the principal applicant of a certain type of D-category visa), you can submit other financial documents instead.\""
+ },
+ {
+  "gid": "1d2c4bec5e2b",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "text/78db7641ce7e.txt p.1: \"3.2 여권번호 Passport No. 3.3 발급국가 Country of Passport 3.4 발급지 Place of Issue 3.5 발급일자 Date of Issue 3.6 기간만료일 Date Of Expiry\"; \"b) 여권번호 Passport No. c) 발급국가 Country of Passport d) 기간만료일 Date of Expiry\""
+ },
+ {
+  "gid": "a382a2c376d9",
+  "ans_ok": "no",
+  "q_valid": "yes",
+  "note": "Says Form No. 17 has no Passport Information section; the form has section 3 PASSPORT INFORMATION with items 3.1 to 3.7.",
+  "evidence": "text/78db7641ce7e.txt p.1: \"3. 여권정보 / PASSPORT INFORMATION 3.1 여권종류 Passport Type\""
+ },
+ {
+  "gid": "b674117c8f6c",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/G-1-10.md (Embassy): \"2. A family member or a caregiver who are required to accompany a patient for assistance. * An immediate family member for nursing or a caregiver\""
+ },
+ {
+  "gid": "ef745e695cca",
+  "ans_ok": "partly",
+  "q_valid": "yes",
+  "note": "Eligibility is otherwise right, but it drops the guide's qualifier that the accompanying family member means an immediate family member for nursing, so the eligible group is stated more broadly than the source.",
+  "evidence": "pages/G-1-10.md (Embassy): \"* An immediate family member for nursing or a caregiver\""
+ },
+ {
+  "gid": "dc8505a9de19",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/F-6-1.md (Embassy): \"( If the certificate cannot be issued in accordance with national legislations of the migrant's country, this requirement can be dropped )\"; \"6. documents proving your ability to speak the respective language 7. Documents proving you had lived abroad before for one year or more\""
+ },
+ {
+  "gid": "89f478b58775",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/F-6-1.md (Embassy): \"( If the certificate cannot be issued in accordance with national legislations of the migrant's country, this requirement can be dropped )\"; \"6. documents proving your ability to speak the respective language 7. Documents proving you had lived abroad before for one year or more\""
+ },
+ {
+  "gid": "a43f7f0f6fac",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "text/02997dfa266b.txt p.2: \"as well as to those with a bachelor’s or higher degree from Korea, or with a Master’s degree or higher from overseas\"; pages/C-3-9.md (Embassy Case 3, 10 years): \"2) A holder of domestic bachelor’s degree (or higher) from a university (including graduates) or a holder of foreign master’s degree\""
+ },
+ {
+  "gid": "ecfb23f9e217",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "text/02997dfa266b.txt p.2: \"as well as to those with a bachelor’s or higher degree from Korea, or with a Master’s degree or higher from overseas\"; pages/C-3-9.md (Embassy Case 3, 10 years): \"2) A holder of domestic bachelor’s degree (or higher) from a university (including graduates) or a holder of foreign master’s degree\""
+ },
+ {
+  "gid": "80c1389adaf0",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/D-3-11.md (CCVI): \"※ if there is a Korean diplomatic mission in an applicant's country, ① and ② need to be authenticated by consular officers\""
+ },
+ {
+  "gid": "cc9ec1dad1cb",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/D-3-11.md (CCVI): \"※ if there is a Korean diplomatic mission in an applicant's country, ① and ② need to be authenticated by consular officers\""
+ },
+ {
+  "gid": "395f1bc3389b",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/D-3-12.md: \"- A copy of technology export agreement in Korean\"; pages/D-3-13.md: \"- An approval for a plant export (including an approval for amendment)\""
+ },
+ {
+  "gid": "5108ee819dfb",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/D-3-12.md: \"- A copy of technology export agreement in Korean\"; pages/D-3-13.md: \"- An approval for a plant export (including an approval for amendment)\""
+ },
+ {
+  "gid": "1eeae6f88ea7",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/B-2-1.md: \"The list of group tourists must be submitted no later than 48 hours before entry into Korea\"; \"through the Incheon, Gimpo, Gimhae, Daegu, Chengju, Yangyang, or Muan Airport (the Jeju Airport not included)\"; text/1f9dd47d0d65.txt p.2 (2015-07-01 press release): \"staying in the country for a maximum of 15 days\""
+ },
+ {
+  "gid": "7410a5371f18",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/B-2-1.md: \"The list of group tourists must be submitted no later than 48 hours before entry into Korea\"; \"through the Incheon, Gimpo, Gimhae, Daegu, Chengju, Yangyang, or Muan Airport (the Jeju Airport not included)\"; text/1f9dd47d0d65.txt p.2 (2015-07-01 press release): \"staying in the country for a maximum of 15 days\""
+ },
+ {
+  "gid": "1a4e65ad35eb",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/C-3-1.md (Embassy Case 1): \"6. A household assistant, hired by Korean citizen whose living base is located abroad\"; \"② A document (or an invitation letter) demonstrating the purpose of entry such as attending an event or taking a training program.\""
+ },
+ {
+  "gid": "2871e3d6f6e5",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/C-3-1.md (Embassy Case 1): \"6. A household assistant, hired by Korean citizen whose living base is located abroad\"; \"② A document (or an invitation letter) demonstrating the purpose of entry such as attending an event or taking a training program.\""
+ },
+ {
+  "gid": "65cce9a280b5",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/G-1-10.md: Embassy \"single-entry visa valid for 3 months. Periods of stay for this visa will be granted initially for up to 6 months.\"; CCVI \"multiple-entry visa valid for 1 year. Periods of stay will be granted for up to 1 year.\""
+ },
+ {
+  "gid": "c805a45b85b1",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/G-1-10.md: Embassy \"single-entry visa valid for 3 months. Periods of stay for this visa will be granted initially for up to 6 months.\"; CCVI \"multiple-entry visa valid for 1 year. Periods of stay will be granted for up to 1 year.\""
+ },
+ {
+  "gid": "6a6fe1f3b2b1",
+  "ans_ok": "no",
+  "q_valid": "yes",
+  "note": "The embassy part is wrong: Embassy Case 1 gives a multiple-entry visa valid for 1 year with stay initially up to 1 year, not 5 years. (The CCVI part also gives \"5 years\" as validity where the guide says valid for the period of stay.)",
+  "evidence": "pages/E-3.md (Embassy Case 1): \"You can apply for a multiple-entry visa valid for 1 year. Periods of stay for this visa will be granted initially for up to 1 year.\""
+ },
+ {
+  "gid": "dcb18623f742",
+  "ans_ok": "no",
+  "q_valid": "yes",
+  "note": "CCVI part is right, but it says the guide gives no validity/stay for embassy applications; Embassy Case 1 states a multiple-entry visa valid for 1 year, stay initially up to 1 year.",
+  "evidence": "pages/E-3.md (Embassy Case 1): \"You can apply for a multiple-entry visa valid for 1 year. Periods of stay for this visa will be granted initially for up to 1 year.\""
+ },
+ {
+  "gid": "78c2f6db00f4",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/E-2-1.md (CCVI): \"or by an official public institute in Korea (i.e. Korean Council for University Education), or by a government agency of applicants(Japanese only)\". The answer gives only the Japanese-specific route, which is true; the question asks how, not for every accepted authority."
+ },
+ {
+  "gid": "7a4e15708903",
+  "ans_ok": "no",
+  "q_valid": "yes",
+  "note": "Opens by saying a Japanese applicant can submit an un-authenticated copy; that exception is for a degree from a university in ROK. It also omits the Japanese-only option (authentication by a government agency of the applicant).",
+  "evidence": "pages/E-2-1.md (CCVI): \"- If you have a degree from a university in ROK, an un-authenticated copy of a degree will also be accepted.\"; \"or by a government agency of applicants(Japanese only)\""
+ },
+ {
+  "gid": "e0a1924685c3",
+  "ans_ok": "no",
+  "q_valid": "yes",
+  "note": "First part right, second part is the opposite of the corpus: Ireland is one of the visa-waiver countries still eligible for visa-free entry after April 13, 2020.",
+  "evidence": "text/b48153dede7c.txt p.2: \"The countries still eligible for visa-free entry after April 13, 2020 are as follows. ... Europe (3) Malta, Ireland, United Kingdom\"; text/378ca86d6953.txt p.1: \"Europe (24 countries): ... Slovakia, Ireland, United Kingdom\""
+ },
+ {
+  "gid": "e373078a0fec",
+  "ans_ok": "no",
+  "q_valid": "yes",
+  "note": "First part right, second part is the opposite of the corpus: Ireland is one of the visa-waiver countries still eligible for visa-free entry after April 13, 2020.",
+  "evidence": "text/b48153dede7c.txt p.2: \"The countries still eligible for visa-free entry after April 13, 2020 are as follows. ... Europe (3) Malta, Ireland, United Kingdom\"; text/378ca86d6953.txt p.1: \"Europe (24 countries): ... Slovakia, Ireland, United Kingdom\""
+ },
+ {
+  "gid": "75ae82280fb8",
+  "ans_ok": "partly",
+  "q_valid": "yes",
+  "note": "Stay periods are right but both validities are looser than the source: a retiree aged 55+ with a pension is in the 3-year group of C-3-1 Case 4 (answer says 1, 3 or 5 years), and a person aged over 55 is in the 5-year group of C-3-9 Case 3 (answer says 3 or 5 years). The answer copies each case's general validity line.",
+  "evidence": "pages/C-3-1.md (Embassy Case 4): \"□ You are eligible to apply for a multiple-entry visa valid for 3 years, if you are ... 13) A retiree aged 55 or older who has collected his/her pension\"; pages/C-3-9.md (Embassy Case 3): \"□ Multiple Entry Visa (Valid for 5 years) ... 12) A person aged less than 17 or more than 55\""
+ },
+ {
+  "gid": "5ed72724e2a8",
+  "ans_ok": "no",
+  "q_valid": "yes",
+  "note": "C-3-9 part is right, but it says C-3-1 Embassy Case 4 has nothing for retirees; the case lists a retiree aged 55 or older with a pension under the 3-year multiple-entry visa, stay up to 30 days.",
+  "evidence": "pages/C-3-1.md (Embassy Case 4): \"13) A retiree aged 55 or older who has collected his/her pension\"; \"Period of stay for this visa will be granted for up to 30 days.\""
+ },
+ {
+  "gid": "24953948339c",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/B-1.md (Re-Entry Permit Holders): \"| France, Suriname, Belgium, Netherlands, Luxembourg, Switzerland, Sweden, Denmark, Norway, Finland, Liechtenstein, Germany, Chile (C-3-5, D-7, D-8, D-9) |\""
+ },
+ {
+  "gid": "ccd3ccaae42b",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/B-1.md (Re-Entry Permit Holders): \"| France, Suriname, Belgium, Netherlands, Luxembourg, Switzerland, Sweden, Denmark, Norway, Finland, Liechtenstein, Germany, Chile (C-3-5, D-7, D-8, D-9) |\""
+ },
+ {
+  "gid": "d665ba4c39e1",
+  "ans_ok": "partly",
+  "q_valid": "yes",
+  "note": "Subparagraph 1 is right and 2 and 3 are merged loosely (it is the group leader who explains), but it adds the 15-day reporting duty as part of the answer; that is Article 4③, not 4②.",
+  "evidence": "text/8b0fb6d60b72.txt p.6: \"③ Where a reason occur falling under any of the following subparagraphs, a group e-Visa application agency shall report it ... within 15 days after the occurrence thereof\""
+ },
+ {
+  "gid": "54c9ac1d717d",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "text/8b0fb6d60b72.txt p.5-6: \"1. A Group e-Visa Application Agency shall make its utmost effort to prevent those issued visas from end up becoming absconders by cooperating with a domestic designated travel agency.\" ... \"3. Where some of the group members who have entered the Republic of Korea fail to depart on the same vessel or airplane with the relevant group\""
+ },
+ {
+  "gid": "4b240a1cdd7c",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/B-2-2.md: \"| Limited for no-visa entry in the Jeju area (23 countries) | ... Cameroon, Sri lanka, Myanmar | ※ Enforcement Date: September 1, 2018\""
+ },
+ {
+  "gid": "9c298918fe52",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/B-2-2.md: \"| Limited for no-visa entry in the Jeju area (23 countries) | ... Cameroon, Sri lanka, Myanmar | ※ Enforcement Date: September 1, 2018\""
+ },
+ {
+  "gid": "e8db5b9eaf72",
+  "ans_ok": "no",
+  "q_valid": "yes",
+  "note": "First part right, but it says the guide does not specify the case for third-to-eighth degree kin; the guide states it: CCVI Case 2.",
+  "evidence": "pages/H-2-1.md (CCVI Case 2): \"A person who has a Korean kin with Permanent Resident (F-5-7) between third degree and eighth degree relationship, or a Korean relative with Permanent Resident (F-5-7) between third and fourth degree relationship\""
+ },
+ {
+  "gid": "a18de270f1ac",
+  "ans_ok": "partly",
+  "q_valid": "yes",
+  "note": "First part right; for the second part it only restates the overview eligibility (true) and never gives the route and case asked for, which is CCVI Case 2.",
+  "evidence": "pages/H-2-1.md (CCVI Case 2): \"A person who has a Korean kin with Permanent Resident (F-5-7) between third degree and eighth degree relationship, or a Korean relative with Permanent Resident (F-5-7) between third and fourth degree relationship\""
+ },
+ {
+  "gid": "c7652f2441fa",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/H-2-1.md: Embassy Case 4 \"A person who is in the second degree of consanguinity or affinity with an F-5-7 Permanent Resident visa holder\"; CCVI Case 2 \"a Korean kin with Permanent Resident (F-5-7) between third degree and eighth degree relationship\""
+ }
+]

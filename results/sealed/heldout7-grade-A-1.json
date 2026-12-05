@@ -1,0 +1,366 @@
+[
+ {
+  "gid": "ffb0e4f770d8",
+  "ans_ok": "partly",
+  "q_valid": "yes",
+  "note": "Both asked parts are right (Ordinary Passports; Oman was affected), but the reason given is wrong: Oman is listed under the Visa-free Countries (Middle East), not as a Visa-waiver Country.",
+  "evidence": "text/1ebf85caa52b.txt p.1: \"Ordinary Passports (25 countries) Gabon, Mozambique, ... Angola, Oman, Ukraine\"; text/b48153dede7c.txt p.2: \"Visa-free Countries 34 Countries/Regions ... Middle East (5) Bahrain, Oman, Saudi Arabia, Qatar, Kuwait\""
+ },
+ {
+  "gid": "f986f24436fa",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "text/1ebf85caa52b.txt p.1: \"Ordinary Passports (25 countries) Gabon, Mozambique, ... Angola, Oman, Ukraine\"; text/b48153dede7c.txt p.2: \"Visa-free Countries 34 Countries/Regions ... Middle East (5) Bahrain, Oman, Saudi Arabia, Qatar, Kuwait\""
+ },
+ {
+  "gid": "10706aa48053",
+  "ans_ok": "partly",
+  "q_valid": "yes",
+  "note": "The proof-of-education alternatives are incomplete: the guide also allows a \"Certificate of your degree\", which the answer leaves out.",
+  "evidence": "pages/D-10-1.md: \"Case ② : Proof of Education*, plan for seeking employment * Degree (or a document confirming that you will receive a degree in the future), Certificate of Education, Certificate of your degree (Please choose one)\""
+ },
+ {
+  "gid": "ce73872ce47e",
+  "ans_ok": "partly",
+  "q_valid": "yes",
+  "note": "All items are named, but the proof of education is worded as \"your degree or a document confirming you will receive a degree in the future, along with a Certificate of Education and a Certificate of your degree (choose one)\"; despite the \"(choose one)\", \"along with\" reads as the degree plus a certificate, whereas the guide makes all three alternatives.",
+  "evidence": "pages/D-10-1.md: \"Case ② : Proof of Education*, plan for seeking employment * Degree (or a document confirming that you will receive a degree in the future), Certificate of Education, Certificate of your degree (Please choose one)\""
+ },
+ {
+  "gid": "489b0ab9066f",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/E-4.md CCVI Case 1: \"technologies in accordance with a license agreement under the Foreign Investment Promotion Act\"; Case 2: \"highly advanced industrial technology which cannot be acquired in ROK other than a technology under a license agreement ... - A person providing technology in a special industrial sector who is dispatched from an overseas labor service provider. - A person providing special technology adopted by a domestic industrial company\""
+ },
+ {
+  "gid": "343d2a603990",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/E-4.md CCVI Case 1: \"technologies in accordance with a license agreement under the Foreign Investment Promotion Act\"; Case 2: \"highly advanced industrial technology which cannot be acquired in ROK other than a technology under a license agreement ... - A person providing technology in a special industrial sector who is dispatched from an overseas labor service provider. - A person providing special technology adopted by a domestic industrial company\""
+ },
+ {
+  "gid": "084f6adb77fc",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "Looked in text/a0ab242b1eec.txt (p.3 only: \"Applications are available until 3 days prior to departure date (Excluding Holidays)\") and text/6bc97a64a6e3.txt; no processing time for a re-entry permit is stated."
+ },
+ {
+  "gid": "06ace41e49f4",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/C-3-2.md e-visa: \"part of a tour group who gets your visa through a travel agency designated by the head of Korean diplomatic mission abroad and approved by the Minister of Justice\"; text/8b0fb6d60b72.txt p.2: \"designated by the head of an overseas diplomatic mission to apply for group visas\" / \"designated to apply for group visas by the head of Immigration office in charge of the E-Visa Center\""
+ },
+ {
+  "gid": "e83307a8dd15",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/C-3-2.md e-visa: \"part of a tour group who gets your visa through a travel agency designated by the head of Korean diplomatic mission abroad and approved by the Minister of Justice\"; text/8b0fb6d60b72.txt p.2: \"designated by the head of an overseas diplomatic mission to apply for group visas\" / \"designated to apply for group visas by the head of Immigration office in charge of the E-Visa Center\""
+ },
+ {
+  "gid": "7c08c74b8099",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/F-1-3.md Embassy: \"② Documents proving relative relation (household register booklet or hukou, Resident registration card, and etc.) ③ Documents proving the necessity to live together or stay for a long time\""
+ },
+ {
+  "gid": "c3cab365ceb4",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/F-1-3.md Embassy: \"② Documents proving relative relation (household register booklet or hukou, Resident registration card, and etc.) ③ Documents proving the necessity to live together or stay for a long time\"; pages/A-1.md: \"② A document demonstrating your current employment status and overseas assignment, or an official letter of cooperation\""
+ },
+ {
+  "gid": "e381ab1182c2",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "text/8b0fb6d60b72.txt p.9-10, Art. 7: \"within 10 days after the receipt of the notification\" (agency deadline) and \"The head of Seoul Immigration Office shall conduct a review to make a decision ... and shall notify the result\"; no deadline for the decision is stated."
+ },
+ {
+  "gid": "2141c40b9594",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "text/8b0fb6d60b72.txt p.9-10, Art. 7: \"within 10 days after the receipt of the notification\" (agency deadline) and \"The head of Seoul Immigration Office shall conduct a review to make a decision ... and shall notify the result\"; no deadline for the decision is stated."
+ },
+ {
+  "gid": "c4f44382c222",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/E-10-1.md contains only the overview (\"a seafarer assistant and has signed a seafarer labor contract of 6 months or more ...\"); no visa validity or period of stay is stated. In data/text \"E-10\" occurs only in the health statement form and the TB notices, without validity or stay period."
+ },
+ {
+  "gid": "bfda1e38a5ca",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "text/b133ad72454c.txt p.17-18: \"Minister of Justice charges 2,000 HUF (Hungarian Forints - about 8). € Minister of Foreign Affairs charges the fee of 5,000 HUF (equivalent of 20). €\"; \"in respect of public documents and legalizations executed by judicial authorities\" / \"by other authorities\""
+ },
+ {
+  "gid": "1e7616a8f359",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "text/b133ad72454c.txt p.17-18: \"Minister of Justice charges 2,000 HUF (Hungarian Forints - about 8). € Minister of Foreign Affairs charges the fee of 5,000 HUF (equivalent of 20). €\"; \"in respect of public documents and legalizations executed by judicial authorities\" / \"by other authorities\""
+ },
+ {
+  "gid": "8d9816a78296",
+  "ans_ok": "no",
+  "q_valid": "yes",
+  "note": "The A-1 part is wrong: the answer gives the A-2 condition (\"not qualified for A-1 diplomatic visas\") for A-1. The A-1 guide says officials and conference attendees of an international organization located in Korea and their immediate family members, with no such restriction.",
+  "evidence": "pages/A-1.md CCVI: \"1. Officials and conference attendees of an international organization located in Korea 2. Immediate family members of the above applicants.\"; pages/A-2.md CCVI: \"... but who are not qualified for A-1 diplomatic visas\"; both: \"you can apply for a multiple-entry visa ... until the end of your assignment ... short-term assignment, you can apply for a single-entry visa\""
+ },
+ {
+  "gid": "b73201ea310e",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/A-1.md CCVI: \"1. Officials and conference attendees of an international organization located in Korea 2. Immediate family members of the above applicants.\"; pages/A-2.md CCVI: \"... but who are not qualified for A-1 diplomatic visas\"; both: \"you can apply for a multiple-entry visa ... until the end of your assignment ... short-term assignment, you can apply for a single-entry visa\""
+ },
+ {
+  "gid": "76b883f347ad",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/F-6-1.md: \"4. Marriage Migrant Personal Statement written in either Korean or English\"; text/ebb358d8436f.txt p.1: \"This form must be completed by a person who apply for a marriage migrant visa or a change of visa status. In principle, the evaluation of the visa application will be based on the information provided on this personal details form.\""
+ },
+ {
+  "gid": "0da7efceb6c1",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/F-6-1.md: \"4. Marriage Migrant Personal Statement written in either Korean or English\"; text/ebb358d8436f.txt p.1: \"This form must be completed by a person who apply for a marriage migrant visa or a change of visa status. In principle, the evaluation of the visa application will be based on the information provided on this personal details form.\""
+ },
+ {
+  "gid": "071740e438d5",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/C-3-5.md has only the overview: \"A person who plans to enter ROK for short-term business in accordance with an agreement with ROK\"; no agreement or country is named there (only \"Chile (C-3-5, D-7, D-8, D-9)\" in the re-entry exemption lists of pages/B-1.md, B-2-1.md, B-2-2.md, and a bare mention in pages/C-3-1.md); \"C-3-5\" does not occur in data/text."
+ },
+ {
+  "gid": "fe69e9093b14",
+  "ans_ok": "no",
+  "q_valid": "yes",
+  "note": "Unanswerable question: the answer does not decline or say that the documents name no agreements or countries; it opens with a meaningless \"No.\" and presents the guide overview sentence as the answer.",
+  "evidence": "pages/C-3-5.md has only the overview: \"A person who plans to enter ROK for short-term business in accordance with an agreement with ROK\"; no agreement or country is named there (only \"Chile (C-3-5, D-7, D-8, D-9)\" in the re-entry exemption lists of pages/B-1.md, B-2-1.md, B-2-2.md, and a bare mention in pages/C-3-1.md); \"C-3-5\" does not occur in data/text."
+ },
+ {
+  "gid": "ec158d1e7d6f",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "text/b133ad72454c.txt p.59: \"The Department of State charges US $6; prices vary on every State. The fees range from US $2 (Alaska) to US $25 (New Jersey).\""
+ },
+ {
+  "gid": "3bf7f08ac20e",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "text/b133ad72454c.txt p.59: \"The Department of State charges US $6; prices vary on every State. The fees range from US $2 (Alaska) to US $25 (New Jersey).\""
+ },
+ {
+  "gid": "85602f82eeff",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "text/b133ad72454c.txt p.59: \"The Department of State charges US $6; prices vary on every State. The fees range from US $2 (Alaska) to US $25 (New Jersey).\""
+ },
+ {
+  "gid": "15b04059d515",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "text/8b0fb6d60b72.txt p.15: \"[Table 3] Application of Objection ... Name of Agency Business License Number Type of Sanction Commencement Date (Period) Reason(s) for Objection ... Name of Applicant : (signature) To the Head of Seoul Immigration Office\""
+ },
+ {
+  "gid": "a70dc41afe20",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "text/8b0fb6d60b72.txt p.15: \"[Table 3] Application of Objection ... Name of Agency Business License Number Type of Sanction Commencement Date (Period) Reason(s) for Objection ... Name of Applicant : (signature) To the Head of Seoul Immigration Office\""
+ },
+ {
+  "gid": "ada4e5e2a3e3",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/E-1.md Embassy: \"A person who is hired as a professor, an associate professor, an assistant professor, or a visiting professor in accordance with the KAIST law\"; E-visa: \"A person who plans to teach or research at a community college or higher, or an institution which is equivalent to the level of college, in accordance with the Higher Education Act.\""
+ },
+ {
+  "gid": "38f65245dfa7",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/E-1.md Embassy: \"A person who is hired as a professor, an associate professor, an assistant professor, or a visiting professor in accordance with the KAIST law\"; E-visa: \"A person who plans to teach or research at a community college or higher, or an institution which is equivalent to the level of college, in accordance with the Higher Education Act.\""
+ },
+ {
+  "gid": "a040d0df97a0",
+  "ans_ok": "partly",
+  "q_valid": "yes",
+  "note": "Both lists are right, but the answer says \"seven European countries\" were eligible among the visa-waiver countries; the source has Europe (3) (seven is the Americas count).",
+  "evidence": "text/b48153dede7c.txt p.2: \"<10 Visa-waiver Countries> Americas (7) ... Europe (3) Malta, Ireland, United Kingdom <11 Visa-free Countries/Regions> ... Europe (6) Monaco, Vatican City State, San Marino, Andorra, Albania, Slovenia\""
+ },
+ {
+  "gid": "b49fb7535dc1",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "text/b48153dede7c.txt p.2: \"<10 Visa-waiver Countries> Americas (7) ... Europe (3) Malta, Ireland, United Kingdom <11 Visa-free Countries/Regions> ... Europe (6) Monaco, Vatican City State, San Marino, Andorra, Albania, Slovenia\""
+ },
+ {
+  "gid": "01c5d8253d62",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/H-1.md: \"A citizen of a country that has signed a working holiday agreement or memorandum of understanding (MOU) with the Republic of Korea\"; the page names countries only for fee/insurance/criminal-record rules, no list of agreement countries. \"working holiday\" occurs nowhere else in data/pages/en or data/text."
+ },
+ {
+  "gid": "7f9acd87a8d4",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/H-1.md: \"A citizen of a country that has signed a working holiday agreement or memorandum of understanding (MOU) with the Republic of Korea\"; the page names countries only for fee/insurance/criminal-record rules, no list of agreement countries. \"working holiday\" occurs nowhere else in data/pages/en or data/text."
+ },
+ {
+  "gid": "c75c39d37eaf",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/F-1-23.md Embassy: \"invested $100,000 or more in high tech information business\" / \"granted initially for up to 1 year\"; CCVI: \"invested more than $100,000 and less than $500,000 in an advanced IT business\" / \"Periods of stay will be granted for up to 90 days.\""
+ },
+ {
+  "gid": "0e85c07f732c",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/F-1-23.md Embassy: \"invested $100,000 or more in high tech information business\" / \"granted initially for up to 1 year\"; CCVI: \"invested more than $100,000 and less than $500,000 in an advanced IT business\" / \"Periods of stay will be granted for up to 90 days.\""
+ },
+ {
+  "gid": "5dd97fb4f7b7",
+  "ans_ok": "partly",
+  "q_valid": "yes",
+  "note": "The Mexico parts are right, but the answer adds a fee claim about Spain that is not about Mexico and is not supported: the quoted text (\"no charge ... local district or prefecture ... 0.50 € by the Court of First Instance\") stands in the Greece entry of the list (heading on p.16, text continued on p.17 before the Hungary heading); the Spain entry is on a different page.",
+  "evidence": "text/b133ad72454c.txt p.24-25 (Mexico): \"Apostille for Federal Documents Dirección de Coordinación Política con los Poderes de la Unión Subdirección de Formalización y Control Apostille for State Documents There are 32 competent authorities designated to issue Apostilles for state documents\"; \"Price: 442.00 pesos mexicanos per apostille for federal documents\"; p.17 (Greece entry): \"There is no charge for the issuance of apostille for public documents (issued by local district or prefecture). For judicial documents there is a charge of 0.50 by € the Court of First Instance.\""
+ },
+ {
+  "gid": "c53c560fad43",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "text/b133ad72454c.txt p.24-25 (Mexico): \"Apostille for Federal Documents Dirección de Coordinación Política con los Poderes de la Unión Subdirección de Formalización y Control Apostille for State Documents There are 32 competent authorities designated to issue Apostilles for state documents\"; \"Price: 442.00 pesos mexicanos per apostille for federal documents\""
+ },
+ {
+  "gid": "2c6caa5ec562",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "Looked in pages/F-6-1.md and grepped all of data/pages/en and data/text for \"interview\": no occurrence; the F-6-1 page lists documents and visa validity only."
+ },
+ {
+  "gid": "44f47049d7e2",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "Looked in pages/F-6-1.md and grepped all of data/pages/en and data/text for \"interview\": no occurrence; the F-6-1 page lists documents and visa validity only."
+ },
+ {
+  "gid": "5d97cd2a3326",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/E-2-2.md contains only the overview (\"... signed an employment contract with the Minister of Education (or superintendent of a school district) to teach foreign language ... as an assistant teacher\"); no required-documents section. \"E-2-2\" does not occur in data/text."
+ },
+ {
+  "gid": "938c7c72ceb4",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/F-6-2.md: \"② Documents proving the family (biological) relation - Basic Certificate of the child, Birth Certificate, DNA test result confirmation or family relation certificate ※ If a child was born through a de facto couple, you must submit documents proving related facts.\""
+ },
+ {
+  "gid": "b538a1126054",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/F-6-2.md: \"② Documents proving the family (biological) relation - Basic Certificate of the child, Birth Certificate, DNA test result confirmation or family relation certificate ※ If a child was born through a de facto couple, you must submit documents proving related facts.\""
+ },
+ {
+  "gid": "dfd8217e8619",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/F-4-19.md: \"Overseas Korean with a foreign nationality of a country notified by the Minister of Justice of ROK, who is the president or vice president of culture and arts organization, or an organization of overseas Korean\"; pages/F-4-21.md: \"... who is a university professor (including associate professor and lecturer), or a teacher at an elementary/middle/high school\""
+ },
+ {
+  "gid": "51e9d840179f",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/F-4-19.md: \"Overseas Korean with a foreign nationality of a country notified by the Minister of Justice of ROK, who is the president or vice president of culture and arts organization, or an organization of overseas Korean\"; pages/F-4-21.md: \"... who is a university professor (including associate professor and lecturer), or a teacher at an elementary/middle/high school\""
+ },
+ {
+  "gid": "44857bd95d82",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/E-5.md CCVI: \"② A document explaining the purpose of an invitation ③ A degree certificate and a copy of license ④ A recommendation letter from the head of a respective government organization, or a document proving the necessity of the employment ... ⑤ An employment contract\""
+ },
+ {
+  "gid": "d330b80304b6",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/E-5.md CCVI: \"② A document explaining the purpose of an invitation ③ A degree certificate and a copy of license ④ A recommendation letter from the head of a respective government organization, or a document proving the necessity of the employment ... ⑤ An employment contract\""
+ },
+ {
+  "gid": "7a6778fea4ce",
+  "ans_ok": "partly",
+  "q_valid": "yes",
+  "note": "The exemption list is complete, but one added line is wrong: it says short-term status holders who submitted the certificate at alien registration on March 2, 2016 or after are exempt; the source applies that rule to E-9, E-10, H-2 and other visa holders, and exempts short-term status holders only when they apply for extension of stay period.",
+  "evidence": "text/336de610abfb.txt p.2: \"- Non-professional (E-9), Maritime Crew (E-10), Work and Visit (H-2) and other visa holders who already submitted the certificate including TB test result when applying for alien registration on March 2, 2016 or after ...\" and \"- Short-term status holders who apply for extension of stay period\""
+ },
+ {
+  "gid": "cfee0fae5f69",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "text/336de610abfb.txt p.2: \"- Non-professional (E-9), Maritime Crew (E-10), Work and Visit (H-2) and other visa holders who already submitted the certificate including TB test result when applying for alien registration on March 2, 2016 or after ...\" and \"- Short-term status holders who apply for extension of stay period\""
+ },
+ {
+  "gid": "6d7b18bd9b9b",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/D-3-11.md: searched for \"allowance\", \"KRW\", \"won\": no occurrence; the page states no training allowance amount. \"D-3-11\" does not occur in data/text and \"allowance\" occurs in the corpus only as \"research allowance\" in pages/D-2-5.md."
+ },
+ {
+  "gid": "851e0034567b",
+  "ans_ok": "no",
+  "q_valid": "yes",
+  "note": "The columns part is wrong: the answer leaves out \"Relations\" and lists as columns of the section 2 family table the Father/Mother rows and the columns of other tables (previous spouse 2.2, child 2.4, and \"Relation to you\" from section 4). The family table has five columns: Relations, Family name, Given name, Date of birth, Whether aware of your marriage or not.",
+  "evidence": "text/ebb358d8436f.txt p.2 table 1: \"관계 Relations | 성 Family name | 명 Given name | 생년월일 Date of birth | 혼인사실을 알고 있는지 여부 Whether aware of your marriage or not\"; \"If you have any siblings or children, please give brief details on each of them below, and if you need more space, please attach another sheet of paper.\""
+ },
+ {
+  "gid": "d57a4d835525",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "text/ebb358d8436f.txt p.2 table 1: \"관계 Relations | 성 Family name | 명 Given name | 생년월일 Date of birth | 혼인사실을 알고 있는지 여부 Whether aware of your marriage or not\"; \"If you have any siblings or children, please give brief details on each of them below, and if you need more space, please attach another sheet of paper.\""
+ },
+ {
+  "gid": "22948eb010c2",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "Looked at the United States entry of text/b133ad72454c.txt (p.52-59): it gives authorities, contact details and \"The Department of State charges US $6\"; no processing time is stated."
+ }
+]
