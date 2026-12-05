@@ -568,5 +568,5 @@ def test_list_guard_does_not_add_the_alternative_for_another_situation():
                               "- when paid in kind, a customs confirmation of an export permit")
     answer = ("A document proving the income status of the employer is needed; when paid in kind, this is a customs "
               "confirmation of an export permit [1].")
-    text, _ = list_guard("Which documents prove the employer's income when it is paid in kind?", answer, [_guide_hit(page)])
+    text, _ = list_guard("Which documents are needed when the pay is in kind?", answer, [_guide_hit(page)])
     assert "wire transfer" not in text and "three times" in text

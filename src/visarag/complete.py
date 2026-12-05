@@ -52,7 +52,7 @@ GENERIC_NOTE = re.compile(
     r"\brepresentative\b|for more information|hi ?korea",
     re.IGNORECASE,
 )
-ALTERNATIVE = re.compile(r"^[-*※•＊\s]*(when|if|in case|in the case|where|for (those|a|an|the))\b", re.IGNORECASE)
+ALTERNATIVE = re.compile(r"^[-*※•＊\s]*(when|if|in case|in the case|where)\b", re.IGNORECASE)
 PREAMBLE = re.compile(r"^you are eligible to apply for this visa if you are\b", re.IGNORECASE)
 SUBHEAD = re.compile(r"^\s*[<\[【].{3,120}[>\]】]\s*$")
 # The question asks for a part of the list or for a difference between two lists.
