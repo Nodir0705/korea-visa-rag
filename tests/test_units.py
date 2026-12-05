@@ -531,3 +531,27 @@ def test_markers_with_several_numbers_are_split():
     text = MULTI_MARKER.sub(lambda m: "".join(f"[{n}]" for n in re.findall(r"\d+", m.group(0))),
                             "Both get 3 months [1, 2]. See also [3] and [4 and 5].")
     assert MARKER.findall(text) == ["1", "2", "3", "4", "5"]
+
+
+def test_unanswered_parts_finds_a_part_the_draft_never_mentions():
+    from visarag.answer import unanswered_parts
+
+    q = "Which of my documents need an apostille, and which New Zealand authority issues apostilles and at what price?"
+    draft = "Your degree certificate and criminal records must be authenticated by the Apostille Convention [3]."
+    assert unanswered_parts(q, draft) == ["which New Zealand authority issues apostilles"]
+    full = draft + " In New Zealand the Department of Internal Affairs is the authority that issues them [4]."
+    assert unanswered_parts(q, full) == []
+    assert unanswered_parts("What visa do I get, and how long can I stay?", "A C-3-1 visa; you can stay 90 days [1].") == []
+
+
+def test_list_guard_gives_the_whole_list_when_a_named_case_is_asked_for():
+    from visarag.complete import list_guard
+
+    page = GUIDE_LIST.replace("### Required documents", "### Embassy visa application — Case 4\n#### Required documents")
+    answer = ("The employer's income is shown with a document proving the income status of the employer, such as a "
+              "receipt for earned income tax withholding, a certificate of income amount or a payslip [1].")
+    text, flags = list_guard("What must the household assistant submit at an embassy (Case 4)?", answer, [_guide_hit(page)])
+    assert flags and all(mark in text for mark in "①②③⑤⑥") and "three times" in text
+    # Without the case named, an answer that lists one item is taken as an answer to a narrower question.
+    text, flags = list_guard("What must the household assistant submit?", answer, [_guide_hit()])
+    assert "①" not in text

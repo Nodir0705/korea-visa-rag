@@ -11,8 +11,9 @@ code, not for a second model call:
    answer reproduces.
 3. A note printed under an item the answer names (a condition, a threshold, the accepted forms)
    is appended word for word if the answer left it out.
-4. If the answer names all but one or two of a document list's items, it is giving the whole
-   list, and the items it left out are appended too. An answer that names only some items is
+4. If the answer names all but one or two of a document list's items, or the question plainly
+   asks what a named case must submit, the answer is meant to be the whole list, and the items
+   it left out are appended too. An answer that names only some items is
    answering a narrower question ("which documents prove the relationship") and gets no extra
    items; neither does a question about a difference or a part of the list.
 
@@ -59,6 +60,12 @@ PART_OF_LIST = re.compile(
     r"\w+-specific|common|only)\b",
     re.IGNORECASE,
 )
+# The question plainly asks for everything a case requires ("what must X submit ... (Case 4)?").
+WHOLE_LIST_ASKED = re.compile(
+    r"\bwhat (documents? )?(must|does|do|should|will|would)\b(?!.*\b(about|regarding|concerning)\b).{0,140}?"
+    r"\b(submit|have to submit|need to submit)\b",
+    re.IGNORECASE,
+)
 NOT_STATED = re.compile(r"\b(not (specified|stated|listed|mentioned|given|provided)|do(es)? not (specify|state|list|mention|say))\b",
                         re.IGNORECASE)
 CASE = re.compile(r"\bcase\s*(\d{1,2})\b", re.IGNORECASE)
@@ -77,7 +84,8 @@ NUMBERED = re.compile(r"^(\d{1,2}[.)]\s|[" + CIRCLED + "])")
 MAX_ADDED = 14  # never append more lines than this; a longer gap means the answer is about something else
 
 
-def _words(text: str) -> list[str]:
+def content_words(text: str) -> list[str]:
+    """Content words of a text, cut to six letters so that inflected forms match."""
     return [w.lower()[:6] for w in WORD.findall(text) if w.lower() not in STOP]
 
 
@@ -136,14 +144,14 @@ def blocks(body: str) -> list[Block]:
 
 
 def _coverage(line: str, answer: set[str]) -> float:
-    words = _words(line)
+    words = content_words(line)
     return sum(w in answer for w in words) / len(words) if words else 1.0
 
 
 def _named(items: list[Item], answer: set[str]) -> list[bool]:
     """Which items the answer names. Words that several items share ("copy", "certificate") say
     nothing about which item is meant, so an item counts as named by the words only it has."""
-    heads = [set(_words(it.head)) for it in items]
+    heads = [set(content_words(it.head)) for it in items]
     out = []
     for i, words in enumerate(heads):
         own = {w for w in words if not any(w in other for j, other in enumerate(heads) if j != i)}
@@ -153,7 +161,8 @@ def _named(items: list[Item], answer: set[str]) -> list[bool]:
     return out
 
 
-def _missing(block: Block, answer: set[str], question: set[str], items_too: bool) -> tuple[int, list[str]]:
+def _missing(block: Block, answer: set[str], question: set[str], items_too: bool,
+             asked_whole: bool = False) -> tuple[int, list[str]]:
     """(lines of the block the answer reproduces, lines to append)."""
     used = {0}
     for it in block.items:
@@ -162,8 +171,8 @@ def _missing(block: Block, answer: set[str], question: set[str], items_too: bool
     items = [it for it in block.items if it.group in used and not SUBHEAD.match(it.head)]
     named = _named(items, answer)
     absent = len(items) - sum(named)
-    whole = (items_too and block.kind == "documents" and 0 < absent <= WHOLE_LIST_GAP
-             and sum(named) >= 3 and sum(named) >= WHOLE_LIST * len(items))
+    whole = items_too and block.kind == "documents" and absent > 0 and (
+        asked_whole or (absent <= WHOLE_LIST_GAP and sum(named) >= 3 and sum(named) >= WHOLE_LIST * len(items)))
     covered, add = 0, []
     for it, has_head in zip(items, named):
         notes = [ln for ln in it.notes if not GENERIC_NOTE.search(ln)]
@@ -191,9 +200,11 @@ def list_guard(question: str, text: str, hits: list) -> tuple[str, list[str]]:
     first = re.split(r"(?<=[.!?])\s+|\n+", text.strip(), maxsplit=1)[0] if text.strip() else ""
     if not kinds or NOT_STATED.search(first):
         return text, []
-    answer, asked = set(_words(text)), set(_words(question))
+    answer, asked = set(content_words(text)), set(content_words(question))
     items_too = not PART_OF_LIST.search(question)
     cases = set(CASE.findall(question))
+    # Only with the case named can the block be told apart from its neighbours with certainty.
+    asked_whole = items_too and bool(cases) and bool(WHOLE_LIST_ASKED.search(question))
     routes = [name for rx, name in ROUTE_WORDS if rx.search(question)]
     added: list[str] = []
     for n in sorted({int(x) for x in MARKER.findall(text) if 1 <= int(x) <= len(hits)}):
@@ -206,7 +217,8 @@ def list_guard(question: str, text: str, hits: list) -> tuple[str, list[str]]:
                 cands = [b for b in cands if set(CASE.findall(b.path)) & cases]
             if len(routes) == 1 and any(routes[0] in b.path for b in cands):
                 cands = [b for b in cands if routes[0] in b.path]
-            scored = sorted(((*_missing(b, answer, asked, items_too), i) for i, b in enumerate(cands)), key=lambda t: -t[0])
+            scored = sorted(((*_missing(b, answer, asked, items_too, asked_whole), i) for i, b in enumerate(cands)),
+                            key=lambda t: -t[0])
             if not scored or scored[0][0] < 2:
                 continue  # the answer is not listing any block of this passage
             if len(scored) > 1 and scored[1][0] == scored[0][0]:

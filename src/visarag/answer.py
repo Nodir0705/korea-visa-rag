@@ -30,7 +30,7 @@ import re
 import time
 from dataclasses import asdict, dataclass, field
 
-from visarag.complete import list_guard
+from visarag.complete import content_words, list_guard
 from visarag.config import settings
 from visarag.index import _not_english
 from visarag.ollama import Ollama, OllamaError
@@ -190,6 +190,26 @@ def asks_several(question: str) -> bool:
     return bool(ASKS_SEVERAL.search(question)) or question.count("?") >= 2
 
 
+def unanswered_parts(question: str, draft: str) -> list[str]:
+    """The second and later asked parts of ``question`` that ``draft`` does not touch at all.
+
+    "Which of my documents need an apostille, and which New Zealand authority issues apostilles
+    and at what price?" answered with only the documents: none of "New Zealand", "authority",
+    "price" is in the draft. Word overlap is a blunt test, so the bar is low (a third of the
+    part's content words); a part that is mentioned but answered badly is not found here.
+    """
+    starts = sorted({m.start() for m in ASKS_SEVERAL.finditer(question)}
+                    | {m.end() for m in re.finditer(r"\?\s+(?=\S)", question)})
+    have = set(content_words(draft))
+    out = []
+    for a, b in zip(starts, [*starts[1:], len(question)]):
+        part = re.sub(r"^(and|or)\s+", "", question[a:b].strip(" ,;"), flags=re.IGNORECASE).strip()
+        need = content_words(part)
+        if len(need) >= 3 and sum(w in have for w in need) / len(need) <= 1 / 3 and part not in out:
+            out.append(part)
+    return out[:2]
+
+
 def may_be_multi_part(question: str) -> bool:
     return len(_codes(question)) >= 2 or bool(MULTI_PART.search(question)) or question.count("?") >= 2
 
@@ -295,9 +315,14 @@ class Answer:
     timings: dict[str, float]
     flags: list[str] = field(default_factory=list)
     model: str = ""
+    draft: str = ""  # the answer before the second lookup and the list check (for evaluation)
+    gap: str = ""  # the missing part the second lookup searched for, if any
 
     def to_dict(self) -> dict:
-        return asdict(self)
+        """What the API returns; ``draft`` and ``gap`` are for evaluation runs only."""
+        out = asdict(self)
+        del out["draft"], out["gap"]
+        return out
 
 
 def format_passages(hits: list[Hit]) -> str:
@@ -734,38 +759,50 @@ class Answerer:
                    mode: str) -> tuple[str, list[Hit], list[str]]:
         """Second hop for a question that asks several things, when the draft leaves one out.
 
-        The signal is in the draft itself: it refused, it says something is not stated, or it
-        answers a several-part question from one document. The missing part is then searched
-        and answered on its own (the full question stays in the prompt, so the asker's situation
-        is kept) and the result is appended; nothing in the draft is rewritten. Without a stated
-        gap the addition is kept only if it cites a document the draft did not use.
+        Three signals, cheapest first: an asked part none of whose words are in the draft; a
+        draft that says something is not stated (the model is asked which part); a refusal (the
+        question is split and every part looked up). The part is searched and answered on its
+        own, with the full question still in the prompt so the asker's situation is kept, and
+        the result is appended; nothing in the draft is rewritten. Without an admitted gap the
+        addition is kept only if it comes from documents the draft did not use.
         """
-        self._gap_s = 0.0
+        self._gap_s, self._gap = 0.0, ""
         cited_docs = {hits[n - 1].doc_id for n in valid}
         stated = bool(text) and bool(NOT_STATED.search(text))
-        if text and not stated and len(cited_docs) > 1:
-            return text, hits, []
-        if text:
-            part = self._missing_part(question, text)
-            parts = [part] if part else []
-        else:
+        if not text:  # refused: look each part up on its own
             parts = self._split(question, force=True)
             self._gap_s += self._split_s
             parts = parts if len(parts) > 1 else []
+        elif stated:  # the draft says something is not stated: ask the model which part that is
+            part = self._missing_part(question, text)
+            parts = [part] if part else []
+        else:  # no admission: only a part the draft does not mention at all
+            parts = unanswered_parts(question, text)
+        if not parts:
+            return text, hits, []
         flags: list[str] = []
+        self._gap = " | ".join(parts)
         for part in parts:
             found, _ = self._context(part, mode)
             ctx = cap_context(found)
             if not ctx or max(h.score for h in ctx) < settings.min_rerank_score:
+                flags.append("gap_not_found")
                 continue
             sub, raw = self._generate(question, ctx, correction=PART_RULE.format(part=part))
             self._gap_s += raw.get("_latency_s", 0.0)
             used, bad, _ = check_citations(sub, len(ctx))
             first = SENTENCE.split(sub)[0] if sub else ""
             if not sub or NOT_FOUND in sub or bad or not used or NOT_STATED.search(first):
+                flags.append("gap_not_answered")
                 continue
-            if text and not stated and not {ctx[n - 1].doc_id for n in used} - cited_docs:
-                continue  # no stated gap and nothing from a new document: the draft already had it
+            if text and not stated and {ctx[n - 1].doc_id for n in used} & cited_docs:
+                flags.append("gap_same_source")  # no stated gap: only an addition from other documents counts
+                continue
+            sub, sub_flags = amount_guard(part, sub, ctx)  # judged against the part, not the whole question
+            used, _, _ = check_citations(sub, len(ctx))
+            if not used or sub_flags and NOT_STATED.search(SENTENCE.split(sub)[0]):
+                flags.append("gap_not_answered")
+                continue
             number: dict[int, int] = {}
             for n in sorted(used):
                 h = ctx[n - 1]
@@ -778,7 +815,7 @@ class Answerer:
             text = f"{text} {sub}".strip()
             cited_docs |= {ctx[n - 1].doc_id for n in used}
             flags.append("filled_part")
-        if flags and stated:
+        if "filled_part" in flags and stated:
             # The draft's bare "... is not stated" sentence is now answered.
             kept = [x for x in SENTENCE.split(text) if x.strip() and not (NOT_STATED.search(x) and not MARKER.search(x))]
             text = " ".join(kept) or text
@@ -876,22 +913,27 @@ class Answerer:
                     hits, text, valid = more, second.strip(), v2
                     passages = [_citation(i, h) for i, h in enumerate(hits, 1)]
                     flags.append("followed_visa_code")
-        if settings.fill_gaps and mode == "hybrid+rerank" and asks_several(question):
-            text, hits, more_flags = self._fill_gaps(question, text, hits, set() if refused else valid, mode)
-            timings["gap_s"] = round(self._gap_s, 3)
-            timings["total_s"] = round(time.perf_counter() - t0, 3)
-            if more_flags:
-                flags += more_flags
-                passages = [_citation(i, h) for i, h in enumerate(hits, 1)]
-        if not text:
-            return Answer(question, REFUSAL, True, [], passages, confidence, timings, flags + ["model_refused"], self.model)
-        if settings.verify:
+        if text and settings.verify:
             text, vflags, vlat = self._verify(question, text, hits)
             flags += vflags
             timings["verify_s"] = round(vlat, 3)
             timings["total_s"] = round(time.perf_counter() - t0, 3)
-        text, guard_flags = amount_guard(question, text, hits)
-        flags += guard_flags
+        if text:
+            text, guard_flags = amount_guard(question, text, hits)
+            flags += guard_flags
+        draft, gap = text or REFUSAL, ""
+        if settings.fill_gaps and mode == "hybrid+rerank" and asks_several(question):
+            valid = set() if refused else check_citations(text, len(hits))[0]
+            text, hits, more_flags = self._fill_gaps(question, text, hits, valid, mode)
+            gap = self._gap
+            timings["gap_s"] = round(self._gap_s, 3)
+            timings["total_s"] = round(time.perf_counter() - t0, 3)
+            flags += more_flags
+            if "filled_part" in more_flags:
+                passages = [_citation(i, h) for i, h in enumerate(hits, 1)]
+        if not text:
+            return Answer(question, REFUSAL, True, [], passages, confidence, timings, flags + ["model_refused"],
+                          self.model, draft=REFUSAL, gap=gap)
         if settings.list_guard:
             text, list_flags = list_guard(question, text, hits)
             flags += list_flags
@@ -907,7 +949,8 @@ class Answerer:
         first = SENTENCE.split(text)[0] if text else ""
         if NOT_STATED.search(first) or (not citations and any(f.startswith("amount_") for f in flags)):
             flags.append("states_not_covered")  # answered by saying the documents do not state it
-        return Answer(question, text, False, citations, passages, confidence, timings, flags, self.model)
+        return Answer(question, text, False, citations, passages, confidence, timings, flags, self.model,
+                      draft=draft, gap=gap)
 
 
 def main() -> None:
