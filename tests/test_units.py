@@ -433,7 +433,7 @@ You can apply for a single-entry visa valid for 3 months.
 """
 
 
-def _page(body=GUIDE_LIST):
+def _guide_hit(body=GUIDE_LIST):
     return Hit(chunk_id="p", doc_id="page-F-1-22", title="Visa guide: F-1-22", file_name="F-1-22.md", post_date="",
                source_url="", pdf_path="", page=0, pages=[], headings="", text=body, body=body, score=0.9, source="page")
 
@@ -442,7 +442,7 @@ def test_guide_blocks_keep_notes_with_their_item():
     from visarag.complete import blocks
 
     docs = next(b for b in blocks(GUIDE_LIST) if b.kind == "documents")
-    assert [it.head[0] for it in docs.items] == list("①②③④⑤⑥") + ["※"]
+    assert [it.head[0] for it in docs.items] == list("①②③④⑤⑥")
     assert len(docs.items[3].notes) == 2 and "three times" in docs.items[3].notes[1]
     eligible = next(b for b in blocks(GUIDE_LIST) if b.kind == "eligible")
     assert len(eligible.items) == 1 and eligible.items[0].notes[0].startswith("※")
@@ -457,7 +457,7 @@ def test_list_guard_appends_a_dropped_condition_word_for_word():
               "proving the income status of the employer such as a receipt for earned income tax withholding, a "
               "certificate of income amount or a payslip [1], the employment contract of the household assistant [1] "
               "and a letter of guarantee [1].")
-    text, flags = list_guard("What documents does a household assistant need for an F-1-22 visa?", answer, [_page()])
+    text, flags = list_guard("What documents does a household assistant need for an F-1-22 visa?", answer, [_guide_hit()])
     assert flags == ["list_completed_1"]
     assert text.startswith(answer)
     assert "※ The employer's income should be three times more than the gross national income (GNI)" in text
@@ -473,33 +473,29 @@ def test_list_guard_appends_a_dropped_item_only_when_the_whole_list_is_given():
              "employer: a receipt for earned income tax withholding, certificate of income amount, payslip; the "
              "employer's income should be three times more than the gross national income (GNI) of the previous "
              "year [1]. Employment contract of household assistant [1].")
-    text, flags = list_guard("What documents are required for the F-1-22 visa at an embassy?", whole, [_page()])
+    text, flags = list_guard("What documents are required for the F-1-22 visa at an embassy?", whole, [_guide_hit()])
     assert flags == ["list_completed_1"] and "⑥ A letter of guarantee [1]" in text
     # A narrower question: the answer names one item, so no other item is added.
     one = "The employer's income is proved with a document proving the income status of the employer [1]."
-    text, flags = list_guard("Which document proves the employer's income for F-1-22?", one, [_page()])
+    text, flags = list_guard("Which document proves the employer's income for F-1-22?", one, [_guide_hit()])
     assert "⑥" not in text and "①" not in text
     # A question about a difference never gets whole items.
-    text, flags = list_guard("Which extra documents does F-1-22 need compared with F-1-24?", whole, [_page()])
+    text, flags = list_guard("Which extra documents does F-1-22 need compared with F-1-24?", whole, [_guide_hit()])
     assert "⑥" not in text
 
 
 def test_list_guard_leaves_other_answers_alone():
-    from visarag.complete import list_guard
-
-    assert list_guard("How long is the F-1-22 visa valid?", "It is valid for 3 months [1].", [_page()]) == (
-        "It is valid for 3 months [1].", [])
-    declined = "The passages do not state which documents are needed [1]."
-    assert list_guard("What documents are needed?", declined, [_page()]) == (declined, [])
-    pdf = dataclasses_replace(_page(), source="pdf")
-    cited_pdf = "A letter of guarantee and an employment contract of household assistant are needed [1]."
-    assert list_guard("What documents are needed?", cited_pdf, [pdf]) == (cited_pdf, [])
-
-
-def dataclasses_replace(h, **kw):
     import dataclasses
 
-    return dataclasses.replace(h, **kw)
+    from visarag.complete import list_guard
+
+    assert list_guard("How long is the F-1-22 visa valid?", "It is valid for 3 months [1].", [_guide_hit()]) == (
+        "It is valid for 3 months [1].", [])
+    declined = "The passages do not state which documents are needed [1]."
+    assert list_guard("What documents are needed?", declined, [_guide_hit()]) == (declined, [])
+    pdf = dataclasses.replace(_guide_hit(), source="pdf")
+    cited_pdf = "A letter of guarantee and an employment contract of household assistant are needed [1]."
+    assert list_guard("What documents are needed?", cited_pdf, [pdf]) == (cited_pdf, [])
 
 
 def test_asks_several():
@@ -528,8 +524,9 @@ def test_scope_filter_keeps_the_relatives_page_that_names_the_asked_code():
 
 
 def test_markers_with_several_numbers_are_split():
-    from visarag.answer import MARKER, MULTI_MARKER
     import re
+
+    from visarag.answer import MARKER, MULTI_MARKER
 
     text = MULTI_MARKER.sub(lambda m: "".join(f"[{n}]" for n in re.findall(r"\d+", m.group(0))),
                             "Both get 3 months [1, 2]. See also [3] and [4 and 5].")

@@ -28,10 +28,13 @@ CIRCLED = "①②③④⑤⑥⑦⑧⑨⑩⑪⑫⑬⑭⑮⑯⑰⑱⑲⑳"
 MARKER = re.compile(r"\[(\d+)\]")
 HEADING = re.compile(r"^(#{2,6})\s+(.*)$")
 WORD = re.compile(r"[A-Za-z]{3,}|\d[\d,.]*\d|\d")
-STOP = frozenset(
-    "the and for with that this from are was were been being have has had not but you your his her their its "
-    "who whom which what when where will would should shall must may can could any all each other such than then "
-    "also into onto per via one out about above below under over between within without does did".split()
+STOP = frozenset({
+    "the", "and", "for", "with", "that", "this", "from", "are", "was", "were", "been", "being", "have", "has",
+    "had", "not", "but", "you", "your", "his", "her", "their", "its", "who", "whom", "which", "what", "when",
+    "where", "will", "would", "should", "shall", "must", "may", "can", "could", "any", "all", "each", "other",
+    "such", "than", "then", "also", "into", "onto", "per", "via", "one", "out", "about", "above", "below",
+    "under", "over", "between", "within", "without", "does", "did",
+})
 )
 
 # Questions about the documents to submit, or about who is eligible.

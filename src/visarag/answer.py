@@ -753,7 +753,6 @@ class Answerer:
             self._gap_s += self._split_s
             parts = parts if len(parts) > 1 else []
         flags: list[str] = []
-        key = lambda h: (h.doc_id, h.body[:200])  # noqa: E731
         for part in parts:
             found, _ = self._context(part, mode)
             ctx = cap_context(found)
@@ -770,12 +769,12 @@ class Answerer:
             number: dict[int, int] = {}
             for n in sorted(used):
                 h = ctx[n - 1]
-                at = next((i for i, x in enumerate(hits, 1) if key(x) == key(h)), 0)
+                at = next((i for i, x in enumerate(hits, 1) if (x.doc_id, x.body[:200]) == (h.doc_id, h.body[:200])), 0)
                 if not at:
                     hits = [*hits, h]
                     at = len(hits)
                 number[n] = at
-            sub = MARKER.sub(lambda m: f"[{number[int(m.group(1))]}]", sub)
+            sub = MARKER.sub(lambda m, number=number: f"[{number[int(m.group(1))]}]", sub)
             text = f"{text} {sub}".strip()
             cited_docs |= {ctx[n - 1].doc_id for n in used}
             flags.append("filled_part")
