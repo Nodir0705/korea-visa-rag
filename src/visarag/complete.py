@@ -35,7 +35,6 @@ STOP = frozenset({
     "such", "than", "then", "also", "into", "onto", "per", "via", "one", "out", "about", "above", "below",
     "under", "over", "between", "within", "without", "does", "did",
 })
-)
 
 # Questions about the documents to submit, or about who is eligible.
 ASK_DOCS = re.compile(
