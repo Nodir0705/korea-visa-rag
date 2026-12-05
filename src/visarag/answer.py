@@ -186,6 +186,9 @@ DEPENDENTS = re.compile(
 )
 
 
+ASKING_WORDS = frozenset({"how", "long", "much", "many", "often", "soon", "need", "get", "have", "apply", "visa"})
+
+
 def asks_several(question: str) -> bool:
     return bool(ASKS_SEVERAL.search(question)) or question.count("?") >= 2
 
@@ -204,7 +207,7 @@ def unanswered_parts(question: str, draft: str) -> list[str]:
     out = []
     for a, b in zip(starts, [*starts[1:], len(question)]):
         part = re.sub(r"^(and|or)\s+", "", question[a:b].strip(" ,;"), flags=re.IGNORECASE).strip()
-        need = content_words(part)
+        need = [w for w in content_words(part) if w not in ASKING_WORDS]
         if len(need) >= 3 and sum(w in have for w in need) / len(need) <= 1 / 3 and part not in out:
             out.append(part)
     return out[:2]
