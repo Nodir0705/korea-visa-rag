@@ -869,7 +869,8 @@ class Answerer:
 
         if not hits or (mode == "hybrid+rerank" and top < settings.min_rerank_score):
             timings["total_s"] = round(time.perf_counter() - t0, 3)
-            return Answer(question, REFUSAL, True, [], passages, confidence, timings, ["low_retrieval_score"], self.model)
+            return Answer(question, REFUSAL, True, [], passages, confidence, timings, ["low_retrieval_score"], self.model,
+                          draft=REFUSAL)
 
         text, raw = self._generate(question, hits)
         valid, invalid, coverage = check_citations(text, len(hits))
