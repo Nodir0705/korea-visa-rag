@@ -68,6 +68,10 @@ class Settings(BaseSettings):
     table_rows: bool = True  # append PDF tables row by row from Docling's cell grid
     table_rows_max_chars: int = 6000  # longer tables (directories) are left to the page text
     scope_filter: bool = True  # drop guide passages for other visa codes / routes than the question names
+    split_questions: bool = True  # a question about two things is searched once per thing
+    follow_codes: bool = True  # if the draft names a visa code whose guide page is not in the context, add it and answer again
+    fill_gaps: bool = True  # a several-part question whose draft leaves a part out gets a second lookup for that part
+    list_guard: bool = True  # append the lines of a guide-page list that the answer left out, word for word
     think: bool = False  # let the generator reason before answering (slower)
     verify: bool = False  # second pass that drops unsupported sentences; measured worse (56/61 vs 58/61), so off
 

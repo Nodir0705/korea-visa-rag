@@ -1,0 +1,282 @@
+[
+  {
+    "gid": "9c87ab8e602a",
+    "ans_ok": "yes",
+    "q_valid": "yes",
+    "note": "",
+    "evidence": "pages/H-2-1.md: \"A person who is in the second degree of consanguinity or affinity with an F-5-7 Permanent Resident visa holder\"; pages/H-2-1.md: \"⑤ In case that Permanent Resident(F-5-7) invites a person who is in the second degree of consanguinity or affinity\"; pages/H-2-1.md: \"④ Physical Condition Sheet\""
+  },
+  {
+    "gid": "b2940db44096",
+    "ans_ok": "partly",
+    "q_valid": "yes",
+    "note": "Names the F-5-7 inviter and the item ⑤ documents, but items ①-④ of the Case 4 list are left out: visa application form/passport/photo/fee, the official document verifying overseas Korean status, the criminal record certificate and the Physical Condition Sheet.",
+    "evidence": "pages/H-2-1.md: \"A person who is in the second degree of consanguinity or affinity with an F-5-7 Permanent Resident visa holder\"; pages/H-2-1.md: \"② Official document of the country of citizenship verifying you are overseas Koreans with foreign nationality\"; pages/H-2-1.md: \"③ Criminal record certificate\""
+  },
+  {
+    "gid": "14a810e67c12",
+    "ans_ok": "partly",
+    "q_valid": "yes",
+    "note": "All eight numbered items are listed, but the conditional documents for D-8-2/D-8-4 holders (venture confirmation; proof of industrial property or technology rights) and the condition that the employer's income be three times the previous year's GNI are left out.",
+    "evidence": "pages/F-1-22.md: \"※ If you are a visa holder of Business Venture (D-8-2) and Technology and Business Startup (D-8-4), Business venture confirmation or a prospective venture confirmation\"; pages/F-1-22.md: \"※ The employer's income should be three times more than the gross national income (GNI) of the previous year announced by the Bank of Korea\""
+  },
+  {
+    "gid": "86000a564388",
+    "ans_ok": "yes",
+    "q_valid": "yes",
+    "note": "",
+    "evidence": "pages/F-1-22.md: \"※ If you are a visa holder of Business Venture (D-8-2) and Technology and Business Startup (D-8-4), Business venture confirmation or a prospective venture confirmation\"; pages/F-1-22.md: \"※ The employer's income should be three times more than the gross national income (GNI) of the previous year announced by the Bank of Korea\"; pages/F-1-22.md: \"⑧ A document proving that the household assistant has been hired by the employer for at least one year\""
+  },
+  {
+    "gid": "76a6db5e4d3f",
+    "ans_ok": "no",
+    "q_valid": "yes",
+    "note": "The degree proof and criminal record are correctly named, but the answer says the issuer in New Zealand is not stated and gives no price. The apostille authority list names the Department of Internal Affairs, Authentication Unit, at NZD $40.00 per apostille certificate (NZD $15.00 per copy certificate).",
+    "evidence": "pages/E-2-1.md: \"③ A criminal record issued and authenticated by a public authority* in an applicant's country\"; text/b133ad72454c.txt p.27: \"Department of Internal Affairs, Authentication Unit\"; text/b133ad72454c.txt p.28: \"NZD $40.00 per Apostille certificate NZD $15.00 per copy Certificate\""
+  },
+  {
+    "gid": "d727487c1af3",
+    "ans_ok": "no",
+    "q_valid": "yes",
+    "note": "The degree proof and criminal record are correctly named, but the answer says the issuer in New Zealand is not stated and gives no price. The apostille authority list names the Department of Internal Affairs, Authentication Unit, at NZD $40.00 per apostille certificate (NZD $15.00 per copy certificate).",
+    "evidence": "pages/E-2-1.md: \"③ A criminal record issued and authenticated by a public authority* in an applicant's country\"; text/b133ad72454c.txt p.27: \"Department of Internal Affairs, Authentication Unit\"; text/b133ad72454c.txt p.28: \"NZD $40.00 per Apostille certificate NZD $15.00 per copy Certificate\""
+  },
+  {
+    "gid": "10065b767853",
+    "ans_ok": "yes",
+    "q_valid": "yes",
+    "note": "",
+    "evidence": "pages/H-2-1.md: \"A person who is in the second degree of consanguinity or affinity with an F-5-7 Permanent Resident visa holder\"; pages/H-2-1.md: \"⑤ In case that Permanent Resident(F-5-7) invites a person who is in the second degree of consanguinity or affinity\"; pages/H-2-1.md: \"④ Physical Condition Sheet\""
+  },
+  {
+    "gid": "03867af3d502",
+    "ans_ok": "partly",
+    "q_valid": "yes",
+    "note": "Names the F-5-7 inviter and the item ⑤ documents, but items ①-④ of the Case 4 list are left out: visa application form/passport/photo/fee, the official document verifying overseas Korean status, the criminal record certificate and the Physical Condition Sheet.",
+    "evidence": "pages/H-2-1.md: \"A person who is in the second degree of consanguinity or affinity with an F-5-7 Permanent Resident visa holder\"; pages/H-2-1.md: \"② Official document of the country of citizenship verifying you are overseas Koreans with foreign nationality\"; pages/H-2-1.md: \"③ Criminal record certificate\""
+  },
+  {
+    "gid": "ead25798ee58",
+    "ans_ok": "yes",
+    "q_valid": "yes",
+    "note": "",
+    "evidence": "pages/D-4-3.md: \"⑥ In case the inviting group such as corporation, financial ability certification in need\"; pages/D-4-3.md: \"⑤ Documents proving a full scholarship student(official documents issued by organization or groups)\""
+  },
+  {
+    "gid": "1273001a392c",
+    "ans_ok": "partly",
+    "q_valid": "yes",
+    "note": "Items ①-⑤ are right, but item ⑥ is missing: where the inviting group is e.g. a corporation, financial ability certification (a guardianship warranty and a document verifying the inviting group's financial soundness).",
+    "evidence": "pages/D-4-3.md: \"⑥ In case the inviting group such as corporation, financial ability certification in need\"; pages/D-4-3.md: \"- Guardianship warranty\""
+  },
+  {
+    "gid": "c63e3b0f17b9",
+    "ans_ok": "partly",
+    "q_valid": "yes",
+    "note": "The main answer (FDI Declaration plus customs confirmation of an export permit) is right, but the appended line gives the cash-investment document (receipt or confirmation of wire transfer), which belongs to the case the question excluded (investment in kind rather than in cash).",
+    "evidence": "pages/D-3-11.md: \"- when making investment in kind, a confirmation of an export permit issued by the customs\"; pages/D-3-11.md: \"- when making investment in cash, a receipt or confirmation of wire transfer (an original document or a copy stamped by a bank)\""
+  },
+  {
+    "gid": "65c123281d3b",
+    "ans_ok": "yes",
+    "q_valid": "yes",
+    "note": "",
+    "evidence": "pages/D-3-11.md: \"- Foreign Direct Investment Declaration (an original document or a copy stamped by a public official)\"; pages/D-3-11.md: \"- when making investment in kind, a confirmation of an export permit issued by the customs\""
+  },
+  {
+    "gid": "7c869819f757",
+    "ans_ok": "partly",
+    "q_valid": "yes",
+    "note": "Names the F-5-7 inviter and the item ⑤ documents, but items ①-④ of the Case 4 list are left out: visa application form/passport/photo/fee, the official document verifying overseas Korean status, the criminal record certificate and the Physical Condition Sheet.",
+    "evidence": "pages/H-2-1.md: \"A person who is in the second degree of consanguinity or affinity with an F-5-7 Permanent Resident visa holder\"; pages/H-2-1.md: \"② Official document of the country of citizenship verifying you are overseas Koreans with foreign nationality\"; pages/H-2-1.md: \"③ Criminal record certificate\""
+  },
+  {
+    "gid": "258179ed5fd5",
+    "ans_ok": "yes",
+    "q_valid": "yes",
+    "note": "",
+    "evidence": "pages/H-2-1.md: \"A person who is in the second degree of consanguinity or affinity with an F-5-7 Permanent Resident visa holder\"; pages/H-2-1.md: \"⑤ In case that Permanent Resident(F-5-7) invites a person who is in the second degree of consanguinity or affinity\"; pages/H-2-1.md: \"④ Physical Condition Sheet\""
+  },
+  {
+    "gid": "8910943b124e",
+    "ans_ok": "yes",
+    "q_valid": "yes",
+    "note": "",
+    "evidence": "pages/D-2-5.md: \"⑤ Original copy of document proving your financial ability to support yourself (i.e. bank statement, a receipt of research allowance)\"; pages/D-2-5.md: \"④ Original copy of document indicating the final level of education (for those who earned master’s degree or higher)\""
+  },
+  {
+    "gid": "e9a5c856a817",
+    "ans_ok": "yes",
+    "q_valid": "yes",
+    "note": "",
+    "evidence": "pages/D-2-5.md: \"⑤ Original copy of document proving your financial ability to support yourself (i.e. bank statement, a receipt of research allowance)\"; pages/D-2-5.md: \"④ Original copy of document indicating the final level of education (for those who earned master’s degree or higher)\""
+  },
+  {
+    "gid": "79bdccb7389c",
+    "ans_ok": "yes",
+    "q_valid": "yes",
+    "note": "",
+    "evidence": "pages/F-1-22.md: \"※ If you are a visa holder of Business Venture (D-8-2) and Technology and Business Startup (D-8-4), Business venture confirmation or a prospective venture confirmation\"; pages/F-1-22.md: \"※ The employer's income should be three times more than the gross national income (GNI) of the previous year announced by the Bank of Korea\"; pages/F-1-22.md: \"⑧ A document proving that the household assistant has been hired by the employer for at least one year\""
+  },
+  {
+    "gid": "1ca33967b3df",
+    "ans_ok": "partly",
+    "q_valid": "yes",
+    "note": "The document list including the D-8-2/D-8-4 notes is complete, but the required condition on item ④ is left out: the employer's income should be three times more than the previous year's GNI announced by the Bank of Korea.",
+    "evidence": "pages/F-1-22.md: \"※ The employer's income should be three times more than the gross national income (GNI) of the previous year announced by the Bank of Korea\""
+  },
+  {
+    "gid": "45eb6eebf36a",
+    "ans_ok": "yes",
+    "q_valid": "yes",
+    "note": "",
+    "evidence": "pages/D-4-7.md: \"⑦ A certificate of an international student insurance policy or National Health Insurance (only for an elementary, middle/junior high, high school student)\"; pages/D-4-7.md: \"* A graduate-to-be is excluded.\"; pages/D-4-7.md: \"** The period of insurance policy must be longer than the length of stay in ROK\""
+  },
+  {
+    "gid": "176f0b47a1ca",
+    "ans_ok": "partly",
+    "q_valid": "yes",
+    "note": "The student group and the policy length are right, but a condition on who must submit is left out: the guide says a graduate-to-be is excluded.",
+    "evidence": "pages/D-4-7.md: \"* A graduate-to-be is excluded.\"; pages/D-4-7.md: \"** The period of insurance policy must be longer than the length of stay in ROK\""
+  },
+  {
+    "gid": "ace82ac7c807",
+    "ans_ok": "yes",
+    "q_valid": "yes",
+    "note": "",
+    "evidence": "pages/D-9-4.md: \"※ The documents above should include details on the gross capital, equity, profit sharing allocation method.\"; pages/D-9-4.md: \"※ Limited to those who has engaged in sales activities with general business visitor visa such as (C-3-4), prior to apply for the D-9 visa\"; pages/D-9-4.md: \"⑧ Pledge to hire Korean(if applicable)\""
+  },
+  {
+    "gid": "9e360fefa755",
+    "ans_ok": "partly",
+    "q_valid": "yes",
+    "note": "All eight items are listed, but the sales-record documents are given without the limit that they apply only to those who did sales activities on a general business visitor visa such as C-3-4 before applying, and the note that the joint venture contract must detail gross capital, equity and profit sharing is left out.",
+    "evidence": "pages/D-9-4.md: \"※ Limited to those who has engaged in sales activities with general business visitor visa such as (C-3-4), prior to apply for the D-9 visa\"; pages/D-9-4.md: \"※ The documents above should include details on the gross capital, equity, profit sharing allocation method.\""
+  },
+  {
+    "gid": "2d592481fe34",
+    "ans_ok": "partly",
+    "q_valid": "yes",
+    "note": "The documents and the visa are right, but the condition on item ③ is left out: the qualification document is not applicable for holders of a 'preferential card without financial function'.",
+    "evidence": "pages/C-3-9.md: \"※ not applicable for holders of \"preferential card without financial function\"\"; pages/C-3-9.md: \"You can apply for a multiple-entry visa valid for 5 years. Periods of stay for this visa will be granted for up to 90 days.\""
+  },
+  {
+    "gid": "593d512fafbb",
+    "ans_ok": "yes",
+    "q_valid": "yes",
+    "note": "",
+    "evidence": "pages/C-3-9.md: \"※ not applicable for holders of \"preferential card without financial function\"\"; pages/C-3-9.md: \"④ A document proving family relations (Marriage Certificate, Certificate of Family Relation Records, Birth Certificate and others)\"; pages/C-3-9.md: \"You can apply for a multiple-entry visa valid for 5 years. Periods of stay for this visa will be granted for up to 90 days.\""
+  },
+  {
+    "gid": "656902d7af70",
+    "ans_ok": "partly",
+    "q_valid": "yes",
+    "note": "The document list including the D-8-2/D-8-4 notes is complete, but the required condition on item ④ is left out: the employer's income should be three times more than the previous year's GNI announced by the Bank of Korea.",
+    "evidence": "pages/F-1-22.md: \"※ The employer's income should be three times more than the gross national income (GNI) of the previous year announced by the Bank of Korea\""
+  },
+  {
+    "gid": "bd6953eda355",
+    "ans_ok": "yes",
+    "q_valid": "yes",
+    "note": "",
+    "evidence": "pages/F-1-22.md: \"※ If you are a visa holder of Business Venture (D-8-2) and Technology and Business Startup (D-8-4), Business venture confirmation or a prospective venture confirmation\"; pages/F-1-22.md: \"※ The employer's income should be three times more than the gross national income (GNI) of the previous year announced by the Bank of Korea\"; pages/F-1-22.md: \"⑧ A document proving that the household assistant has been hired by the employer for at least one year\""
+  },
+  {
+    "gid": "861e335df26e",
+    "ans_ok": "yes",
+    "q_valid": "yes",
+    "note": "",
+    "evidence": "pages/D-9-4.md: \"※ The documents above should include details on the gross capital, equity, profit sharing allocation method.\"; pages/D-9-4.md: \"※ Limited to those who has engaged in sales activities with general business visitor visa such as (C-3-4), prior to apply for the D-9 visa\"; pages/D-9-4.md: \"⑧ Pledge to hire Korean(if applicable)\""
+  },
+  {
+    "gid": "1e65b13d3711",
+    "ans_ok": "partly",
+    "q_valid": "yes",
+    "note": "The list and the sales-record limit are right, but the required condition on item ③ is left out: the joint venture contract documents should include details on the gross capital, equity and profit sharing allocation method.",
+    "evidence": "pages/D-9-4.md: \"※ The documents above should include details on the gross capital, equity, profit sharing allocation method.\""
+  },
+  {
+    "gid": "936e0a2df568",
+    "ans_ok": "yes",
+    "q_valid": "yes",
+    "note": "",
+    "evidence": "pages/F-1-22.md: \"※ If you are a visa holder of Business Venture (D-8-2) and Technology and Business Startup (D-8-4), Business venture confirmation or a prospective venture confirmation\"; pages/F-1-22.md: \"※ The employer's income should be three times more than the gross national income (GNI) of the previous year announced by the Bank of Korea\"; pages/F-1-22.md: \"⑧ A document proving that the household assistant has been hired by the employer for at least one year\""
+  },
+  {
+    "gid": "431074bf4f7e",
+    "ans_ok": "partly",
+    "q_valid": "yes",
+    "note": "All eight numbered items are listed, but the conditional documents for D-8-2/D-8-4 holders (venture confirmation; proof of industrial property or technology rights) and the condition that the employer's income be three times the previous year's GNI are left out.",
+    "evidence": "pages/F-1-22.md: \"※ If you are a visa holder of Business Venture (D-8-2) and Technology and Business Startup (D-8-4), Business venture confirmation or a prospective venture confirmation\"; pages/F-1-22.md: \"※ The employer's income should be three times more than the gross national income (GNI) of the previous year announced by the Bank of Korea\""
+  },
+  {
+    "gid": "49d6efae8341",
+    "ans_ok": "yes",
+    "q_valid": "yes",
+    "note": "",
+    "evidence": "pages/E-7-1.md: \"① Visa Application Form (Form No. 21), a copy of passport, a photo in a standard format, fee\"; pages/E-7-1.md: \"② A recommendation letter of employment (or gold card) issued by Small and Medium Business Association or Minister of Trade, Industry and Energy (KOTRA)\"; pages/E-7-1.md: \"You can apply for a multiple-entry visa valid for 3 years.\"; pages/E-7-1.md: \"Periods of stay will be granted for up to 3 years.\""
+  },
+  {
+    "gid": "f735a8d257f9",
+    "ans_ok": "yes",
+    "q_valid": "yes",
+    "note": "",
+    "evidence": "pages/E-7-1.md: \"① Visa Application Form (Form No. 21), a copy of passport, a photo in a standard format, fee\"; pages/E-7-1.md: \"② A recommendation letter of employment (or gold card) issued by Small and Medium Business Association or Minister of Trade, Industry and Energy (KOTRA)\"; pages/E-7-1.md: \"You can apply for a multiple-entry visa valid for 3 years.\"; pages/E-7-1.md: \"Periods of stay will be granted for up to 3 years.\""
+  },
+  {
+    "gid": "a08c30580f5f",
+    "ans_ok": "yes",
+    "q_valid": "yes",
+    "note": "",
+    "evidence": "pages/E-7-1.md: \"① Visa Application Form (Form No. 21), a copy of passport, a photo in a standard format, fee\"; pages/E-7-1.md: \"② A recommendation letter of employment (or gold card) issued by Small and Medium Business Association or Minister of Trade, Industry and Energy (KOTRA)\"; pages/E-7-1.md: \"You can apply for a multiple-entry visa valid for 3 years.\"; pages/E-7-1.md: \"Periods of stay will be granted for up to 3 years.\""
+  },
+  {
+    "gid": "1a00e9e6a7ec",
+    "ans_ok": "yes",
+    "q_valid": "yes",
+    "note": "",
+    "evidence": "pages/E-7-1.md: \"① Visa Application Form (Form No. 21), a copy of passport, a photo in a standard format, fee\"; pages/E-7-1.md: \"② A recommendation letter of employment (or gold card) issued by Small and Medium Business Association or Minister of Trade, Industry and Energy (KOTRA)\"; pages/E-7-1.md: \"You can apply for a multiple-entry visa valid for 3 years.\"; pages/E-7-1.md: \"Periods of stay will be granted for up to 3 years.\""
+  },
+  {
+    "gid": "08a028798346",
+    "ans_ok": "partly",
+    "q_valid": "yes",
+    "note": "The documents to apostille are right, but the issuer is left vague (only the website dia.govt.nz/apostille, not the Department of Internal Affairs, Authentication Unit) and the price (NZD $40.00 per apostille certificate, NZD $15.00 per copy certificate) is left out.",
+    "evidence": "pages/E-2-1.md: \"③ A criminal record issued and authenticated by a public authority* in an applicant's country\"; text/b133ad72454c.txt p.27: \"Department of Internal Affairs, Authentication Unit\"; text/b133ad72454c.txt p.28: \"NZD $40.00 per Apostille certificate NZD $15.00 per copy Certificate\""
+  },
+  {
+    "gid": "081e525bef36",
+    "ans_ok": "partly",
+    "q_valid": "yes",
+    "note": "The documents to apostille are right, but the issuer is left vague (only the website dia.govt.nz/apostille, not the Department of Internal Affairs, Authentication Unit) and the price (NZD $40.00 per apostille certificate, NZD $15.00 per copy certificate) is left out.",
+    "evidence": "pages/E-2-1.md: \"③ A criminal record issued and authenticated by a public authority* in an applicant's country\"; text/b133ad72454c.txt p.27: \"Department of Internal Affairs, Authentication Unit\"; text/b133ad72454c.txt p.28: \"NZD $40.00 per Apostille certificate NZD $15.00 per copy Certificate\""
+  },
+  {
+    "gid": "bf9b8a3708ac",
+    "ans_ok": "yes",
+    "q_valid": "yes",
+    "note": "",
+    "evidence": "pages/D-2-5.md: \"⑤ Original copy of document proving your financial ability to support yourself (i.e. bank statement, a receipt of research allowance)\"; pages/D-2-5.md: \"④ Original copy of document indicating the final level of education (for those who earned master’s degree or higher)\""
+  },
+  {
+    "gid": "e1bed4acddd8",
+    "ans_ok": "yes",
+    "q_valid": "yes",
+    "note": "",
+    "evidence": "pages/D-2-5.md: \"⑤ Original copy of document proving your financial ability to support yourself (i.e. bank statement, a receipt of research allowance)\"; pages/D-2-5.md: \"④ Original copy of document indicating the final level of education (for those who earned master’s degree or higher)\""
+  },
+  {
+    "gid": "6d4679f20e4c",
+    "ans_ok": "partly",
+    "q_valid": "yes",
+    "note": "The three documents are right, but for sea salt farming the leaseholder documents are left out: a salt farm leaseholder must submit a lease contract and a confirmation of sea salt farming issued by the mayor or the head of a local village.",
+    "evidence": "pages/E-9-4.md: \"- Sea salt farming: a permit of sea salt farming*\"; pages/E-9-4.md: \"* For a salt farm leaseholder, you must submit a lease contract and a confirmation of sea salt farming issued by the mayor or the head of a local village\""
+  },
+  {
+    "gid": "84d0ae2b0cf8",
+    "ans_ok": "yes",
+    "q_valid": "yes",
+    "note": "",
+    "evidence": "pages/E-9-4.md: \"⑤ Aquaculture: a permit of fishery (i.e. a license to aquaculture, a declaration of Inland Water Fisheries)\"; pages/E-9-4.md: \"- Offshore fishery: a ship inspection certificate\"; pages/E-9-4.md: \"- Sea salt farming: a permit of sea salt farming*\"; pages/E-9-4.md: \"* For a salt farm leaseholder, you must submit a lease contract and a confirmation of sea salt farming issued by the mayor or the head of a local village\""
+  }
+]

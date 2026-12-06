@@ -56,3 +56,11 @@ Settled rules (added 2026-11-26, before any scoring-set answer was graded):
 - Redundant repetition of a correct statement does not lower the verdict.
 - Also report `q_valid`: "no" only if the question itself is ambiguous or its reference is wrong
   according to the corpus (say why); otherwise "yes".
+
+Multi-part questions (added 2026-12-06, after heldout6 was graded with each grader using its own
+rule; applies from heldout7 on):
+- A question that asks for two or more things is judged part by part. If any asked part is answered
+  wrongly (the opposite of the corpus, or a wrong value), or is declared "not stated" although the
+  corpus states it, the verdict is "no", even if the other parts are right.
+- If every part that is answered is right but an asked part is left out or left vague (e.g. "specific
+  visa types" where the source names them), the verdict is "partly".

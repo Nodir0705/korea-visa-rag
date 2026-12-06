@@ -1,0 +1,846 @@
+[
+ {
+  "gid": "2473b7a5ef8a",
+  "type": "paraphrase",
+  "question": "i bought property under the real estate investment immigration scheme and im overseas right now. can i just sign the letter of attorney from here so my agent can file the extension for me, and how long is that letter good for?",
+  "reference": "No. According to the notes on the letter of attorney form for foreign investors, a letter of attorney that is written while the mandator is out of Korea cannot be used to entrust. The letter is only valid for 30 days from the day it is written.",
+  "answer": "A letter of attorney that is written while the mandator is out of Korea cannot be used to entrust [4][5]. A letter of attorney is only valid for 30 days from the day it is written [4][5].",
+  "cited_passages": [
+   {
+    "n": 4,
+    "title": "Korean Immigration Official Documents: Letter of Attorney and Pre-Investigation Form",
+    "page": 7
+   },
+   {
+    "n": 5,
+    "title": "Korean Immigration Official Documents: Letter of Attorney and Pre-Investigation Form",
+    "page": 7
+   }
+  ]
+ },
+ {
+  "gid": "59fb5baffff4",
+  "type": "paraphrase",
+  "question": "i bought property under the real estate investment immigration scheme and im overseas right now. can i just sign the letter of attorney from here so my agent can file the extension for me, and how long is that letter good for?",
+  "reference": "No. According to the notes on the letter of attorney form for foreign investors, a letter of attorney that is written while the mandator is out of Korea cannot be used to entrust. The letter is only valid for 30 days from the day it is written.",
+  "answer": "You cannot sign the letter of attorney while you are overseas because it cannot be used for entrustment if written while the mandator is out of Korea [4]. The letter of attorney is only valid for 30 days from the day it is written [5].",
+  "cited_passages": [
+   {
+    "n": 4,
+    "title": "Korean Immigration Official Documents: Letter of Attorney and Pre-Investigation Form",
+    "page": 7
+   },
+   {
+    "n": 5,
+    "title": "Korean Immigration Official Documents: Letter of Attorney and Pre-Investigation Form",
+    "page": 7
+   }
+  ]
+ },
+ {
+  "gid": "7395c7c3c875",
+  "type": "table",
+  "question": "On the Letter of Guarantee form, what personal information must the guarantor fill in?",
+  "reference": "Full name, name in Chinese character, nationality, sex (male/female), passport number or date of birth, phone number, address, relationship to the applicant, the company or organization the guarantor works for, job position, work address, and a note field.",
+  "answer": "The guarantor must provide the following personal information: Full name, Name in Chinese character, Nationality, Sex, Passport Number or Date of Birth, Phone No., Address, Relationship to applicant, Company or organization you work for, Job position, Work address, and Note [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Letter of Guarantee",
+    "page": 1
+   }
+  ]
+ },
+ {
+  "gid": "5a01f34fd474",
+  "type": "table",
+  "question": "On the Letter of Guarantee form, what personal information must the guarantor fill in?",
+  "reference": "Full name, name in Chinese character, nationality, sex (male/female), passport number or date of birth, phone number, address, relationship to the applicant, the company or organization the guarantor works for, job position, work address, and a note field.",
+  "answer": "On the Letter of Guarantee form, the guarantor must fill in their full name (including name in Chinese character), nationality, sex, passport number or date of birth, phone number, address, relationship to the applicant, company or organization they work for, job position, and work address [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Letter of Guarantee",
+    "page": 1
+   }
+  ]
+ },
+ {
+  "gid": "1fa918fad81e",
+  "type": "paraphrase",
+  "question": "my wife lives in korea on an F-4 overseas korean visa and i want to join her. what papers do i have to give the embassy?",
+  "reference": "For the F-1-9 visa (spouse of an F-4 holder): ① Visa Application Form (Form No. 17), passport, a photo in a standard format and the fee; ② a certificate of registration of a local abode or a copy of visa issuance (including a copy of passport) from the F-4 visa holder; ③ documents demonstrating family relations.",
+  "answer": "I could not find this in the visa.go.kr documents I have. Please check the Korea Visa Portal or ask the Korean embassy or consulate that handles your application.",
+  "cited_passages": []
+ },
+ {
+  "gid": "37d2d0912e88",
+  "type": "paraphrase",
+  "question": "my wife lives in korea on an F-4 overseas korean visa and i want to join her. what papers do i have to give the embassy?",
+  "reference": "For the F-1-9 visa (spouse of an F-4 holder): ① Visa Application Form (Form No. 17), passport, a photo in a standard format and the fee; ② a certificate of registration of a local abode or a copy of visa issuance (including a copy of passport) from the F-4 visa holder; ③ documents demonstrating family relations.",
+  "answer": "The provided passages do not contain information regarding the documents required for a spouse of an F-4 visa holder to join them in Korea; they only list requirements for applicants who are themselves descendants or former citizens of Korean nationality [1][2].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: F-4-12 Descendant of Overseas Korean",
+    "page": 0
+   },
+   {
+    "n": 2,
+    "title": "Visa guide: F-4-11 Overseas Korean",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "5b58c1aab2e6",
+  "type": "paraphrase",
+  "question": "our factory is the overseas subsidiary of a korean company and we're sending production workers to korea on the D-3-11 trainee visa. none of them have a TOPIK score. is there any way they can skip the korean test requirement?",
+  "reference": "Yes. The D-3-11 trainee requirement of TOPIK level 2 or higher (or a score of 50 out of 200) does not apply to those who have a bachelor's degree or higher in Korea, or who plan to receive training at a corporation that has signed the pledge to implement Korean language education of 5 hours or more a month and dispatches a full-time translator for every 100 trainees.",
+  "answer": "Production workers can skip the TOPIK score requirement if their corporation has signed a pledge to implement Korean language education of 5 hours or more per month and dispatches a full-time translator for every 100 trainees [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: D-3-11 Industrial Trainee (FDI)",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "e0afc8fbd8ac",
+  "type": "paraphrase",
+  "question": "our factory is the overseas subsidiary of a korean company and we're sending production workers to korea on the D-3-11 trainee visa. none of them have a TOPIK score. is there any way they can skip the korean test requirement?",
+  "reference": "Yes. The D-3-11 trainee requirement of TOPIK level 2 or higher (or a score of 50 out of 200) does not apply to those who have a bachelor's degree or higher in Korea, or who plan to receive training at a corporation that has signed the pledge to implement Korean language education of 5 hours or more a month and dispatches a full-time translator for every 100 trainees.",
+  "answer": "The Korean language requirement (acquiring second-level or higher, or a score of 50 out of 200 on TOPIK) can be skipped if the trainee has a bachelor’s degree or higher in Korea, or if they plan to receive training at a corporation that has signed the pledge to implement Korean language education of 5 hours or more a month as well as dispatches a full-time translator for every 100 trainees [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: D-3-11 Industrial Trainee (FDI)",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "d89ebadd6953",
+  "type": "multi_hop",
+  "question": "Which health document does the E-2-1 guide list for Confirmation of Visa Issuance, and which infectious diseases does the E-2 Applicant's Health Statement name as examples?",
+  "reference": "The E-2-1 guide lists ④ a Self-Assessment Report on Health. The E-2 Applicant's Health Statement names Cholera, Viral hepatitis A, Tuberculosis and AIDS (etc.) as examples of infectious diseases that threaten public health.",
+  "answer": "The E-2-1 guide lists a Self-Assessment Report on Health as a required document for the Confirmation of Visa Issuance [1]. The E-2 Applicant's Health Statement names Cholera, Viral hepatitis A, and Tuberculosis as examples of infectious diseases [2].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: E-2-1 Foreign Language Instructor (General)",
+    "page": 0
+   },
+   {
+    "n": 2,
+    "title": "Self Health Assessment Report(For E-2 Applicants)",
+    "page": 1
+   }
+  ]
+ },
+ {
+  "gid": "557786170db3",
+  "type": "multi_hop",
+  "question": "Which health document does the E-2-1 guide list for Confirmation of Visa Issuance, and which infectious diseases does the E-2 Applicant's Health Statement name as examples?",
+  "reference": "The E-2-1 guide lists ④ a Self-Assessment Report on Health. The E-2 Applicant's Health Statement names Cholera, Viral hepatitis A, Tuberculosis and AIDS (etc.) as examples of infectious diseases that threaten public health.",
+  "answer": "The E-2-1 guide lists a \"Self-Assessment Report on Heath\" as a required document for the Confirmation of Visa Issuance application [1]. The E-2 Applicant's Health Statement names Cholera, Viral hepatitis A, and Tuberculosis as examples of infectious diseases that threaten public health [2].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: E-2-1 Foreign Language Instructor (General)",
+    "page": 0
+   },
+   {
+    "n": 2,
+    "title": "Self Health Assessment Report(For E-2 Applicants)",
+    "page": 1
+   }
+  ]
+ },
+ {
+  "gid": "1dce7c3f9b66",
+  "type": "multi_hop",
+  "question": "An E-7 visa holder changed to that status after earning a bachelor's degree in Korea and wants to invite a parent on an F-1-15 visa. What annual income must they have, and what must the statement of invitation among the required documents indicate?",
+  "reference": "For a foreign talent who changed to the status (D-5, D-7, D-8, D-9 or E-1 to E-7) after earning a bachelor's degree or higher in Korea, the minimum annual income requirement is lowered to per capita GNI of the previous year or more (instead of twice per capita GNI). The statement of invitation must suggest that the invitee would not seek a job.",
+  "answer": "The parent must have an annual income of at least twice per capita GNI of the previous year [1]. The statement of invitation must suggest that the invitee would not seek a job [1]. Note: The passages state the income requirement for parents of foreign talents who earned a bachelor's degree or higher in Korea, but they do not specify if this lower threshold applies when the parent is inviting their own child (the question asks about inviting a parent).",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: F-1-15 Parents of Foreign Talents, etc",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "760f2bcf7e58",
+  "type": "multi_hop",
+  "question": "An E-7 visa holder changed to that status after earning a bachelor's degree in Korea and wants to invite a parent on an F-1-15 visa. What annual income must they have, and what must the statement of invitation among the required documents indicate?",
+  "reference": "For a foreign talent who changed to the status (D-5, D-7, D-8, D-9 or E-1 to E-7) after earning a bachelor's degree or higher in Korea, the minimum annual income requirement is lowered to per capita GNI of the previous year or more (instead of twice per capita GNI). The statement of invitation must suggest that the invitee would not seek a job.",
+  "answer": "The minimum annual income requirement is lowered to per capita GNI of the previous year or more [1]. The statement of invitation must suggest that the invitee would not seek a job [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: F-1-15 Parents of Foreign Talents, etc",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "38576a80cf9b",
+  "type": "lookup",
+  "question": "For a D-10-1 Job Seeker visa at an embassy, what must an applicant submit who qualifies only as a person 'specially acknowledged by the head of diplomatic mission' (case 5)?",
+  "reference": "The Visa Application Form (Form No. 17), passport, a photo in a standard format and the fee, plus documents proving that the applicant is a talent and a plan for seeking employment. The documents proving talent are: proof of education, a career certificate, a recommendation from the respective group, or any other proving documents (if the applicant has been awarded or covered by the media for winning a respected international or domestic competition). The head of the Korean diplomatic mission may request additional documents.",
+  "answer": "For an applicant qualifying under Case ⑤ (specially acknowledged by the head of diplomatic mission), they must submit documents proving that they are a talent along with a plan for seeking employment [1]. The required documents specifically include Proof of Education, a career certificate, and recommendations from the respective group or any other proving documents if the applicant has been awarded or covered by media for winning a respected international or domestic competition [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: D-10-1 Job Seeker",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "411dff7efa82",
+  "type": "lookup",
+  "question": "For a D-10-1 Job Seeker visa at an embassy, what must an applicant submit who qualifies only as a person 'specially acknowledged by the head of diplomatic mission' (case 5)?",
+  "reference": "The Visa Application Form (Form No. 17), passport, a photo in a standard format and the fee, plus documents proving that the applicant is a talent and a plan for seeking employment. The documents proving talent are: proof of education, a career certificate, a recommendation from the respective group, or any other proving documents (if the applicant has been awarded or covered by the media for winning a respected international or domestic competition). The head of the Korean diplomatic mission may request additional documents.",
+  "answer": "An applicant who qualifies as a person specially acknowledged by the head of diplomatic mission (Case ⑤) must submit documents proving that they are a talent, and a plan for seeking employment [1]. The documents proving that they are a talent may include a proof of education, career certificate, recommendation from the respective group, or any other proving documents (if they have been awarded or covered by the media for winning a respected international or domestic competition) [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: D-10-1 Job Seeker",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "458fa2dd96dc",
+  "type": "paraphrase",
+  "question": "i'm chinese and live in shanghai but i never got the new resident id card. can i still get the 5 year multiple entry tourist visa for korea as a shanghai resident, and what do i show instead?",
+  "reference": "Yes. Under C-3-9 Ordinary Tourist Embassy Case 3, residents of Beijing, Shanghai, Guangzhou and Shenzhen qualify for the multiple-entry visa valid for 5 years. They are required to submit the original of the New Resident Identity Card (with forgery prevention features), but someone without the New Resident Identity Card may submit a passport, old resident identity card, household register, etc. The stay is up to 90 days per visit.",
+  "answer": "You are eligible to apply for a multiple-entry visa valid for 5 years as a resident of Shanghai under Embassy visa application — Case 3 for the C-3-9 Ordinary Tourist visa [3]. If you do not have the New Resident Identity Card, you may submit a passport, old resident identity card, or household register [3].",
+  "cited_passages": [
+   {
+    "n": 3,
+    "title": "Visa guide: C-3-9 Ordinary Tourist",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "817cb5a99aa7",
+  "type": "paraphrase",
+  "question": "i'm chinese and live in shanghai but i never got the new resident id card. can i still get the 5 year multiple entry tourist visa for korea as a shanghai resident, and what do i show instead?",
+  "reference": "Yes. Under C-3-9 Ordinary Tourist Embassy Case 3, residents of Beijing, Shanghai, Guangzhou and Shenzhen qualify for the multiple-entry visa valid for 5 years. They are required to submit the original of the New Resident Identity Card (with forgery prevention features), but someone without the New Resident Identity Card may submit a passport, old resident identity card, household register, etc. The stay is up to 90 days per visit.",
+  "answer": "You are eligible to apply for a multiple-entry visa valid for 5 years as a registered resident of Shanghai if you possess the new household registration record containing a tamperproof embedded chip [1]. Since you do not have the new resident ID card, you can instead present your passport, resident identity card, and old household registration record [1]. However, the passages state that eligibility for this visa requires being a registered resident of Beijing, Shanghai, Guangzhou, or Shenzhen who possesses the new household registration record; they do not specify what to show if that specific record is missing beyond the alternative documents listed for Case 4 [1]. If you do not have the new household registration record, you can present your passport, resident identity card, and old household registration record [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: C-3-1 Short-Term General",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "b5adad57bff1",
+  "type": "paraphrase",
+  "question": "i'm chinese and live in shanghai but i never got the new resident id card. can i still get the 5 year multiple entry tourist visa for korea as a shanghai resident, and what do i show instead?",
+  "reference": "Yes. Under C-3-9 Ordinary Tourist Embassy Case 3, residents of Beijing, Shanghai, Guangzhou and Shenzhen qualify for the multiple-entry visa valid for 5 years. They are required to submit the original of the New Resident Identity Card (with forgery prevention features), but someone without the New Resident Identity Card may submit a passport, old resident identity card, household register, etc. The stay is up to 90 days per visit.",
+  "answer": "You are eligible to apply for a multiple-entry visa valid for 5 years as a registered resident of Shanghai if you possess the new household registration record containing a tamperproof embedded chip [1]. Since you do not have the new resident ID card, you can instead present your passport, resident identity card, and old household registration record [1]. However, the passages state that eligibility for this visa requires being a registered resident of Beijing, Shanghai, Guangzhou, or Shenzhen who possesses the new household registration record; they do not specify what to show if that specific record is missing beyond the alternative documents listed for Case 4 [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: C-3-1 Short-Term General",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "e8466dfb21b3",
+  "type": "multi_hop",
+  "question": "Before the head of Seoul Immigration Office imposes an administrative sanction on a group e-Visa application agency, what may he or she do under Article 6(3)? And once the agency has then submitted an Application of Objection against an administrative sanction, what does the head of the overseas diplomatic mission do with it, who decides on the objection, and by which methods may the application be submitted and the result notified?",
+  "reference": "Article 6(3): prior to making a disposition of an administrative sanction, the head of Seoul Immigration Office may hear the explanation of the agency and may add to or reduce the sanction considering the explanation. Article 7: the head of the overseas diplomatic mission shall immediately send the Application of Objection to the head of Seoul Immigration Office with a Review Opinion attached. The head of Seoul Immigration Office reviews the objection, makes the decision and notifies the result to the agency. Submission of the Application of Objection and notification of the result are done by any of these methods: electronic mail, fax, or posting on the Visa Portal.",
+  "answer": "Before imposing an administrative sanction, the head of Seoul Immigration Office may hear the explanation of the relevant group e-Visa application agency and may add or reduce the disposition considering those explanations [1]. Once an Application of Objection is submitted, the head of an overseas diplomatic mission shall immediately send it to the head of Seoul Immigration Office with a Review Opinion attached [2]. The head of Seoul Immigration Office conducts the review to make a decision regarding the objection and notifies the result to the agency [2]. The application of objection and the notification of the result may be submitted or done by electronic mail, fax, or posting on the Visa Portal [2].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Regulation on Management of Group e-Visa Application Agency",
+    "page": 8
+   },
+   {
+    "n": 2,
+    "title": "Regulation on Management of Group e-Visa Application Agency",
+    "page": 9
+   }
+  ]
+ },
+ {
+  "gid": "81d8b220ad38",
+  "type": "multi_hop",
+  "question": "Before the head of Seoul Immigration Office imposes an administrative sanction on a group e-Visa application agency, what may he or she do under Article 6(3)? And once the agency has then submitted an Application of Objection against an administrative sanction, what does the head of the overseas diplomatic mission do with it, who decides on the objection, and by which methods may the application be submitted and the result notified?",
+  "reference": "Article 6(3): prior to making a disposition of an administrative sanction, the head of Seoul Immigration Office may hear the explanation of the agency and may add to or reduce the sanction considering the explanation. Article 7: the head of the overseas diplomatic mission shall immediately send the Application of Objection to the head of Seoul Immigration Office with a Review Opinion attached. The head of Seoul Immigration Office reviews the objection, makes the decision and notifies the result to the agency. Submission of the Application of Objection and notification of the result are done by any of these methods: electronic mail, fax, or posting on the Visa Portal.",
+  "answer": "The head of Seoul Immigration Office may hear the explanation of a relevant group e-Visa application agency and may add or reduce the disposition of administrative sanctions considering the explanations [1]. Upon receipt of the Application of Objection, the head of an overseas diplomatic mission shall immediately send it to the head of Seoul Immigration Office with the Review Opinion attached [2]. The head of Seoul Immigration Office shall conduct a review to make a decision with respect to an objection raised and shall notify the result to a relevant group e-Visa application agency [2]. The submission of the Application of Objection and the notification of the result shall be done by any of the following methods: electronic mail, fax, or posting it on the Visa Portal [2].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Regulation on Management of Group e-Visa Application Agency",
+    "page": 8
+   },
+   {
+    "n": 2,
+    "title": "Regulation on Management of Group e-Visa Application Agency",
+    "page": 9
+   }
+  ]
+ },
+ {
+  "gid": "e962c9aa2c00",
+  "type": "lookup",
+  "question": "What documents are required for an F-1-24 household assistant of a professional when applying through Confirmation of Visa Issuance?",
+  "reference": "① Application form for Confirmation of Visa Issuance (Form No. 21), a copy of passport, a photo in a standard format; ② a document proving the income status of the employer (a receipt for earned income tax withholding, certificate of income amount, payslip, a copy of an applicant's bankbook) - the income should be three times more than the gross national income (GNI) of the previous year based on the Bank of Korea; ③ a labor contract of the household assistant; ④ a proof of employment of the employer (a copy of ID); ⑤ a letter of guarantee; ⑥ a document proving the level of education of the household assistant; ⑦ a document proving that you (the employer) have children under the age of 13, or that you need a household assistant because your spouse has medical issues or is employed.",
+  "answer": "The required documents for an F-1-24 household assistant applying through Confirmation of Visa Issuance (CCVI) are: 1. Application form for Confirmation of Visa Issuance (Form No. 21), a copy of passport, and a photo in a standard format [1]. 2. A document proving the income status of the employer, which can be a receipt for earned income tax withholding, certificate of Income Amount, payslip, or a copy of an applicant's bankbook [1]. 3. A labor contract of a household assistant [1]. 4. A proof of employment of the employer (a copy of ID) [1]. 5. A letter of guarantee [1]. 6. A document proving the level of education of a household assistant [1]. 7. A document proving you have children under the age 13, or you need a household assistant because your spouse has a medical issue or is employed [1]. If a representative is hired, they must also submit a Power of Attorney from an applicant, their employment certificate, and a copy of ID Card [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: F-1-24 Household assistant of professional",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "5feaaa19b4e2",
+  "type": "lookup",
+  "question": "What documents are required for an F-1-24 household assistant of a professional when applying through Confirmation of Visa Issuance?",
+  "reference": "① Application form for Confirmation of Visa Issuance (Form No. 21), a copy of passport, a photo in a standard format; ② a document proving the income status of the employer (a receipt for earned income tax withholding, certificate of income amount, payslip, a copy of an applicant's bankbook) - the income should be three times more than the gross national income (GNI) of the previous year based on the Bank of Korea; ③ a labor contract of the household assistant; ④ a proof of employment of the employer (a copy of ID); ⑤ a letter of guarantee; ⑥ a document proving the level of education of the household assistant; ⑦ a document proving that you (the employer) have children under the age of 13, or that you need a household assistant because your spouse has medical issues or is employed.",
+  "answer": "The required documents for an F-1-24 household assistant applying through Confirmation of Visa Issuance (CCVI) are: 1. Application form for Confirmation of Visa Issuance (Form No. 21), a copy of passport, and a photo in a standard format [1]. 2. A document proving the income status of the employer, which can be a receipt for earned income tax withholding, certificate of Income Amount, payslip, or a copy of an applicant's bankbook [1]. 3. A labor contract of a household assistant [1]. 4. A proof of employment of the employer (a copy of ID) [1]. 5. A letter of guarantee [1]. 6. A document proving the level of education of a household assistant [1]. 7. A document proving you have children under the age 13, or you need a household assistant because your spouse has a medical issue or is employed [1]. If a representative is hired, they must also submit a Power of Attorney from an applicant, their employment certificate, and a copy of ID Card [1].\nThe same list in the guide also has:\n- ② A document proving the income status of the employer ※ The income should be three times more than gross national income (GNI) of the previous year based on the Bank of Korea [1]",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: F-1-24 Household assistant of professional",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "c74ff5766e41",
+  "type": "lookup",
+  "question": "What documents are required for an F-1-24 household assistant of a professional when applying through Confirmation of Visa Issuance?",
+  "reference": "① Application form for Confirmation of Visa Issuance (Form No. 21), a copy of passport, a photo in a standard format; ② a document proving the income status of the employer (a receipt for earned income tax withholding, certificate of income amount, payslip, a copy of an applicant's bankbook) - the income should be three times more than the gross national income (GNI) of the previous year based on the Bank of Korea; ③ a labor contract of the household assistant; ④ a proof of employment of the employer (a copy of ID); ⑤ a letter of guarantee; ⑥ a document proving the level of education of the household assistant; ⑦ a document proving that you (the employer) have children under the age of 13, or that you need a household assistant because your spouse has medical issues or is employed.",
+  "answer": "The required documents are: - Application form for Confirmation of Visa Issuance (Form No. 21), a copy of passport, and a photo in a standard format [1]. - A document proving the income status of the employer, such as a receipt for earned income tax withholding, certificate of Income Amount, payslip, or a copy of an applicant's bankbook [1]. - A labor contract of a household assistant [1]. - A proof of employment of employer (A copy of ID) [1]. - A letter of guarantee [1]. - A document proving the level of education of a household assistant [1]. - A document proving you have children under the age 13, or you need a household assistant because your spouse has a medical issues or is employed [1]. - If a representative is hired, they must submit a Power of Attorney from an applicant, his/her employment certificate, and a copy of ID Card [1].\nThe same list in the guide also has:\n- ② A document proving the income status of the employer ※ The income should be three times more than gross national income (GNI) of the previous year based on the Bank of Korea [1]",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: F-1-24 Household assistant of professional",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "2647be4b8ee2",
+  "type": "lookup",
+  "question": "What documents are required for an F-1-24 household assistant of a professional when applying through Confirmation of Visa Issuance?",
+  "reference": "① Application form for Confirmation of Visa Issuance (Form No. 21), a copy of passport, a photo in a standard format; ② a document proving the income status of the employer (a receipt for earned income tax withholding, certificate of income amount, payslip, a copy of an applicant's bankbook) - the income should be three times more than the gross national income (GNI) of the previous year based on the Bank of Korea; ③ a labor contract of the household assistant; ④ a proof of employment of the employer (a copy of ID); ⑤ a letter of guarantee; ⑥ a document proving the level of education of the household assistant; ⑦ a document proving that you (the employer) have children under the age of 13, or that you need a household assistant because your spouse has medical issues or is employed.",
+  "answer": "The required documents are: - Application form for Confirmation of Visa Issuance (Form No. 21), a copy of passport, and a photo in a standard format [1]. - A document proving the income status of the employer, such as a receipt for earned income tax withholding, certificate of Income Amount, payslip, or a copy of an applicant's bankbook [1]. - A labor contract of a household assistant [1]. - A proof of employment of employer (A copy of ID) [1]. - A letter of guarantee [1]. - A document proving the level of education of a household assistant [1]. - A document proving you have children under the age 13, or you need a household assistant because your spouse has a medical issues or is employed [1]. - If a representative is hired, they must submit a Power of Attorney from an applicant, his/her employment certificate, and a copy of ID Card [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: F-1-24 Household assistant of professional",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "a005761181e8",
+  "type": "no_answer",
+  "question": "How do I obtain the preferential visit card that the C-3-9 Ordinary Tourist visa (Embassy Case 2) is based on, and what bank balance do I need to qualify for the card?",
+  "reference": "Not in the corpus. The C-3-9 guide only requires a copy of the preferential visit card and a document proving the applicant's qualification for the card (bank book or certificate of bank account balance); it does not say who issues the card or what balance is needed.",
+  "answer": "I could not find this in the visa.go.kr documents I have. Please check the Korea Visa Portal or ask the Korean embassy or consulate that handles your application.",
+  "cited_passages": []
+ },
+ {
+  "gid": "40dbd60799e0",
+  "type": "no_answer",
+  "question": "How do I obtain the preferential visit card that the C-3-9 Ordinary Tourist visa (Embassy Case 2) is based on, and what bank balance do I need to qualify for the card?",
+  "reference": "Not in the corpus. The C-3-9 guide only requires a copy of the preferential visit card and a document proving the applicant's qualification for the card (bank book or certificate of bank account balance); it does not say who issues the card or what balance is needed.",
+  "answer": "The passages do not state how to obtain the preferential visit card or what bank balance is required to qualify for it; they only list documents proving qualification as a bank book or certificate of bank account balance [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: C-3-9 Ordinary Tourist",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "edd7367a0487",
+  "type": "multi_hop",
+  "question": "To whom is the Health & Mentality Statement for E-9, E-10 and H-2 visa applicants addressed, and to whom is the E-2 Applicant's Health Statement addressed?",
+  "reference": "The E-9 / E-10 / H-2 Health & Mentality Statement is addressed to the Korean Ambassador (Consul General) to the country concerned. The E-2 Applicant's Health Statement is addressed to the Chief of the Immigration Office (Branch Office).",
+  "answer": "The Health & Mentality Statement for E-9, E-10 and H-2 visa applicants is addressed to the Korean Ambassador(Consul General) to ○ ○ ○ ○ ○ [1]. The E-2 Applicant's Health Statement is addressed to the CHIEF, ◯◯ IMMIGRATION OFFICE(BRANCH OFFICE) [2].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Health & Mentality Statement(for E-9, E-10, H-2 Applicants)",
+    "page": 1
+   },
+   {
+    "n": 2,
+    "title": "Self Health Assessment Report(For E-2 Applicants)",
+    "page": 1
+   }
+  ]
+ },
+ {
+  "gid": "ef54cad5a690",
+  "type": "multi_hop",
+  "question": "To whom is the Health & Mentality Statement for E-9, E-10 and H-2 visa applicants addressed, and to whom is the E-2 Applicant's Health Statement addressed?",
+  "reference": "The E-9 / E-10 / H-2 Health & Mentality Statement is addressed to the Korean Ambassador (Consul General) to the country concerned. The E-2 Applicant's Health Statement is addressed to the Chief of the Immigration Office (Branch Office).",
+  "answer": "The Health & Mentality Statement for E-9, E-10, and H-2 visa applicants is addressed to the Korean Ambassador (Consul General) to ○ ○ ○ ○ ○ [1]. The E-2 Applicant's Health Statement is addressed to the Chief of the ○◯ Immigration Office (Branch Office) [2].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Health & Mentality Statement(for E-9, E-10, H-2 Applicants)",
+    "page": 1
+   },
+   {
+    "n": 2,
+    "title": "Self Health Assessment Report(For E-2 Applicants)",
+    "page": 1
+   }
+  ]
+ },
+ {
+  "gid": "ec8083296bd7",
+  "type": "no_answer",
+  "question": "How much is the electronic payment service fee that a group e-Visa application agency pays per applicant when applying through the Visa Portal?",
+  "reference": "Not in the corpus. The Regulation on Management of Group e-Visa Application Agency only says that visa fees and electronic payment service fees shall be paid through the Electronic Payment System; it gives no amount.",
+  "answer": "I could not find this in the visa.go.kr documents I have. Please check the Korea Visa Portal or ask the Korean embassy or consulate that handles your application.",
+  "cited_passages": []
+ },
+ {
+  "gid": "40bbc5f23d2a",
+  "type": "no_answer",
+  "question": "How much is the electronic payment service fee that a group e-Visa application agency pays per applicant when applying through the Visa Portal?",
+  "reference": "Not in the corpus. The Regulation on Management of Group e-Visa Application Agency only says that visa fees and electronic payment service fees shall be paid through the Electronic Payment System; it gives no amount.",
+  "answer": "The electronic payment service fee amount is not stated in the provided passages; the documents only mention that visa fees and electronic payment service fees shall be paid through the Electronic Payment System [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Regulation on Management of Group e-Visa Application Agency",
+    "page": 6
+   }
+  ]
+ },
+ {
+  "gid": "9a5adc3c1ee1",
+  "type": "no_answer",
+  "question": "Which countries are on the list notified by the Minister of Justice that decides whether an overseas Korean falls under F-4-11 or under categories such as F-4-13 to F-4-25?",
+  "reference": "Not in the corpus. The F-4 guide pages only refer to \"a country notified by the Minister of Justice of ROK\" (or, for F-4-11 and F-4-12, a country other than those notified) without naming the countries.",
+  "answer": "The list of countries notified by the Minister of Justice is not stated in the provided passages; the passages indicate that eligibility for F-4-11 and categories such as F-4-13 to F-4-25 depends on whether a person's nationality is from a country notified by the Minister of Justice of ROK [1][2][4].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: F-4-13 Former D or E visa holder",
+    "page": 0
+   },
+   {
+    "n": 2,
+    "title": "Visa guide: F-4-25 Person of Age 60 or older",
+    "page": 0
+   },
+   {
+    "n": 4,
+    "title": "Visa guide: F-4-11 Overseas Korean",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "35b850368c9d",
+  "type": "no_answer",
+  "question": "Which countries are on the list notified by the Minister of Justice that decides whether an overseas Korean falls under F-4-11 or under categories such as F-4-13 to F-4-25?",
+  "reference": "Not in the corpus. The F-4 guide pages only refer to \"a country notified by the Minister of Justice of ROK\" (or, for F-4-11 and F-4-12, a country other than those notified) without naming the countries.",
+  "answer": "The provided passages do not list the specific countries notified by the Minister of Justice for these visa categories. They only state that the eligibility depends on whether the country is one notified by the Minister of Justice [1][2][4].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: F-4-13 Former D or E visa holder",
+    "page": 0
+   },
+   {
+    "n": 2,
+    "title": "Visa guide: F-4-25 Person of Age 60 or older",
+    "page": 0
+   },
+   {
+    "n": 4,
+    "title": "Visa guide: F-4-11 Overseas Korean",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "3f50e73c667a",
+  "type": "multi_hop",
+  "question": "Through Confirmation of Visa Issuance, what visa and what period of stay are granted to an E-9-5 service-sector worker, and what to an E-9-3 agriculture worker?",
+  "reference": "E-9-5 (Service): a single-entry visa valid for 3 months, period of stay up to 1 year. E-9-3 (Agriculture): a single-entry visa valid for 3 months, period of stay up to 3 years.",
+  "answer": "For an E-9-5 Service worker, a single-entry visa valid for 3 months can be applied for, and periods of stay will be granted for up to 1 year [1]. For an E-9-3 Agriculture worker, a single-entry visa valid for 3 months can be applied for, and periods of stay will be granted for up to 3 years [2].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: E-9-5 Service",
+    "page": 0
+   },
+   {
+    "n": 2,
+    "title": "Visa guide: E-9-3 Agriculture",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "a62700783df5",
+  "type": "multi_hop",
+  "question": "Through Confirmation of Visa Issuance, what visa and what period of stay are granted to an E-9-5 service-sector worker, and what to an E-9-3 agriculture worker?",
+  "reference": "E-9-5 (Service): a single-entry visa valid for 3 months, period of stay up to 1 year. E-9-3 (Agriculture): a single-entry visa valid for 3 months, period of stay up to 3 years.",
+  "answer": "Through Confirmation of Visa Issuance (CCVI), an E-9-5 service-sector worker is granted a single-entry visa valid for 3 months with a period of stay up to 1 year [2]. An E-9-3 agriculture worker is granted a single-entry visa valid for 3 months with a period of stay up to 3 years [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: E-9-3 Agriculture",
+    "page": 0
+   },
+   {
+    "n": 2,
+    "title": "Visa guide: E-9-5 Service",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "874f24721a6b",
+  "type": "table",
+  "question": "Under C-3-9 Ordinary Tourist Embassy Case 3 (as shown for Chinese applicants), which relatives of a valid multiple-entry C-3 visa holder qualify for the 5-year multiple-entry visa, and which holders' multiple-entry visas are excluded from this rule?",
+  "reference": "The spouse, underaged children, parents, or parents-in-law of a valid multiple-entry C-3 (Short-Term General) visa holder qualify. Excluded are multiple-entry visas in these cases: C-3-8 multiple entry visa holders; a person aged less than 17 or more than 55; and currently enrolled or graduated students from a university.",
+  "answer": "Under C-3-9 Ordinary Tourist Embassy Case 3, the spouse, underaged children, parents, or parents-in-law of a valid multiple-entry C-3 (Short-Term General) visa holder qualify for the 5-year multiple-entry visa [1]. The following holders' multiple-entry visas are excluded from this rule: *   C-3-8 multiple entry visa holders [1] *   A person aged less than 17 or more than 55 [1] *   Currently enrolled or graduated students from a university [1]",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: C-3-9 Ordinary Tourist",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "5046dbaf0bfa",
+  "type": "table",
+  "question": "Under C-3-9 Ordinary Tourist Embassy Case 3 (as shown for Chinese applicants), which relatives of a valid multiple-entry C-3 visa holder qualify for the 5-year multiple-entry visa, and which holders' multiple-entry visas are excluded from this rule?",
+  "reference": "The spouse, underaged children, parents, or parents-in-law of a valid multiple-entry C-3 (Short-Term General) visa holder qualify. Excluded are multiple-entry visas in these cases: C-3-8 multiple entry visa holders; a person aged less than 17 or more than 55; and currently enrolled or graduated students from a university.",
+  "answer": "The relatives of a valid multiple-entry C-3 (Short-Term General) visa holder who qualify are the spouse, underaged children, parents, or parents-in-law [1]. Multiple entry visas falling under the following cases are excluded from this rule: C-3-8 multiple entry visa holders, a person aged less than 17 or more than 55, and currently enrolled or graduated students from a university [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: C-3-9 Ordinary Tourist",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "958c9d1d9028",
+  "type": "lookup",
+  "question": "For a D-4-2 General Trainee (Others) Confirmation of Visa Issuance, what can be submitted to prove the applicant's financial ability, when is a letter of guarantee required, and what extra document is listed only for Chinese applicants?",
+  "reference": "Financial ability: a cost-payment confirmation if the training facility is paying for the applicant's living expenses; or a bank statement of more than $3,000 on the account, a record of wire-transfer to ROK, or currency exchange. A letter of guarantee is required only when the Minister of Justice deems it necessary or if the applicant's ability to pay for tuition and other living expenses has not been proved. Only for Chinese applicants: the household register booklet including every family member and their Chinese ID card.",
+  "answer": "To prove financial ability, an applicant may submit a cost-payment confirmation if the training facility is paying for living expenses, or a bank statement of more than $3,000 on the account, a record of wire-transfer to ROK, or currency exchange [1]. A letter of guarantee is required only when the Minister of Justice deems necessary or if the applicant has not proved their ability to pay for tuition and other living expenses [1]. For Chinese applicants, an extra document listed is a household register booklet including every family member and their Chinese ID Card [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: D-4-2 General Trainee (Others)",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "d1d08fc8c51f",
+  "type": "lookup",
+  "question": "For a D-4-2 General Trainee (Others) Confirmation of Visa Issuance, what can be submitted to prove the applicant's financial ability, when is a letter of guarantee required, and what extra document is listed only for Chinese applicants?",
+  "reference": "Financial ability: a cost-payment confirmation if the training facility is paying for the applicant's living expenses; or a bank statement of more than $3,000 on the account, a record of wire-transfer to ROK, or currency exchange. A letter of guarantee is required only when the Minister of Justice deems it necessary or if the applicant's ability to pay for tuition and other living expenses has not been proved. Only for Chinese applicants: the household register booklet including every family member and their Chinese ID card.",
+  "answer": "To prove an applicant's financial ability, a cost-payment confirmation (if a training facility is paying for an applicant's living expenses) or a bank statement of more than $3,000 on the account, a record of wire-transfer to ROK or currency exchange can be submitted [1]. A letter of guarantee is required only when the Minister of Justice deems necessary or if you have not proved an applicant's ability to pay for tuition and other living expenses [1]. A household register booklet including every family member and their Chinese ID Card is the extra document listed only for Chinese applicants [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: D-4-2 General Trainee (Others)",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "a613c66e0d60",
+  "type": "paraphrase",
+  "question": "my boss put about 600,000 dollars into his company in korea and has a D-8 visa. ive been his housekeeper abroad for 8 months now. can i already apply at the embassy for the household assistant visa to go with him?",
+  "reference": "Not yet. For the F-1-22 visa (household assistant of a big investor who has invested $500,000 or more and holds D-8, F-2 or F-5 status) at an embassy, the household assistant must have been employed for at least 1 year by the same foreign investor in other countries, and a document proving at least one year of employment by the employer (e.g. employment contract, payslip, a copy of bankbook) is required.",
+  "answer": "You are not currently eligible to apply for the F-1-22 Household assistant of big investor visa because the household assistant must have been employed for at least 1 year by the same foreign investor in other countries [1]. The passages do not provide information regarding your eligibility for the F-1-23 Household assistant of high-tech investor visa, as that visa also requires the person to have been employed for at least 1 year by the same employer in other countries [2].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: F-1-22 Household assistant of big investor",
+    "page": 0
+   },
+   {
+    "n": 2,
+    "title": "Visa guide: F-1-23 Household assistant of high-tech investor",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "1e602d7118fa",
+  "type": "paraphrase",
+  "question": "my boss put about 600,000 dollars into his company in korea and has a D-8 visa. ive been his housekeeper abroad for 8 months now. can i already apply at the embassy for the household assistant visa to go with him?",
+  "reference": "Not yet. For the F-1-22 visa (household assistant of a big investor who has invested $500,000 or more and holds D-8, F-2 or F-5 status) at an embassy, the household assistant must have been employed for at least 1 year by the same foreign investor in other countries, and a document proving at least one year of employment by the employer (e.g. employment contract, payslip, a copy of bankbook) is required.",
+  "answer": "You are eligible to apply for the F-1-22 Household assistant visa because your boss invested $500,000 or more and holds a D-8 status [1]. You must have been employed by the same foreign investor in other countries for at least 1 year before applying [1]. Since you have only worked for him abroad for 8 months, you do not yet meet the requirement of having been employed for at least 1 year by the same employer in other countries [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: F-1-22 Household assistant of big investor",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "4ab9818a7157",
+  "type": "table",
+  "question": "In the United States entry of the list of apostille competent authorities, the states of Georgia and New Jersey carry footnotes. Which body issues apostilles in Georgia and since when, and which body is now the competent authority in New Jersey?",
+  "reference": "Georgia: the Legislature of the State of Georgia designated the Georgia Superior Court Clerks' Cooperative Authority as the only appropriate entity to issue apostilles in the State of Georgia, effective 1 February 1998 (the state list itself shows Secretary of State; Notary Public Division Director). New Jersey: by a communication dated 2 November 2006 the State Department informed the Permanent Bureau that the competent authority is now the New Jersey Division of Revenue (the state list shows Secretary of State; Assistant Secretary of State).",
+  "answer": "The Georgia Superior Court Clerks' Cooperative Authority has been the only appropriate entity to issue apostilles in the State of Georgia since February 1, 1998 [1]. The New Jersey Division of Revenue is now the competent authority for New Jersey [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Korean Immigration Apostille Convention Competent Authorities List",
+    "page": 58
+   }
+  ]
+ },
+ {
+  "gid": "4bb79361877d",
+  "type": "table",
+  "question": "In the United States entry of the list of apostille competent authorities, the states of Georgia and New Jersey carry footnotes. Which body issues apostilles in Georgia and since when, and which body is now the competent authority in New Jersey?",
+  "reference": "Georgia: the Legislature of the State of Georgia designated the Georgia Superior Court Clerks' Cooperative Authority as the only appropriate entity to issue apostilles in the State of Georgia, effective 1 February 1998 (the state list itself shows Secretary of State; Notary Public Division Director). New Jersey: by a communication dated 2 November 2006 the State Department informed the Permanent Bureau that the competent authority is now the New Jersey Division of Revenue (the state list shows Secretary of State; Assistant Secretary of State).",
+  "answer": "In Georgia, the Legislature designated the Georgia Superior Court Clerks' Cooperative Authority as the only appropriate entity to issue apostilles effective 1 February 1998 [1]. In New Jersey, the competent authority is now the New Jersey Division of Revenue [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Korean Immigration Apostille Convention Competent Authorities List",
+    "page": 58
+   }
+  ]
+ },
+ {
+  "gid": "4ba465c9f40c",
+  "type": "table",
+  "question": "A national of a high TB-burden country entered Korea on March 1, 2016 or before. According to the 2016 TB test certificate notice, at which applications must they submit the certificate if they hold a short-term visa, and at which if they hold a long-term visa?",
+  "reference": "Short-term visa holders: when applying for change of status or extension of stay period to a long-term status. Long-term visa holders: when applying for change of status, extension of stay period or alien registration for the first time.",
+  "answer": "Short-term visa holders must submit the certificate when applying for change of status or extension of stay period to a long-term status [1]. Long-term visa holders must submit the certificate when applying for change of status, extension of stay period, or alien registration for the first time [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Requirement for Tuberculosis (TB) Test Certificate Submission",
+    "page": 1
+   }
+  ]
+ },
+ {
+  "gid": "38ca905215f8",
+  "type": "table",
+  "question": "A national of a high TB-burden country entered Korea on March 1, 2016 or before. According to the 2016 TB test certificate notice, at which applications must they submit the certificate if they hold a short-term visa, and at which if they hold a long-term visa?",
+  "reference": "Short-term visa holders: when applying for change of status or extension of stay period to a long-term status. Long-term visa holders: when applying for change of status, extension of stay period or alien registration for the first time.",
+  "answer": "A national of a high TB-burden country who entered Korea on March 1, 2016 or before must submit the TB test certificate when applying for a change of status or extension of stay period to a long-term status if they hold a short-term visa [1]. They must also submit it when applying for a change of status, extension of stay period, or alien registration for the first time if they hold a long-term visa granted on March 1, 2016 or before [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Requirement for Tuberculosis (TB) Test Certificate Submission",
+    "page": 1
+   }
+  ]
+ },
+ {
+  "gid": "f5e6654668ac",
+  "type": "lookup",
+  "question": "For the H-2-1 work and visit visa at an embassy under Case 3 (a person in the second degree of consanguinity or affinity with a Korean national, such as a parent or sibling), what must the applicant submit, including what depends on whether the family relation is confirmed by the Korean family register?",
+  "reference": "① Visa Application Form (Form No. 17), passport, a photo in a standard format, fee; ② an official document of the country of citizenship verifying that you are an overseas Korean with foreign nationality; ③ a criminal record certificate; ④ a statement of current physical condition; ⑤ when the family relation is confirmed by the family register of ROK: a Certificate of Family relationship (Family Relations Certificate, Basic Certificate, marriage certificate) or a Certificate of Removal from Family Registry; ⑥ when the family relation is not confirmed by the family register of ROK: the original or a copy of the Birth certificate or Household register booklet (hukou) and Residence ID Card, a Statement of family relation written by the inviter and a letter of guarantee of the inviter, and a Confirmation of the invitee's family relationship.",
+  "answer": "For an applicant under Case 3 of the H-2-1 visa at an embassy, the required documents are: Visa Application Form (Form No. 17), passport, a photo in a standard format, fee; Official document of the country of citizenship verifying you are overseas Koreans with foreign nationality; Criminal record certificate; Statement of current physical condition; and either documents confirming family relation via the ROK family register or alternative documents if that relation is not confirmed [1]. If the family relation is confirmed by the Korean family register, the applicant must submit a Certificate of Family relationship (Family Relations Certificate, Basic Certificate, marriage certificate) or Certificate of Removal from Family Registry [1]. If the family relation is not confirmed by the Korean family register, the applicant must submit: - The original or a copy of Birth certificate or Household register booklet(or Hokou) and Residence ID Card; - Statement of family relation written by an inviter and A letter of guarantee of an inviter; - Confirmation of an Invitee's family relationship [1]. The head of Korean diplomatic missions abroad may request additional documents depending on the condition of the country of residence or jurisdiction if deemed necessary for visa evaluation [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: H-2-1 Work and Visit Family Connection",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "beda3138adc6",
+  "type": "lookup",
+  "question": "For the H-2-1 work and visit visa at an embassy under Case 3 (a person in the second degree of consanguinity or affinity with a Korean national, such as a parent or sibling), what must the applicant submit, including what depends on whether the family relation is confirmed by the Korean family register?",
+  "reference": "① Visa Application Form (Form No. 17), passport, a photo in a standard format, fee; ② an official document of the country of citizenship verifying that you are an overseas Korean with foreign nationality; ③ a criminal record certificate; ④ a statement of current physical condition; ⑤ when the family relation is confirmed by the family register of ROK: a Certificate of Family relationship (Family Relations Certificate, Basic Certificate, marriage certificate) or a Certificate of Removal from Family Registry; ⑥ when the family relation is not confirmed by the family register of ROK: the original or a copy of the Birth certificate or Household register booklet (hukou) and Residence ID Card, a Statement of family relation written by the inviter and a letter of guarantee of the inviter, and a Confirmation of the invitee's family relationship.",
+  "answer": "The applicant must submit a Visa Application Form (Form No. 17), passport, a photo in a standard format, fee, an official document of the country of citizenship verifying they are overseas Koreans with foreign nationality, a criminal record certificate, and a statement of current physical condition [1]. If the family relation is confirmed by the family register of ROK, the applicant must submit a Certificate of Family relationship (Family Relations Certificate, Basic Certificate, marriage certificate) or Certificate of Removal from Family Registry [1]. If the family relation is not confirmed by the family register of ROK, the applicant must submit the original or a copy of Birth certificate or Household register booklet(or Hokou) and Residence ID Card, a statement of family relation written by an inviter and a letter of guarantee of an inviter, and confirmation of an Invitee’s family relationship [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: H-2-1 Work and Visit Family Connection",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "ec83d5773de6",
+  "type": "multi_hop",
+  "question": "For the D-5 Long-term News Coverage visa, who is eligible to apply at an embassy, and who is eligible to apply through Confirmation of Visa Issuance?",
+  "reference": "Embassy: a journalist dispatched for news reporting and coverage by a foreign media outlet (newspapers, broadcasting corporations, magazines or other foreign information media) that has a branch office in the ROK. Confirmation of Visa Issuance: (1) a journalist dispatched from a foreign media outlet (newspapers, broadcasting, magazines or other form of media) who plans to stay in ROK for news report or coverage; (2) a person under contract with a foreign media outlet who plans to stay in ROK for news report or coverage.",
+  "answer": "For the D-5 Long-term News Coverage visa, you are eligible to apply at an embassy if you are a journalist dispatched for news reporting and coverage by a foreign media outlet (newspapers, broadcasting corporations, magazines, or other foreign information media) that has a branch office in the ROK [1]. For a Confirmation of Visa Issuance (CCVI) application, you are eligible if you are a journalist dispatched from a foreign media outlet (newspapers, broadcasting, magazines or other form of media) who plans to stay in ROK for news report or coverage, or a person under contract with a foreign media outlet who plans to stay in ROK for news report or coverage [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: D-5 Long-term News Coverage",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "ae6cf24c0cc1",
+  "type": "multi_hop",
+  "question": "For the D-5 Long-term News Coverage visa, who is eligible to apply at an embassy, and who is eligible to apply through Confirmation of Visa Issuance?",
+  "reference": "Embassy: a journalist dispatched for news reporting and coverage by a foreign media outlet (newspapers, broadcasting corporations, magazines or other foreign information media) that has a branch office in the ROK. Confirmation of Visa Issuance: (1) a journalist dispatched from a foreign media outlet (newspapers, broadcasting, magazines or other form of media) who plans to stay in ROK for news report or coverage; (2) a person under contract with a foreign media outlet who plans to stay in ROK for news report or coverage.",
+  "answer": "For the D-5 Long-term News Coverage visa, you are eligible to apply at an embassy if you are a journalist dispatched for news reporting and coverage by a foreign media outlet that has a branch office in the ROK [1]. You are eligible to apply through Confirmation of Visa Issuance (CCVI) if you are a journalist dispatched from a foreign media outlet who plans to stay in the ROK for news report or coverage, or a person under contract with a foreign media outlet who plans to stay in the ROK for news report or coverage [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: D-5 Long-term News Coverage",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "533391ae3d29",
+  "type": "paraphrase",
+  "question": "the embassy asked me for some extra documents for my korea visa application. what happens if i just dont send them?",
+  "reference": "The notice on the visa application form (Form No. 17) says that failure to submit all required documents may cause delay or denial of the visa.",
+  "answer": "The passages state that the head of Korean diplomatic missions abroad may request additional documents depending on the condition of the country of residence/jurisdiction if it is deemed necessary for visa evaluation [1], [2], [3], [4]. However, none of the provided passages describe the specific consequences or actions taken if an applicant fails to submit these requested extra documents.",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: D-10-1 Job Seeker",
+    "page": 0
+   },
+   {
+    "n": 2,
+    "title": "Visa guide: H-1 Working Holiday",
+    "page": 0
+   },
+   {
+    "n": 3,
+    "title": "Visa guide: F-4-12 Descendant of Overseas Korean",
+    "page": 0
+   },
+   {
+    "n": 4,
+    "title": "Visa guide: F-3-1 Dependent Family",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "ce54a319ba3d",
+  "type": "paraphrase",
+  "question": "the embassy asked me for some extra documents for my korea visa application. what happens if i just dont send them?",
+  "reference": "The notice on the visa application form (Form No. 17) says that failure to submit all required documents may cause delay or denial of the visa.",
+  "answer": "The passages do not state what happens if you do not submit additional documents requested by the head of Korean diplomatic missions [1][2][3][4].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: D-10-1 Job Seeker",
+    "page": 0
+   },
+   {
+    "n": 2,
+    "title": "Visa guide: H-1 Working Holiday",
+    "page": 0
+   },
+   {
+    "n": 3,
+    "title": "Visa guide: F-4-12 Descendant of Overseas Korean",
+    "page": 0
+   },
+   {
+    "n": 4,
+    "title": "Visa guide: F-3-1 Dependent Family",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "2aa855a0cedc",
+  "type": "lookup",
+  "question": "On the C-3-4 Business Visitor (General) guide as shown for Chinese applicants, which documents are required for the e-visa route, and what must be added if a representative files the application?",
+  "reference": "(1) Visa Application Form, a copy of passport, a photo in a standard format, and the fee; (2) an Invitation Letter including the purpose of the invitation and an agreement that guarantees the return (the page's wording is 'guarantees the return of a patient'); (3) a copy of the ID card of the inviting person. If a representative is hired, he/she must submit a Power of Attorney from the applicant, his/her employment certificate and a copy of ID card. The head of the Immigration Office may request additional documents.",
+  "answer": "The required documents for the e-visa route are a Visa Application Form, a copy of passport, a photo in a standard format, fee, an Invitation Letter including the purpose of an invitation and an agreement that guarantees the return of a patient, and a copy of ID Card of an inviting person [1]. If a representative is hired, he/she must submit a Power of Attorney from an applicant, his/her employment certificate and A copy of ID Card [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: C-3-4 Business Visitor (General)",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "643750d47c6a",
+  "type": "lookup",
+  "question": "On the C-3-4 Business Visitor (General) guide as shown for Chinese applicants, which documents are required for the e-visa route, and what must be added if a representative files the application?",
+  "reference": "(1) Visa Application Form, a copy of passport, a photo in a standard format, and the fee; (2) an Invitation Letter including the purpose of the invitation and an agreement that guarantees the return (the page's wording is 'guarantees the return of a patient'); (3) a copy of the ID card of the inviting person. If a representative is hired, he/she must submit a Power of Attorney from the applicant, his/her employment certificate and a copy of ID card. The head of the Immigration Office may request additional documents.",
+  "answer": "For the e-visa route under the C-3-4 Business Visitor (General) guide for Chinese applicants, the required documents are: a Visa Application Form, a copy of passport, a photo in a standard format, fee; an Invitation Letter including the purpose of an invitation and an agreement that guarantees the return of a patient; and a copy of ID Card of an inviting person [1]. If a representative files the application, they must add a Power of Attorney from an applicant, his/her employment certificate, and a copy of ID card [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: C-3-4 Business Visitor (General)",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "d136188e1453",
+  "type": "multi_hop",
+  "question": "On the D-2-1 Associate Degree guide (embassy), whose invitation letter can replace the Standard Acceptance Letter? And on the D-2-2 Bachelor's Degree guide, under which embassy case does a consigned student invited by the Ministry of National Defense apply, and what does that case require?",
+  "reference": "D-2-1: for scholarship students invited by the National Institute for International Education or by the Ministry of National Defense of ROK, an invitation letter issued by the director or the minister can replace the Standard Acceptance Letter. D-2-2: a consigned student invited by the Ministry of National Defense applies under Embassy Case 2, which lists only the Visa Application Form (Form No. 17), passport, a photo in a standard format and the fee, plus an Invitation Letter issued by the Ministry of National Defense (the mission may request additional documents; single-entry visa valid for 3 months; stay granted initially for up to 2 years). In D-2-2 Case 1 the replacement of the Standard Acceptance Letter is mentioned only for scholarship students invited by the National Institute for International Education.",
+  "answer": "For scholarship students invited by the National Institute for International Education or the Ministry of National Defense of ROK, an invitation letter issued by the director or minister can be a replacement for the Standard Acceptance Letter [1]. A consigned student invited by the Ministry of National Defense applies under Embassy visa application — Case 2 [2]. This case requires a Visa Application Form (Form No. 17), passport, a photo in a standard format, fee, and an Invitation Letter issued by the Ministry of National Defense [2].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: D-2-1 Associate Degree",
+    "page": 0
+   },
+   {
+    "n": 2,
+    "title": "Visa guide: D-2-2 Bachelor's Degree",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "609e8c4989e8",
+  "type": "multi_hop",
+  "question": "On the D-2-1 Associate Degree guide (embassy), whose invitation letter can replace the Standard Acceptance Letter? And on the D-2-2 Bachelor's Degree guide, under which embassy case does a consigned student invited by the Ministry of National Defense apply, and what does that case require?",
+  "reference": "D-2-1: for scholarship students invited by the National Institute for International Education or by the Ministry of National Defense of ROK, an invitation letter issued by the director or the minister can replace the Standard Acceptance Letter. D-2-2: a consigned student invited by the Ministry of National Defense applies under Embassy Case 2, which lists only the Visa Application Form (Form No. 17), passport, a photo in a standard format and the fee, plus an Invitation Letter issued by the Ministry of National Defense (the mission may request additional documents; single-entry visa valid for 3 months; stay granted initially for up to 2 years). In D-2-2 Case 1 the replacement of the Standard Acceptance Letter is mentioned only for scholarship students invited by the National Institute for International Education.",
+  "answer": "On the D-2-1 Associate Degree guide, an invitation letter issued by the director or minister can replace the Standard Acceptance Letter for scholarship students invited by the National Institute for International Education or the Ministry of National Defense [1]. On the D-2-2 Bachelor's Degree guide, a consigned student invited by the Ministry of National Defense applies under Embassy visa application Case 2 [2]. This case requires an Invitation Letter issued by the Ministry of National Defense [2].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: D-2-1 Associate Degree",
+    "page": 0
+   },
+   {
+    "n": 2,
+    "title": "Visa guide: D-2-2 Bachelor's Degree",
+    "page": 0
+   }
+  ]
+ }
+]

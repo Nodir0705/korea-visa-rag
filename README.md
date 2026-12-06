@@ -27,6 +27,10 @@ Measured on held-out questions that were written from the documents and committe
 
 | Question set | Model (GPU) | Main point | Fully right |
 |---|---|---:|---:|
+| Set 7: 104 questions, weighted towards lists with conditions and two-part questions | gemma4:12b (16 GB) | 91.3% | 82.7% |
+| | qwen3.5:4b (8 GB) | 86.5% | 67.3% |
+| Set 6: 103 questions, weighted towards multi-part and unanswerable | gemma4:12b (16 GB) | 92.2% | 82.5% |
+| | qwen3.5:4b (8 GB) | 91.3% | 71.8% |
 | Set 5: 98 questions, more multi-part and cross-document | gemma4:12b (16 GB) | 91.8% | 82.7% |
 | | qwen3.5:4b (8 GB) | 89.8% | 72.4% |
 | Set 4: 58 questions | gemma4:12b (16 GB) | 98.3% | 93.1% |
@@ -34,7 +38,7 @@ Measured on held-out questions that were written from the documents and committe
 
 Generation takes about 1.4 s (16 GB) or 0.8 s (8 GB) at the median. Most misses are incomplete lists, questions that need facts from two documents, and questions the documents can't answer where the model answers with related facts instead of saying so. The answers, the grades and the scoring script are in [`results/`](results/README.md).
 
-The questions and the grading were both done by LLMs, not by people. The guide pages show requirements as displayed for one nationality (mostly US), and answers say so.
+Set 7 is graded more strictly than the earlier sets: a two-part question with one part answered wrongly counts as wrong. The questions and the grading were both done by LLMs, not by people. The guide pages show requirements as displayed for one nationality (mostly US), and answers say so.
 
 ## Run it
 

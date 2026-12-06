@@ -1,0 +1,42 @@
+{
+ "summary": {
+  "gpu16-draft": {
+   "n": 104,
+   "fully_both": 85,
+   "core_both": 95,
+   "fully_either": 87
+  },
+  "gpu16-list": {
+   "n": 104,
+   "fully_both": 86,
+   "core_both": 95,
+   "fully_either": 88
+  },
+  "gpu16": {
+   "n": 104,
+   "fully_both": 86,
+   "core_both": 95,
+   "fully_either": 88
+  },
+  "gpu8-draft": {
+   "n": 104,
+   "fully_both": 68,
+   "core_both": 89,
+   "fully_either": 71
+  },
+  "gpu8-list": {
+   "n": 104,
+   "fully_both": 69,
+   "core_both": 89,
+   "fully_either": 72
+  },
+  "gpu8": {
+   "n": 104,
+   "fully_both": 70,
+   "core_both": 90,
+   "fully_either": 73
+  }
+ },
+ "dropped": [],
+ "agreement": 0.976303317535545
+}

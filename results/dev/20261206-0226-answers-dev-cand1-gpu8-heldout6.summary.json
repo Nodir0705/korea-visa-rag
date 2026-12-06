@@ -1,0 +1,24 @@
+{
+  "generator": "qwen3.5:4b",
+  "questions": 103,
+  "answered_when_answerable": 1.0,
+  "refused_when_unanswerable": 0.192,
+  "refused_or_said_not_stated_when_unanswerable": 0.692,
+  "unanswerable_answered_with_claims": [
+    "VA36",
+    "VA44",
+    "VA51",
+    "VB02",
+    "VB12",
+    "VB42",
+    "VB50",
+    "VB55"
+  ],
+  "answers_citing_a_gold_page": 0.961,
+  "citation_precision_gold_page": 0.907,
+  "invalid_citation_flags": 0,
+  "latency_p50_s": 1.13,
+  "latency_p95_s": 2.58,
+  "generation_p50_s": 0.94,
+  "mean_prompt_tokens": 2397
+}

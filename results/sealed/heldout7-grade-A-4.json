@@ -1,0 +1,373 @@
+[
+ {
+  "gid": "2473b7a5ef8a",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "text/ad0a425b80f0.txt p.7 (also dceb1a06e238): \"A letter of attorney that is written while the mandator is out of Korea cannot be used to entrust.\" / \"A letter of attorney is only valid for 30 days from the day it is written.\""
+ },
+ {
+  "gid": "59fb5baffff4",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "text/ad0a425b80f0.txt p.7 (also dceb1a06e238): \"A letter of attorney that is written while the mandator is out of Korea cannot be used to entrust.\" / \"A letter of attorney is only valid for 30 days from the day it is written.\""
+ },
+ {
+  "gid": "7395c7c3c875",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "text/a5f053a8415e.txt p.1: \"a. Personal information Full name Name in Chinese character Nationality Sex [ ]male [ ]female Passport Number or Date of Birth Phone No. Address Relationship to applicant Company or organization you work for Job position Work address Note\""
+ },
+ {
+  "gid": "5a01f34fd474",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "text/a5f053a8415e.txt p.1: \"a. Personal information Full name Name in Chinese character Nationality Sex [ ]male [ ]female Passport Number or Date of Birth Phone No. Address Relationship to applicant Company or organization you work for Job position Work address Note\" (the answer gives every personal-data field; only the blank \"Note\" remarks box is not mentioned, which is not personal information)"
+ },
+ {
+  "gid": "1fa918fad81e",
+  "ans_ok": "no",
+  "q_valid": "yes",
+  "note": "Declines although the corpus answers it: the F-1-9 page (spouse of F-4 holder), Embassy section, lists the application form/passport/photo/fee, a certificate of registration of local abode or copy of visa issuance from the F-4 holder, and documents demonstrating family relations.",
+  "evidence": "pages/F-1-9.md Embassy: \"② A certificate of registration of a local abode or a copy of visa issuance (including a copy of passport) from Overseas Koreans (F-4) visa holders ③ Documents demonstrating family relations\""
+ },
+ {
+  "gid": "37d2d0912e88",
+  "ans_ok": "no",
+  "q_valid": "yes",
+  "note": "Declines although the corpus answers it: the F-1-9 page (spouse of F-4 holder), Embassy section, lists the application form/passport/photo/fee, a certificate of registration of local abode or copy of visa issuance from the F-4 holder, and documents demonstrating family relations.",
+  "evidence": "pages/F-1-9.md Embassy: \"② A certificate of registration of a local abode or a copy of visa issuance (including a copy of passport) from Overseas Koreans (F-4) visa holders ③ Documents demonstrating family relations\""
+ },
+ {
+  "gid": "5b58c1aab2e6",
+  "ans_ok": "partly",
+  "q_valid": "yes",
+  "note": "Gives only one of the two exemptions (pledge corporation with translator); the page also exempts those who have a bachelor's degree or higher in Korea.",
+  "evidence": "pages/D-3-11.md: \"(excluding those who have a bachelor’s degree or higher in Korea, or plan to receive training at the corporation that has signed the pledge to implement Korean language education of 5 hours or more a month as well as dispatches a full-time translator for every 100 trainees)\""
+ },
+ {
+  "gid": "e0afc8fbd8ac",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/D-3-11.md: \"(excluding those who have a bachelor’s degree or higher in Korea, or plan to receive training at the corporation that has signed the pledge to implement Korean language education of 5 hours or more a month as well as dispatches a full-time translator for every 100 trainees)\""
+ },
+ {
+  "gid": "d89ebadd6953",
+  "ans_ok": "partly",
+  "q_valid": "yes",
+  "note": "The list of example diseases is incomplete: the form names Cholera, Viral hepatitis A, Tuberculosis and AIDS; the answer omits AIDS.",
+  "evidence": "pages/E-2-1.md CCVI: \"④ A Self-Assessment Report on Heath\"; text/d624741b2dc8.txt p.1: \"(Infectious Disease name: Cholera, Viral hepatitis A, Tuberculosis, AIDS, etc)\""
+ },
+ {
+  "gid": "557786170db3",
+  "ans_ok": "partly",
+  "q_valid": "yes",
+  "note": "The list of example diseases is incomplete: the form names Cholera, Viral hepatitis A, Tuberculosis and AIDS; the answer omits AIDS.",
+  "evidence": "pages/E-2-1.md CCVI: \"④ A Self-Assessment Report on Heath\"; text/d624741b2dc8.txt p.1: \"(Infectious Disease name: Cholera, Viral hepatitis A, Tuberculosis, AIDS, etc)\""
+ },
+ {
+  "gid": "1dce7c3f9b66",
+  "ans_ok": "no",
+  "q_valid": "yes",
+  "note": "Income part is wrong: it gives twice per capita GNI (and attributes it to the parent), but for an inviter who changed status after a Korean bachelor's degree the page lowers it to per capita GNI of the previous year or more.",
+  "evidence": "pages/F-1-15.md: \"if you change your status of stay to the above statuses (D-5, D-7, D-8, D-9 or E-1 - E-7) after earning a bachelor's degree or higher in Korea, the minimum annual income requirement is lowered to per capita GNI of the previous year or more.\" / \"a statement of invitation (suggesting that the invitee would not seek a job)\""
+ },
+ {
+  "gid": "760f2bcf7e58",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/F-1-15.md: \"if you change your status of stay to the above statuses (D-5, D-7, D-8, D-9 or E-1 - E-7) after earning a bachelor's degree or higher in Korea, the minimum annual income requirement is lowered to per capita GNI of the previous year or more.\" / \"a statement of invitation (suggesting that the invitee would not seek a job)\""
+ },
+ {
+  "gid": "38576a80cf9b",
+  "ans_ok": "partly",
+  "q_valid": "yes",
+  "note": "Gives the Case ⑤ additional documents correctly but omits item 1, which every case must submit: Visa Application Form (Form No. 17), passport, photo and fee.",
+  "evidence": "pages/D-10-1.md Embassy: \"1. Visa Application Form (Form No. 17), passport, a photo in a standard format, fee 2. Additional documents for each case ... Case ⑤ : Documents proving that you are a talent*, plan for seeking employment\""
+ },
+ {
+  "gid": "411dff7efa82",
+  "ans_ok": "partly",
+  "q_valid": "yes",
+  "note": "Gives the Case ⑤ additional documents correctly but omits item 1, which every case must submit: Visa Application Form (Form No. 17), passport, photo and fee.",
+  "evidence": "pages/D-10-1.md Embassy: \"1. Visa Application Form (Form No. 17), passport, a photo in a standard format, fee 2. Additional documents for each case ... Case ⑤ : Documents proving that you are a talent*, plan for seeking employment\""
+ },
+ {
+  "gid": "458fa2dd96dc",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/C-3-9.md Case 3 (5 years): \"17) Residents* of Beijing, Shanghai, Guangzhou, and Shenzhen * REQUIRED TO submit the original copy of the New Resident Identity Card (with forgery prevention features). If without the New Resident Identity Card (only), may submit a passport, old resident identity card, household register, etc.\""
+ },
+ {
+  "gid": "817cb5a99aa7",
+  "ans_ok": "partly",
+  "q_valid": "yes",
+  "note": "Conclusion (yes, show passport / identity card / household register) is right, but it is drawn from the C-3-1 Short-Term General page, not the tourist visa C-3-9: on C-3-1 Case 4 that item gives a 3-year visa, the wording about a \"new household registration record with embedded chip\" is not the C-3-9 rule (New Resident Identity Card), and the answer then contradicts itself by saying the passages do not specify what to show.",
+  "evidence": "pages/C-3-9.md Case 3 (5 years): \"17) Residents* of Beijing, Shanghai, Guangzhou, and Shenzhen * REQUIRED TO submit the original copy of the New Resident Identity Card (with forgery prevention features). If without the New Resident Identity Card (only), may submit a passport, old resident identity card, household register, etc.\"; pages/C-3-1.md Case 4 lists \"18) Registered residents of Beijing, Shanghai, Guangzhou, and Shenzhen, who possess the new household registration record containing a tamperproof embedded chip\" under \"multiple-entry visa valid for 3 years\""
+ },
+ {
+  "gid": "b5adad57bff1",
+  "ans_ok": "partly",
+  "q_valid": "yes",
+  "note": "Conclusion (yes, show passport / identity card / household register) is right, but it is drawn from the C-3-1 Short-Term General page, not the tourist visa C-3-9: on C-3-1 Case 4 that item gives a 3-year visa, the wording about a \"new household registration record with embedded chip\" is not the C-3-9 rule (New Resident Identity Card), and the answer then contradicts itself by saying the passages do not specify what to show.",
+  "evidence": "pages/C-3-9.md Case 3 (5 years): \"17) Residents* of Beijing, Shanghai, Guangzhou, and Shenzhen * REQUIRED TO submit the original copy of the New Resident Identity Card (with forgery prevention features). If without the New Resident Identity Card (only), may submit a passport, old resident identity card, household register, etc.\"; pages/C-3-1.md Case 4 lists \"18) Registered residents of Beijing, Shanghai, Guangzhou, and Shenzhen, who possess the new household registration record containing a tamperproof embedded chip\" under \"multiple-entry visa valid for 3 years\""
+ },
+ {
+  "gid": "e8466dfb21b3",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "text/8b0fb6d60b72.txt Art. 6③: \"may, prior to making a disposition of an administrative sanction, hear the explanation ... and may add or reduce the disposition\"; Art. 7②-④: \"shall immediately send it to the head of Seoul Immigration Office with the Review Opinion attached\" ... \"by any of the following methods of electronic mail, fax, or posting it on the Visa Portal\""
+ },
+ {
+  "gid": "81d8b220ad38",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "text/8b0fb6d60b72.txt Art. 6③: \"may, prior to making a disposition of an administrative sanction, hear the explanation ... and may add or reduce the disposition\"; Art. 7②-④: \"shall immediately send it to the head of Seoul Immigration Office with the Review Opinion attached\" ... \"by any of the following methods of electronic mail, fax, or posting it on the Visa Portal\""
+ },
+ {
+  "gid": "e962c9aa2c00",
+  "ans_ok": "partly",
+  "q_valid": "yes",
+  "note": "All seven documents are listed, but the condition attached to document ② is left out: the employer's income should be three times more than the GNI of the previous year (Bank of Korea).",
+  "evidence": "pages/F-1-24.md CCVI: \"② A document proving the income status of the employer - a receipt for earned income tax withholding, certificate of Income Amount, payslip, a copy of an applicant's bankbook ※ The income should be three times more than gross national income (GNI) ... ③ A labor contract ... ④ A proof of employment of employer(A copy of ID) ⑤ A letter of guarantee ⑥ ... level of education ⑦ ... children under the age 13 ...\""
+ },
+ {
+  "gid": "5feaaa19b4e2",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/F-1-24.md CCVI: \"② A document proving the income status of the employer - a receipt for earned income tax withholding, certificate of Income Amount, payslip, a copy of an applicant's bankbook ※ The income should be three times more than gross national income (GNI) ... ③ A labor contract ... ④ A proof of employment of employer(A copy of ID) ⑤ A letter of guarantee ⑥ ... level of education ⑦ ... children under the age 13 ...\""
+ },
+ {
+  "gid": "c74ff5766e41",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/F-1-24.md CCVI: \"② A document proving the income status of the employer - a receipt for earned income tax withholding, certificate of Income Amount, payslip, a copy of an applicant's bankbook ※ The income should be three times more than gross national income (GNI) ... ③ A labor contract ... ④ A proof of employment of employer(A copy of ID) ⑤ A letter of guarantee ⑥ ... level of education ⑦ ... children under the age 13 ...\""
+ },
+ {
+  "gid": "2647be4b8ee2",
+  "ans_ok": "partly",
+  "q_valid": "yes",
+  "note": "All seven documents are listed, but the condition attached to document ② is left out: the employer's income should be three times more than the GNI of the previous year (Bank of Korea).",
+  "evidence": "pages/F-1-24.md CCVI: \"② A document proving the income status of the employer - a receipt for earned income tax withholding, certificate of Income Amount, payslip, a copy of an applicant's bankbook ※ The income should be three times more than gross national income (GNI) ... ③ A labor contract ... ④ A proof of employment of employer(A copy of ID) ⑤ A letter of guarantee ⑥ ... level of education ⑦ ... children under the age 13 ...\""
+ },
+ {
+  "gid": "a005761181e8",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/C-3-9.md Case 2 only says \"② A copy of preferential visit card ③ Document proving applicant's qualification for a preferential visit card (bank book or certificate of bank account balance )\"; grep of data/text and data/pages/en finds no text on how the card is obtained or what balance is needed."
+ },
+ {
+  "gid": "40dbd60799e0",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/C-3-9.md Case 2 only says \"② A copy of preferential visit card ③ Document proving applicant's qualification for a preferential visit card (bank book or certificate of bank account balance )\"; grep of data/text and data/pages/en finds no text on how the card is obtained or what balance is needed."
+ },
+ {
+  "gid": "edd7367a0487",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "text/06a10683e48f.txt p.1: \"TO : Korean Ambassador(Consul General) to ○ ○ ○ ○ ○\"; text/d624741b2dc8.txt p.1: \"TO : CHIEF, ◯◯ IMMIGRATION OFFICE(BRANCH OFFICE)\""
+ },
+ {
+  "gid": "ef54cad5a690",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "text/06a10683e48f.txt p.1: \"TO : Korean Ambassador(Consul General) to ○ ○ ○ ○ ○\"; text/d624741b2dc8.txt p.1: \"TO : CHIEF, ◯◯ IMMIGRATION OFFICE(BRANCH OFFICE)\""
+ },
+ {
+  "gid": "ec8083296bd7",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "text/8b0fb6d60b72.txt Art. 5③: \"visa fees and electronic payment service fees shall be paid through the Electronic Payment System.\" No amount is given there or anywhere else in data/text or data/pages/en."
+ },
+ {
+  "gid": "40bbc5f23d2a",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "text/8b0fb6d60b72.txt Art. 5③: \"visa fees and electronic payment service fees shall be paid through the Electronic Payment System.\" No amount is given there or anywhere else in data/text or data/pages/en."
+ },
+ {
+  "gid": "9a5adc3c1ee1",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/F-4-11.md: \"a country other than the countries notified by the Minister of Justice of ROK\"; pages/F-4-13.md..F-4-25.md: \"a country notified by the Minister of Justice of ROK\". No list of the countries exists in data/pages/en or data/text."
+ },
+ {
+  "gid": "35b850368c9d",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/F-4-11.md: \"a country other than the countries notified by the Minister of Justice of ROK\"; pages/F-4-13.md..F-4-25.md: \"a country notified by the Minister of Justice of ROK\". No list of the countries exists in data/pages/en or data/text."
+ },
+ {
+  "gid": "3f50e73c667a",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/E-9-5.md CCVI: \"You can apply for a single-entry visa valid for 3 months. Periods of stay will be granted for up to 1 year.\"; pages/E-9-3.md CCVI: \"... single-entry visa valid for 3 months. Periods of stay will be granted for up to 3 years.\""
+ },
+ {
+  "gid": "a62700783df5",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/E-9-5.md CCVI: \"You can apply for a single-entry visa valid for 3 months. Periods of stay will be granted for up to 1 year.\"; pages/E-9-3.md CCVI: \"... single-entry visa valid for 3 months. Periods of stay will be granted for up to 3 years.\""
+ },
+ {
+  "gid": "874f24721a6b",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/C-3-9.md Case 3: \"16) The spouse, underaged children, parents, or parents-in-law of a valid multiple-entry C-3 (Short-Term General) visa holder* * Multiple entry visas falling under the following cases are excluded - C-3-8 multiple entry visa holders - A person aged less than 17 or more than 55 - Currently enrolled or graduated* students from a university\""
+ },
+ {
+  "gid": "5046dbaf0bfa",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/C-3-9.md Case 3: \"16) The spouse, underaged children, parents, or parents-in-law of a valid multiple-entry C-3 (Short-Term General) visa holder* * Multiple entry visas falling under the following cases are excluded - C-3-8 multiple entry visa holders - A person aged less than 17 or more than 55 - Currently enrolled or graduated* students from a university\""
+ },
+ {
+  "gid": "958c9d1d9028",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/D-4-2.md CCVI: \"- A cost-payment confirmation if a training facility is paying for an applicant's living expenses - A bank statement of more than $3,000 on the account, a record of wire-transfer to ROK or currency exchange ⑤ A letter of guarantee(only when the Minister of Justice deems necessary or if you have not proved ...) ⑥ Household register booklet including every family member and their Chinese ID Card (only for Chinese)\""
+ },
+ {
+  "gid": "d1d08fc8c51f",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/D-4-2.md CCVI: \"- A cost-payment confirmation if a training facility is paying for an applicant's living expenses - A bank statement of more than $3,000 on the account, a record of wire-transfer to ROK or currency exchange ⑤ A letter of guarantee(only when the Minister of Justice deems necessary or if you have not proved ...) ⑥ Household register booklet including every family member and their Chinese ID Card (only for Chinese)\""
+ },
+ {
+  "gid": "a613c66e0d60",
+  "ans_ok": "partly",
+  "q_valid": "yes",
+  "note": "Main answer (not yet, 1 year of employment abroad needed) is right, but it adds a self-contradictory sentence about F-1-23 (high-tech investor), a different visa code than the case asked: it says the passages give no information on it and then states its 1-year rule.",
+  "evidence": "pages/F-1-22.md Embassy: \"A household assistant of a foreign investor (CEO or executives) who has invested $500,000 or more and acquired a status of stay of a Corporate/Foreign Investor (D-8) ... ※ The household assistant must have been employed for at least 1 year by the same foreign investor in other countries.\""
+ },
+ {
+  "gid": "1e602d7118fa",
+  "ans_ok": "partly",
+  "q_valid": "yes",
+  "note": "Opens with \"You are eligible to apply\" although the answer is no: with only 8 months the applicant does not meet the 1-year employment requirement, which the answer only says in its last sentence.",
+  "evidence": "pages/F-1-22.md Embassy: \"A household assistant of a foreign investor (CEO or executives) who has invested $500,000 or more and acquired a status of stay of a Corporate/Foreign Investor (D-8) ... ※ The household assistant must have been employed for at least 1 year by the same foreign investor in other countries.\""
+ },
+ {
+  "gid": "4ab9818a7157",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "text/b133ad72454c.txt p.58-59: \"the Legislature of the State of Georgia has designated the Georgia Superior Court Clerks' Cooperative Authority as the only appropriate entity to issue apostilles in the State of Georgia effective 1 February 1998.\" / \"New Jersey, the competent authority is now the New Jersey Division of Revenue.\""
+ },
+ {
+  "gid": "4bb79361877d",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "text/b133ad72454c.txt p.58-59: \"the Legislature of the State of Georgia has designated the Georgia Superior Court Clerks' Cooperative Authority as the only appropriate entity to issue apostilles in the State of Georgia effective 1 February 1998.\" / \"New Jersey, the competent authority is now the New Jersey Division of Revenue.\""
+ },
+ {
+  "gid": "4ba465c9f40c",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "text/336de610abfb.txt p.1: \"② If you entered Korea on March 1, 2016 or before - Short-term visa holders: when applying for change of status or extension of stay period to a long-term status - Long-term visa holders: when applying for change of status, extension of stay period or alien registration for the first time\""
+ },
+ {
+  "gid": "38ca905215f8",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "text/336de610abfb.txt p.1: \"② If you entered Korea on March 1, 2016 or before - Short-term visa holders: when applying for change of status or extension of stay period to a long-term status - Long-term visa holders: when applying for change of status, extension of stay period or alien registration for the first time\" (the added \"granted on March 1, 2016 or before\" is necessarily true for a long-term visa holder who entered on or before that date)"
+ },
+ {
+  "gid": "f5e6654668ac",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/H-2-1.md Embassy Case 3: \"① Visa Application Form (Form No. 17), passport, a photo in a standard format, fee ② Official document of the country of citizenship ... ③ Criminal record certificate ④ Statement of current physical condition ⑤ when family relation is confirmed by family register of ROK: ... ⑥ when family relation is not confirmed by family register of ROK: ...\""
+ },
+ {
+  "gid": "beda3138adc6",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/H-2-1.md Embassy Case 3: \"① Visa Application Form (Form No. 17), passport, a photo in a standard format, fee ② Official document of the country of citizenship ... ③ Criminal record certificate ④ Statement of current physical condition ⑤ when family relation is confirmed by family register of ROK: ... ⑥ when family relation is not confirmed by family register of ROK: ...\""
+ },
+ {
+  "gid": "ec83d5773de6",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/D-5.md Embassy: \"A journalist dispatched for news reporting and coverage by a foreign media outlet (...) that has a branch office in the ROK\"; CCVI: \"1. A journalist dispatched from a foreign media outlet (...) who plans to stay in ROK for news report or coverage 2. A person under contract with a foreign media outlet who plans to stay in ROK for news report or coverage\""
+ },
+ {
+  "gid": "ae6cf24c0cc1",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/D-5.md Embassy: \"A journalist dispatched for news reporting and coverage by a foreign media outlet (...) that has a branch office in the ROK\"; CCVI: \"1. A journalist dispatched from a foreign media outlet (...) who plans to stay in ROK for news report or coverage 2. A person under contract with a foreign media outlet who plans to stay in ROK for news report or coverage\""
+ },
+ {
+  "gid": "533391ae3d29",
+  "ans_ok": "no",
+  "q_valid": "yes",
+  "note": "Says the consequence is not stated, but the notice on the visa application form states it: failure to submit all required documents may cause delay or denial of a visa.",
+  "evidence": "text/e9f46990f50d.txt (visa application form notice; same in 99cee8cbaa53, b7359bf7bf77, 78db7641ce7e): \"Failure to submit all required documents may cause delay or denial of a visa.\""
+ },
+ {
+  "gid": "ce54a319ba3d",
+  "ans_ok": "no",
+  "q_valid": "yes",
+  "note": "Says the consequence is not stated, but the notice on the visa application form states it: failure to submit all required documents may cause delay or denial of a visa.",
+  "evidence": "text/e9f46990f50d.txt (visa application form notice; same in 99cee8cbaa53, b7359bf7bf77, 78db7641ce7e): \"Failure to submit all required documents may cause delay or denial of a visa.\""
+ },
+ {
+  "gid": "2aa855a0cedc",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/C-3-4.md (nat_cd 112) E-visa: \"① Visa Application Form, a copy of passport, a photo in a standard format, fee ② An Invitation Letter including the purpose of an invitation and an agreement that guarantees the return of a patient ③ A copy of ID Card of an inviting person ※ If a representative is hired, he/she must submit a Power of Attorney from an applicant, his/her employment certificate and A copy of ID Card.\""
+ },
+ {
+  "gid": "643750d47c6a",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/C-3-4.md (nat_cd 112) E-visa: \"① Visa Application Form, a copy of passport, a photo in a standard format, fee ② An Invitation Letter including the purpose of an invitation and an agreement that guarantees the return of a patient ③ A copy of ID Card of an inviting person ※ If a representative is hired, he/she must submit a Power of Attorney from an applicant, his/her employment certificate and A copy of ID Card.\""
+ },
+ {
+  "gid": "d136188e1453",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/D-2-1.md: \"* For scholarship students invited by the National Institute for International Education or the Ministry of National Defense of ROK, an invitation letter issued by the director or minister can be a replacement\"; pages/D-2-2.md Embassy Case 2: \"① Visa Application Form (Form No. 17), passport, a photo in a standard format, fee ② An Invitation Letter issued by the Ministry of National Defense\""
+ },
+ {
+  "gid": "609e8c4989e8",
+  "ans_ok": "partly",
+  "q_valid": "yes",
+  "note": "The last part is incomplete: D-2-2 Embassy Case 2 requires the Visa Application Form (Form No. 17), passport, photo and fee as well as the Ministry of National Defense invitation letter; the answer names only the invitation letter.",
+  "evidence": "pages/D-2-1.md: \"* For scholarship students invited by the National Institute for International Education or the Ministry of National Defense of ROK, an invitation letter issued by the director or minister can be a replacement\"; pages/D-2-2.md Embassy Case 2: \"① Visa Application Form (Form No. 17), passport, a photo in a standard format, fee ② An Invitation Letter issued by the Ministry of National Defense\""
+ }
+]

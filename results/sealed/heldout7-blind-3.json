@@ -1,0 +1,849 @@
+[
+ {
+  "gid": "c4f1c36bd4f8",
+  "type": "no_answer",
+  "question": "What is the maximum total time someone can stay in Korea on a D-10-1 Job Seeker visa, including extensions?",
+  "reference": "Not in the corpus. The D-10-1 guide only says the period of stay is granted initially for up to 6 months and refers to the Hi Korea website for information on visa extension.",
+  "answer": "Periods of stay for this visa will be granted initially for up to 6 months [1]. The passages do not state the maximum total time someone can stay including extensions.",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: D-10-1 Job Seeker",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "86a499df31a7",
+  "type": "no_answer",
+  "question": "What is the maximum total time someone can stay in Korea on a D-10-1 Job Seeker visa, including extensions?",
+  "reference": "Not in the corpus. The D-10-1 guide only says the period of stay is granted initially for up to 6 months and refers to the Hi Korea website for information on visa extension.",
+  "answer": "The maximum initial period of stay granted for a D-10-1 Job Seeker visa is up to 6 months [1]. Information regarding Alien Registration or Visa extension is available on the Hi Korea website but is not detailed in the provided passage [1]. Therefore, the total time including extensions cannot be determined from the given text.",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: D-10-1 Job Seeker",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "8e68e5571509",
+  "type": "lookup",
+  "question": "When a family member of a marriage immigrant applies for an F-1-5 visa at an embassy to provide humanitarian support rather than child-raising support, what must be submitted as proof of critical illness or disability?",
+  "reference": "In addition to the same documents ① to ④ as for child-raising support, item ⑤ Proof of Critical Illness or Disability: a Certificate of Disability, or a Medical Expense Receipt indicating a critical illness (critical incurable illness) or eligibility for differential copayments.",
+  "answer": "To apply for an F-1-5 visa at an embassy to provide humanitarian support, the applicant must submit a Certificate of Disability and a Medical Expense Receipt indicating a critical illness (critical incurable illness) or eligibility for differential copayments [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: F-1-5 결혼이민자본국가족",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "41c9d4eeb517",
+  "type": "lookup",
+  "question": "When a family member of a marriage immigrant applies for an F-1-5 visa at an embassy to provide humanitarian support rather than child-raising support, what must be submitted as proof of critical illness or disability?",
+  "reference": "In addition to the same documents ① to ④ as for child-raising support, item ⑤ Proof of Critical Illness or Disability: a Certificate of Disability, or a Medical Expense Receipt indicating a critical illness (critical incurable illness) or eligibility for differential copayments.",
+  "answer": "The required documents for proof of critical illness or disability are a Certificate of Disability or a Medical Expense Receipt indicating a critical illness (critical incurable illness) or eligibility for differential copayments [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: F-1-5 결혼이민자본국가족",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "2940c96ddcfe",
+  "type": "paraphrase",
+  "question": "i saw a doctor for depression like 8 years ago. on the health form for the E-2 teaching visa do i have to mention it, or does it only ask about the last few years?",
+  "reference": "You have to mention it. The E-2 Applicant's Health Statement asks \"Have you ever received treatment for Mental/Neurotic/or Emotional Disorders?\" with no time limit (only the questions on narcotics/alcohol addiction and on serious diseases or injuries are limited to the last 5 years); you tick Yes and give the disorder name. Wilfully giving incorrect information can lead to visa denial, visa cancellation and/or deportation.",
+  "answer": "For E-2 visa applicants, you must mention treatment for mental disorders on the Health & Mentality Statement form [2]. The form asks if you have ever received medical treatment for mental, emotional, or neurotic disorders without limiting the timeframe to recent years [2]. Your answer of 8 years ago would require selecting \"Yes\" and providing the name of the disorder [2].",
+  "cited_passages": [
+   {
+    "n": 2,
+    "title": "Health & Mentality Statement(for E-9, E-10, H-2 Applicants)",
+    "page": 1
+   }
+  ]
+ },
+ {
+  "gid": "8c2033e63f5e",
+  "type": "paraphrase",
+  "question": "i saw a doctor for depression like 8 years ago. on the health form for the E-2 teaching visa do i have to mention it, or does it only ask about the last few years?",
+  "reference": "You have to mention it. The E-2 Applicant's Health Statement asks \"Have you ever received treatment for Mental/Neurotic/or Emotional Disorders?\" with no time limit (only the questions on narcotics/alcohol addiction and on serious diseases or injuries are limited to the last 5 years); you tick Yes and give the disorder name. Wilfully giving incorrect information can lead to visa denial, visa cancellation and/or deportation.",
+  "answer": "The Self Health Assessment Report for E-2 applicants asks if you have ever received treatment for Mental/Neurotic/or Emotional Disorders [1]. The form does not specify a time limit for this specific question, unlike the questions regarding narcotics, alcohol addiction, or serious diseases, which only cover the last 5 years [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Self Health Assessment Report(For E-2 Applicants)",
+    "page": 1
+   }
+  ]
+ },
+ {
+  "gid": "d22bd55c0f9e",
+  "type": "paraphrase",
+  "question": "i saw a doctor for depression like 8 years ago. on the health form for the E-2 teaching visa do i have to mention it, or does it only ask about the last few years?",
+  "reference": "You have to mention it. The E-2 Applicant's Health Statement asks \"Have you ever received treatment for Mental/Neurotic/or Emotional Disorders?\" with no time limit (only the questions on narcotics/alcohol addiction and on serious diseases or injuries are limited to the last 5 years); you tick Yes and give the disorder name. Wilfully giving incorrect information can lead to visa denial, visa cancellation and/or deportation.",
+  "answer": "For E-2 visa applicants, you must mention treatment for mental disorders on the Health & Mentality Statement form [2]. The form asks if you have ever received medical treatment for mental, emotional, or neurotic disorders without limiting the timeframe to recent years [2]. Your answer of 8 years ago would require selecting \"Yes\" and providing the name of the disorder [2]. The form asks if the applicant has travelled to Korea in the last 5 years [5]. The form also asks if the applicant has travelled outside their country of residence, excluding Korea, in the last 5 years [5]. The specific question regarding a doctor visit for depression is not covered in the provided passages.",
+  "cited_passages": [
+   {
+    "n": 2,
+    "title": "Health & Mentality Statement(for E-9, E-10, H-2 Applicants)",
+    "page": 1
+   },
+   {
+    "n": 5,
+    "title": "Korean Immigration Visa Application Form Instructions and Template",
+    "page": 3
+   }
+  ]
+ },
+ {
+  "gid": "faeaf9f0fcb1",
+  "type": "multi_hop",
+  "question": "For a D-7-1 Intra-Company Transferee Confirmation of Visa Issuance: under Case 1 (dispatch to a Korean branch), which documents show that the Korean branch or liaison office is operated properly, and what must a newly-established company submit? Under Case 2 (dispatch to a foreign legal consultant office), which additional document must a member of a law firm or foreign law consultant submit, and which must an office employee submit and why?",
+  "reference": "Case 1: a record of the inflow of funds or capital to the Korean branch or liaison office in ROK; a Certificate of Tax Payment, etc.; and, in the case of a newly-established company, a business management outline. Case 2: a member of a law firm or a foreign law consultant must submit a copy of the Certificate of Foreign Legal Consultant Registration (issued by the Korean Bar Association). An office employee must submit a certificate of employment history, which is used to verify that he or she has worked at the headquarters for at least a year.",
+  "answer": "For Case 1 (dispatch to a Korean branch), the documents showing that the Korean branch or liaison office is operated properly are: a document demonstrating that a Korean branch or a liaison office is operated properly [1]. A newly-established company must submit a business management outline [1]. For Case 2 (dispatch to a foreign legal consultant office), a member of a law firm or foreign law consultant must submit a copy of Certificate of Foreign Legal Consultant Registration (issued by the Korean Bar Association) [1]. An office employee must submit a certificate of employment history to verify whether they have worked at the headquarters for at least a year [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: D-7-1 Intra-Company Transferee (Foreign Company)",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "14ec71c50aa0",
+  "type": "multi_hop",
+  "question": "For a D-7-1 Intra-Company Transferee Confirmation of Visa Issuance: under Case 1 (dispatch to a Korean branch), which documents show that the Korean branch or liaison office is operated properly, and what must a newly-established company submit? Under Case 2 (dispatch to a foreign legal consultant office), which additional document must a member of a law firm or foreign law consultant submit, and which must an office employee submit and why?",
+  "reference": "Case 1: a record of the inflow of funds or capital to the Korean branch or liaison office in ROK; a Certificate of Tax Payment, etc.; and, in the case of a newly-established company, a business management outline. Case 2: a member of a law firm or a foreign law consultant must submit a copy of the Certificate of Foreign Legal Consultant Registration (issued by the Korean Bar Association). An office employee must submit a certificate of employment history, which is used to verify that he or she has worked at the headquarters for at least a year.",
+  "answer": "Under Case 1, the documents demonstrating that a Korean branch or liaison office is operated properly are a record of the inflow of funds or capital to a Korean branch or liaison office in ROK and a Certificate of Tax Payment, etc [1]. In the case of a newly-established company, a business management outline is required to submit [1]. Under Case 2, a member of a law firm or foreign law consultant must submit a copy of Certificate of Foreign Legal Consultant Registration (issued by the Korean Bar Association) [1]. An office employee must submit a certificate of employment history in order to verify whether you have worked at the headquarters for at least a year [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: D-7-1 Intra-Company Transferee (Foreign Company)",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "7ade5091a862",
+  "type": "table",
+  "question": "In the Korea Visa Portal e-form, what do you enter in the \"Contact information\" section according to the user manual?",
+  "reference": "Your current location of residence (street, city and country, each in its column); your landline telephone number (home/office); your mobile phone number; your e-mail address; \"YES\" if you are going to apply for a visa in the current country of residence; and another contact in case of emergency (full name in uppercase letters, country of residence, landline phone number [home/office], and relationship with the applicant).",
+  "answer": "In the \"Contact information\" section of the e-form, you must enter your current location of residence (street, city, and country) [3]. You must also enter your landline telephone number (home/office), your mobile phone number, and your e-mail address [3]. You must select \"YES\" if you are going to apply for a visa in the current country of residence [3]. Additionally, you must enter other contact information in case of emergency, which includes the full name in uppercase letters, country of residence, landline phone number (home/office), and relationship with the applicant [3].",
+  "cited_passages": [
+   {
+    "n": 3,
+    "title": "User Manual for Electronic Form (for Visal Portal Users)",
+    "page": 11
+   }
+  ]
+ },
+ {
+  "gid": "3e3d094d9c99",
+  "type": "table",
+  "question": "In the Korea Visa Portal e-form, what do you enter in the \"Contact information\" section according to the user manual?",
+  "reference": "Your current location of residence (street, city and country, each in its column); your landline telephone number (home/office); your mobile phone number; your e-mail address; \"YES\" if you are going to apply for a visa in the current country of residence; and another contact in case of emergency (full name in uppercase letters, country of residence, landline phone number [home/office], and relationship with the applicant).",
+  "answer": "In the \"Contact information\" section of the e-form, you enter your current location of residence including street, city, and country [3]. You also enter your landline telephone number and mobile phone number [3]. Your e-mail address is required [3]. If applying in the current country of residence, you select \"YES\" [3]. Finally, you provide emergency contact information which includes the full name in uppercase letters, country of residence, landline phone number, and relationship with the applicant [3].",
+  "cited_passages": [
+   {
+    "n": 3,
+    "title": "User Manual for Electronic Form (for Visal Portal Users)",
+    "page": 11
+   }
+  ]
+ },
+ {
+  "gid": "e54ad917ed21",
+  "type": "table",
+  "question": "According to the list of apostille competent authorities, which authority in Panama issues apostilles for court documents, which for notarial documents and which for other government documents, and what does each of the three charge?",
+  "reference": "Documents authorized by competent court authorities or officials: the Secretary of the Supreme Court (or his legal substitutes) - no charge. Deeds drawn up by a notary or private documents authenticated by a notary: the officials of the department of administrative service of the Ministry of Justice (Dirección de Servicios Administrativos del Ministerio de Gobierno y Justicia) - 2 balboas (equivalent to USD $2). Other documents issued by central government bodies, autonomous or semi-autonomous bodies, municipal or police authorities or the Public Ministry: the officials of the consular and legalisation department of the Ministry of Foreign Affairs - 2 balboas (equivalent to USD $2). For all other public documents any of the three procedures may be used.",
+  "answer": "For court documents, the Secretary of the Supreme Court or his legal substitutes is the competent authority [1][3]. For notarial documents and private documents authenticated by a notary, the officials of the department of administrative service of the Ministry of Justice are the competent authority [1][3]. For other documents issued by central government bodies, autonomous or semi-autonomous bodies, municipal or police authorities, or a Public Ministry, the officials of the consular and legalisation department of the Ministry of Foreign Affairs are the competent authority [1][3]. The passages do not state what each of these three authorities charges [1][2][3].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Korean Immigration Apostille Convention Competent Authorities List",
+    "page": 29
+   },
+   {
+    "n": 2,
+    "title": "Korean Immigration Apostille Convention Competent Authorities List",
+    "page": 29
+   },
+   {
+    "n": 3,
+    "title": "Korean Immigration Apostille Convention Competent Authorities List",
+    "page": 29
+   }
+  ]
+ },
+ {
+  "gid": "7f32ba68c8ed",
+  "type": "table",
+  "question": "According to the list of apostille competent authorities, which authority in Panama issues apostilles for court documents, which for notarial documents and which for other government documents, and what does each of the three charge?",
+  "reference": "Documents authorized by competent court authorities or officials: the Secretary of the Supreme Court (or his legal substitutes) - no charge. Deeds drawn up by a notary or private documents authenticated by a notary: the officials of the department of administrative service of the Ministry of Justice (Dirección de Servicios Administrativos del Ministerio de Gobierno y Justicia) - 2 balboas (equivalent to USD $2). Other documents issued by central government bodies, autonomous or semi-autonomous bodies, municipal or police authorities or the Public Ministry: the officials of the consular and legalisation department of the Ministry of Foreign Affairs - 2 balboas (equivalent to USD $2). For all other public documents any of the three procedures may be used.",
+  "answer": "In Panama, the Secretary of the Supreme Court or his legal substitutes issues apostilles for court documents [1]. The officials of the department of administrative service of the Ministry of Government and Justice issue apostilles for notarial documents [1]. The officials of the consular and legalisation department of the Ministry of Foreign Affairs issue apostilles for other government documents [1]. The passages do not state what each of these three authorities charges.",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Korean Immigration Apostille Convention Competent Authorities List",
+    "page": 29
+   }
+  ]
+ },
+ {
+  "gid": "2d7ea7521055",
+  "type": "no_answer",
+  "question": "After my first period of stay on an E-9 visa runs out, how many more years can I keep working in Korea in total?",
+  "reference": "Not in the corpus. The E-9 guide pages only state the period of stay granted with the visa (up to 1 year for manufacturing, service, forestry and mining; up to 3 years for construction, agriculture and fishery) and refer to the Hi Korea website for visa extension.",
+  "answer": "The total period of stay depends on the specific E-9 visa code: *   For E-9-4 Fishery, the period of stay will be granted for up to 3 years [1]. *   For E-9-2 Construction, the period of stay will be granted for up to 3 years [2]. *   For E-9-1 Manufacturing, the period of stay will be granted for up to 1 year [3]. *   For E-9-3 Agriculture, the period of stay will be granted for up to 3 years [4]. *   For E-9-9 Forestry, the period of stay will be granted for up to 1 year [5].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: E-9-4 Fishery",
+    "page": 0
+   },
+   {
+    "n": 2,
+    "title": "Visa guide: E-9-2 Construction",
+    "page": 0
+   },
+   {
+    "n": 3,
+    "title": "Visa guide: E-9-1 Manufacturing",
+    "page": 0
+   },
+   {
+    "n": 4,
+    "title": "Visa guide: E-9-3 Agriculture",
+    "page": 0
+   },
+   {
+    "n": 5,
+    "title": "Visa guide: E-9-9 Forestry",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "6254f79e5324",
+  "type": "no_answer",
+  "question": "After my first period of stay on an E-9 visa runs out, how many more years can I keep working in Korea in total?",
+  "reference": "Not in the corpus. The E-9 guide pages only state the period of stay granted with the visa (up to 1 year for manufacturing, service, forestry and mining; up to 3 years for construction, agriculture and fishery) and refer to the Hi Korea website for visa extension.",
+  "answer": "You can keep working in Korea for up to 3 years in total on an E-9 visa, depending on the specific visa code you hold. For E-9-1 Manufacturing and E-9-5 Forestry visas, the period of stay is granted for up to 1 year [3][5]. For E-9-2 Construction, E-9-4 Agriculture, E-9-9 Forestry (note: passage [5] lists Forestry but states manufacturing criteria which appears inconsistent with its title, yet the text explicitly says \"up to 1 year\" for Forestry in the provided snippet), and E-9-6 Service visas, the period of stay is granted for up to 3 years [2][4][6]. *Correction based on strict reading of provided text:* Passage [5] (Forestry) states: \"Periods of stay will be granted for up to 1 year\" despite the title and overview mentioning forestry. Passage [3] (Manufacturing) states: \"Periods of stay will be granted for up to 1 year\". Passage [2] (Construction), [4] (Agriculture), [6] (Service), and [1] (Fishery) state: \"Periods of stay will be granted for up to 3 years\". Therefore, the total duration depends on your specific visa code: - If you hold an E-9-1 Manufacturing or E-9-5 Forestry visa, you can work for a maximum of 1 year in total [3][5]. - If you hold an E-9-2 Construction, E-9-4 Agriculture, E-9-6 Service, or E-9 Fishery visa, you can work for a maximum of 3 years in total [1][2][4][6]. The passages do not specify if the period can be extended beyond these limits without additional information from the Hi Korea website [1][2][3][4][5][6].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: E-9-4 Fishery",
+    "page": 0
+   },
+   {
+    "n": 2,
+    "title": "Visa guide: E-9-2 Construction",
+    "page": 0
+   },
+   {
+    "n": 3,
+    "title": "Visa guide: E-9-1 Manufacturing",
+    "page": 0
+   },
+   {
+    "n": 4,
+    "title": "Visa guide: E-9-3 Agriculture",
+    "page": 0
+   },
+   {
+    "n": 5,
+    "title": "Visa guide: E-9-9 Forestry",
+    "page": 0
+   },
+   {
+    "n": 6,
+    "title": "Visa guide: E-9-5 Service",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "1ecb5b3f5d3b",
+  "type": "no_answer",
+  "question": "Which authority issues apostilles in Canada, and what does it charge?",
+  "reference": "Not in the corpus. The list of apostille competent authorities has no entry for Canada; for North America it covers, for example, the United States of America, where the Department of State charges US $6.",
+  "answer": "I could not find this in the visa.go.kr documents I have. Please check the Korea Visa Portal or ask the Korean embassy or consulate that handles your application.",
+  "cited_passages": []
+ },
+ {
+  "gid": "a5ad1ce0a0cb",
+  "type": "no_answer",
+  "question": "How much money do I need to have in my bank account to prove I can pay for treatment and living costs for a G-1-10 medical treatment visa?",
+  "reference": "Not in the corpus. The G-1-10 guide only requires documents proving your financial ability to afford the treatment and living expenses, without stating any amount.",
+  "answer": "The passages state that applicants must submit documents proving their financial ability to afford treatment and living expenses, but they do not specify an exact amount required in won or any other currency [1]. The figure in the form asked is not stated.",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: G-1-10 Treatment and Recuperation",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "7de5b51a0070",
+  "type": "no_answer",
+  "question": "How much money do I need to have in my bank account to prove I can pay for treatment and living costs for a G-1-10 medical treatment visa?",
+  "reference": "Not in the corpus. The G-1-10 guide only requires documents proving your financial ability to afford the treatment and living expenses, without stating any amount.",
+  "answer": "The passages do not state a specific amount of money required in a bank account to prove financial ability; they only state that documents proving your financial ability to afford the treatment and living expenses are required [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: G-1-10 Treatment and Recuperation",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "d1c4c8731845",
+  "type": "no_answer",
+  "question": "Do I have to give my fingerprints when I apply for a Korean visa at the embassy?",
+  "reference": "Not in the corpus. The visa application form (Form No. 17) asks for a colour passport photo taken within the last 6 months and personal, passport and visit details, but nothing in the corpus mentions fingerprints or other biometrics for a visa application.",
+  "answer": "No, the provided passages do not state whether fingerprints are required for Korean visa applications at an embassy.",
+  "cited_passages": []
+ },
+ {
+  "gid": "61ee8db1a84f",
+  "type": "no_answer",
+  "question": "Do I have to give my fingerprints when I apply for a Korean visa at the embassy?",
+  "reference": "Not in the corpus. The visa application form (Form No. 17) asks for a colour passport photo taken within the last 6 months and personal, passport and visit details, but nothing in the corpus mentions fingerprints or other biometrics for a visa application.",
+  "answer": "I could not find this in the visa.go.kr documents I have. Please check the Korea Visa Portal or ask the Korean embassy or consulate that handles your application.",
+  "cited_passages": []
+ },
+ {
+  "gid": "03e810d54e8f",
+  "type": "multi_hop",
+  "question": "On the D-10-2 Business Startup guide (embassy), which documents are marked as required only for the respective candidates? And on the D-8-4 Technology and Business Startup guide (embassy), what must a patent candidate submit, and who issues it?",
+  "reference": "D-10-2: (a) an Application Certificate such as a Letter of Patent, Utility Model Registration Card, Design Registration Card copy or Intellectual Property Right Permission, and (b) an OASIS program completion certificate or participation confirmation letter - each marked 'for respective candidate only'. D-8-4: patent candidates must submit an application certificate issued by the head of the Korea Intellectual Property Office.",
+  "answer": "On the D-10-2 Business Startup guide (embassy), the documents marked as required only for the respective candidates are: Application Certificate such as a Letter of Patent, Utility Model Registration Card, Design Registration Card Copy or Intellectual Property Right Permission; and OASIS program completion certificate or participation confirmation letter [1]. On the D-8-4 Technology and Business Startup guide (embassy), a patent candidate must submit an application certificate issued by the head of Korea Intellectual Property Office [2].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: D-10-2 Business Startup",
+    "page": 0
+   },
+   {
+    "n": 2,
+    "title": "Visa guide: D-8-4 Technology and Business Startup",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "dff07bd34f4c",
+  "type": "multi_hop",
+  "question": "On the D-10-2 Business Startup guide (embassy), which documents are marked as required only for the respective candidates? And on the D-8-4 Technology and Business Startup guide (embassy), what must a patent candidate submit, and who issues it?",
+  "reference": "D-10-2: (a) an Application Certificate such as a Letter of Patent, Utility Model Registration Card, Design Registration Card copy or Intellectual Property Right Permission, and (b) an OASIS program completion certificate or participation confirmation letter - each marked 'for respective candidate only'. D-8-4: patent candidates must submit an application certificate issued by the head of the Korea Intellectual Property Office.",
+  "answer": "On the D-10-2 Business Startup guide (embassy), the documents marked as required for a respective candidate only are the Application Certificate such as a Letter of Patent, Utility Model Registration Card, Design Registration Card Copy or Intellectual Property Right Permission and the OASIS program completion certificate or participation confirmation letter [1]. On the D-8-4 Technology and Business Startup guide (embassy), a patent candidate must submit an application certificate issued by the head of Korea Intellectual Property Office [2].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: D-10-2 Business Startup",
+    "page": 0
+   },
+   {
+    "n": 2,
+    "title": "Visa guide: D-8-4 Technology and Business Startup",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "903aa7ec9e28",
+  "type": "multi_hop",
+  "question": "A foreign golfer is invited to a tournament in Korea that has set cash prizes for finalists. Which visa applies if the host only provides her flight tickets and living expenses, which visa applies if she will also receive monetary compensation exceeding her living expenses other than cash prizes, and for that second visa which case-specific documents does the embassy guide list?",
+  "reference": "If the host only provides flight tickets and living expenses (apart from the cash prizes), she is eligible for the Short-Term General (C-3-1) visa as a participant in sports competitions with set cash prizes for finalists. If she receives or will receive monetary compensation exceeding her living expenses other than cash prizes, she is eligible for the Short-term Employee (C-4) visa (Embassy Case 5, sub-case 3). For that sub-case the C-4 guide lists, besides the Visa Application Form (Form No. 17), passport, photo and fee: an invitation card or attendance confirmation issued by the host institution, and a contract that indicates the wages/incentives for participating in the event (the contract does not have to be submitted if those details are written on the invitation card).",
+  "answer": "A Short-term General (C-3-1) visa applies if the host only provides flight tickets and living expenses, as she is a participant in a sporting competition with set cash prizes for finalists [1]. If she receives monetary compensation exceeding her living expenses other than cash prizes, she is eligible for a Short-term Employee (C-4) visa [1]. For the C-4 visa, the embassy guide lists the following case-specific documents depending on the situation: *   **Case 1 (e-business, biotechnology, etc.):** Employment Contract, Employment Recommendation Letter from the respective department (affiliated organizations), and Documents relevant to the establishment of institution (A copy of Business Registration Certificate or a certified copy of Corporate Register) [2]. *   **Case 2 (service provider):** A copy of your service contract and a dispatch order or a proof of overseas assignment [2]. *   **Case 3 (language instructor):** A document verifying your degree, Criminal Records, Employment Contract, a copy of Business Registration Certificate (or certified copy of Corporate Register or document demonstrating establishment of academic institutes), a certificate of continuing education registration (or report, receipt, or designation), and a Course or class schedule [2]. *   **Case 4 (lecture/research for profit):** An employment contract (on providing lectures·public speeches) or an invitation card that indicates lecture fees and others, a copy of degree certificate and proof of employment, and a document related to the establishment of an inviting academic institution [2]. *   **Case 5 (short-run show, modeling, or sports/Badook/singing competitions):** A recommendation letter from the Korea Media Rating Board and Performance Outline (Case 1); a performance recommendation letter by the Korea Media Rating Board, Entertainment activities outline, A certificate proving your qualification or experiences, and A letter of guarantee (Case 2); an Invitation card or attendance confirmation issued by the host institution and a contract that indicates the wages/incentives for participating events (Case 3); or an employment recommendation letter by the Minister of a respective department or a document proving the necessity of hiring, or an employment recommendation letter from respective athletic clubs (associations) for athletes, coaches, judges, or an official document requesting for a visa cooperation from the Minister of respective departments, or a document explaining the purposes and outlines of invitations/businesses, or a confirmation issuance from the host institution for participants in athletic, badook, and singing competitions which gives out cash prizes (Case 4) [2].\nThe same list in the guide also has:\n- 2. Additional documents for each case * An employment recommendation letter from the Minister of Culture, Sports and Tourism for advertisement, fashion models and a recommendation letter from the Ministry of Science, ICT, and Future Planning [2]",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: C-3-1 Short-Term General",
+    "page": 0
+   },
+   {
+    "n": 2,
+    "title": "Visa guide: C-4 Short-Term Employee",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "0981f8c99324",
+  "type": "multi_hop",
+  "question": "A foreign golfer is invited to a tournament in Korea that has set cash prizes for finalists. Which visa applies if the host only provides her flight tickets and living expenses, which visa applies if she will also receive monetary compensation exceeding her living expenses other than cash prizes, and for that second visa which case-specific documents does the embassy guide list?",
+  "reference": "If the host only provides flight tickets and living expenses (apart from the cash prizes), she is eligible for the Short-Term General (C-3-1) visa as a participant in sports competitions with set cash prizes for finalists. If she receives or will receive monetary compensation exceeding her living expenses other than cash prizes, she is eligible for the Short-term Employee (C-4) visa (Embassy Case 5, sub-case 3). For that sub-case the C-4 guide lists, besides the Visa Application Form (Form No. 17), passport, photo and fee: an invitation card or attendance confirmation issued by the host institution, and a contract that indicates the wages/incentives for participating in the event (the contract does not have to be submitted if those details are written on the invitation card).",
+  "answer": "For a foreign golfer invited to a tournament in Korea with set cash prizes where the host provides flight tickets and living expenses, the applicable visa is the Short-Term General (C-3-1) visa [1]. If the golfer will receive monetary compensation exceeding her living expenses other than cash prizes, she must apply for the Short-term Employee (C-4) visa instead [1]. For the C-4 visa under Embassy application Case 5, the required documents include a Visa Application Form (Form No. 17), passport, a photo in a standard format, fee, and additional documents depending on the specific case such as an employment recommendation letter from the Minister of Culture, Sports and Tourism for advertisement or fashion models [2].\nThe same list in the guide also has:\n- 2. Additional documents for each case Case 1) A recommendation letter from the Korea Media Rating Board (Some performances are exempt from submitting the letter), Performance Outline Case 2) A performance recommendation letter by the Korea Media Rating Board, Entertainment activities outline, A certificate proving your qualification or experiences, A letter of guarantee Case 3) An Invitation card or attendance confirmation issued by the host institution, A contract that indicates the wages/incentives for participating events (If such details are written on the invitation card, you do not have to submit the contract) Case 4) An employment recommendation letter by the Minister of a respective department or a document proving the necessity of hiring** ** An employment recommendation letter from respective athletic clubs (associations) for athletes, coaches, judges OR an official document requesting for a visa cooperation from the Minister of respective departments OR a document explaining the purposes and outlines of invitations/businesses OR a confirmation issuance from the host institution for participants in athletic, badook, and singing competitions which gives out cash prizes [2]",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: C-3-1 Short-Term General",
+    "page": 0
+   },
+   {
+    "n": 2,
+    "title": "Visa guide: C-4 Short-Term Employee",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "20ce313a9472",
+  "type": "multi_hop",
+  "question": "A foreign golfer is invited to a tournament in Korea that has set cash prizes for finalists. Which visa applies if the host only provides her flight tickets and living expenses, which visa applies if she will also receive monetary compensation exceeding her living expenses other than cash prizes, and for that second visa which case-specific documents does the embassy guide list?",
+  "reference": "If the host only provides flight tickets and living expenses (apart from the cash prizes), she is eligible for the Short-Term General (C-3-1) visa as a participant in sports competitions with set cash prizes for finalists. If she receives or will receive monetary compensation exceeding her living expenses other than cash prizes, she is eligible for the Short-term Employee (C-4) visa (Embassy Case 5, sub-case 3). For that sub-case the C-4 guide lists, besides the Visa Application Form (Form No. 17), passport, photo and fee: an invitation card or attendance confirmation issued by the host institution, and a contract that indicates the wages/incentives for participating in the event (the contract does not have to be submitted if those details are written on the invitation card).",
+  "answer": "A Short-term General (C-3-1) visa applies if the host only provides flight tickets and living expenses, as she is a participant in a sporting competition with set cash prizes for finalists [1]. If she receives monetary compensation exceeding her living expenses other than cash prizes, she is eligible for a Short-term Employee (C-4) visa [1]. For the C-4 visa, the embassy guide lists the following case-specific documents depending on the situation: *   **Case 1 (e-business, biotechnology, etc.):** Employment Contract, Employment Recommendation Letter from the respective department (affiliated organizations), and Documents relevant to the establishment of institution (A copy of Business Registration Certificate or a certified copy of Corporate Register) [2]. *   **Case 2 (service provider):** A copy of your service contract and a dispatch order or a proof of overseas assignment [2]. *   **Case 3 (language instructor):** A document verifying your degree, Criminal Records, Employment Contract, a copy of Business Registration Certificate (or certified copy of Corporate Register or document demonstrating establishment of academic institutes), a certificate of continuing education registration (or report, receipt, or designation), and a Course or class schedule [2]. *   **Case 4 (lecture/research for profit):** An employment contract (on providing lectures·public speeches) or an invitation card that indicates lecture fees and others, a copy of degree certificate and proof of employment, and a document related to the establishment of an inviting academic institution [2]. *   **Case 5 (short-run show, modeling, or sports/Badook/singing competitions):** A recommendation letter from the Korea Media Rating Board and Performance Outline (Case 1); a performance recommendation letter by the Korea Media Rating Board, Entertainment activities outline, A certificate proving your qualification or experiences, and A letter of guarantee (Case 2); an Invitation card or attendance confirmation issued by the host institution and a contract that indicates the wages/incentives for participating events (Case 3); or an employment recommendation letter by the Minister of a respective department or a document proving the necessity of hiring, or an employment recommendation letter from respective athletic clubs (associations) for athletes, coaches, judges, or an official document requesting for a visa cooperation from the Minister of respective departments, or a document explaining the purposes and outlines of invitations/businesses, or a confirmation issuance from the host institution for participants in athletic, badook, and singing competitions which gives out cash prizes (Case 4) [2].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: C-3-1 Short-Term General",
+    "page": 0
+   },
+   {
+    "n": 2,
+    "title": "Visa guide: C-4 Short-Term Employee",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "a1975fc6477d",
+  "type": "multi_hop",
+  "question": "A foreign golfer is invited to a tournament in Korea that has set cash prizes for finalists. Which visa applies if the host only provides her flight tickets and living expenses, which visa applies if she will also receive monetary compensation exceeding her living expenses other than cash prizes, and for that second visa which case-specific documents does the embassy guide list?",
+  "reference": "If the host only provides flight tickets and living expenses (apart from the cash prizes), she is eligible for the Short-Term General (C-3-1) visa as a participant in sports competitions with set cash prizes for finalists. If she receives or will receive monetary compensation exceeding her living expenses other than cash prizes, she is eligible for the Short-term Employee (C-4) visa (Embassy Case 5, sub-case 3). For that sub-case the C-4 guide lists, besides the Visa Application Form (Form No. 17), passport, photo and fee: an invitation card or attendance confirmation issued by the host institution, and a contract that indicates the wages/incentives for participating in the event (the contract does not have to be submitted if those details are written on the invitation card).",
+  "answer": "For a foreign golfer invited to a tournament in Korea with set cash prizes where the host provides flight tickets and living expenses, the applicable visa is the Short-Term General (C-3-1) visa [1]. If the golfer will receive monetary compensation exceeding her living expenses other than cash prizes, she must apply for the Short-term Employee (C-4) visa instead [1]. For the C-4 visa under Embassy application Case 5, the required documents include a Visa Application Form (Form No. 17), passport, a photo in a standard format, fee, and additional documents depending on the specific case such as an employment recommendation letter from the Minister of Culture, Sports and Tourism for advertisement or fashion models [2].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: C-3-1 Short-Term General",
+    "page": 0
+   },
+   {
+    "n": 2,
+    "title": "Visa guide: C-4 Short-Term Employee",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "c5a01ac181b4",
+  "type": "lookup",
+  "question": "For the H-2-1 visa at an embassy under Case 5 (a person of distinguished service to ROK or to national independence, or their bereaved family), what must the applicant submit, and what if they have no certificate of distinguished service?",
+  "reference": "① Visa Application Form (Form No. 17), passport, a photo in a standard format, fee; ② an official document of the country of citizenship verifying that you are an overseas Korean with foreign nationality; ③ a certificate proving a person (or a family member of the person) who has provided distinguished service to the nation or to the independence of ROK - if you do not have such a certificate, you can submit a document proving family relationship with a person of distinguished service.",
+  "answer": "For an applicant under Case 5 of the H-2-1 visa at an embassy, they must submit a Visa Application Form (Form No. 17), passport, a photo in a standard format, fee, an official document of their country of citizenship verifying they are overseas Koreans with foreign nationality, and a certificate proving a person or family member provided distinguished service to the nation or independence of ROK [1]. If the applicant does not have a certificate proving distinguished service, they may submit a document proving their family relationship with a person of distinguished service instead [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: H-2-1 Work and Visit Family Connection",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "72074f81e1a3",
+  "type": "lookup",
+  "question": "For the H-2-1 visa at an embassy under Case 5 (a person of distinguished service to ROK or to national independence, or their bereaved family), what must the applicant submit, and what if they have no certificate of distinguished service?",
+  "reference": "① Visa Application Form (Form No. 17), passport, a photo in a standard format, fee; ② an official document of the country of citizenship verifying that you are an overseas Korean with foreign nationality; ③ a certificate proving a person (or a family member of the person) who has provided distinguished service to the nation or to the independence of ROK - if you do not have such a certificate, you can submit a document proving family relationship with a person of distinguished service.",
+  "answer": "The applicant must submit a Visa Application Form (Form No. 17), passport, a photo in a standard format, fee, an official document of the country of citizenship verifying they are overseas Koreans with foreign nationality, a criminal record certificate, and a certificate proving a person (or a family member of the person) who has provided distinguished service to the nation or to the independence of ROK [1]. If the applicant does not have a certificate to prove this, they can submit a document proving family relationship with a person of distinguished service [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: H-2-1 Work and Visit Family Connection",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "8dd5478fcbaf",
+  "type": "table",
+  "question": "Which countries in the Americas were subject to the April 13, 2020 suspension of visa-waiver and visa-free entry? Give both the visa-waiver countries and the visa-free countries.",
+  "reference": "Visa-waiver countries (18): Bahamas, Antigua and Barbuda, Haiti, El Salvador, Uruguay, Jamaica, Chile, Costa Rica, Peru, Guatemala, Grenada, Dominican Republic, Brazil, Saint Lucia, Suriname, Colombia, Trinidad and Tobago, Panama. Visa-free countries (5): Argentina, Ecuador, Honduras, Canada, Paraguay.",
+  "answer": "The visa-waiver countries in the Americas subject to the April 13, 2020 suspension are Bahamas, Antigua and Barbuda, Haiti, El Salvador, Uruguay, Jamaica, Chile, Costa Rica, Peru, Guatemala, Grenada, Dominican Republic, Brazil, Saint Lucia, Suriname, Colombia, Trinidad and Tobago, and Panama [1]. The visa-free countries in the Americas subject to the April 13, 2020 suspension are Argentina, Ecuador, Honduras, Canada, and Paraguay [2].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Announcement on Temporary Suspension of Visa-waiver and Visa-free entry programs",
+    "page": 1
+   },
+   {
+    "n": 2,
+    "title": "Announcement on Temporary Suspension of Visa-waiver and Visa-free entry programs",
+    "page": 2
+   }
+  ]
+ },
+ {
+  "gid": "9b9db96a85d6",
+  "type": "table",
+  "question": "Which countries in the Americas were subject to the April 13, 2020 suspension of visa-waiver and visa-free entry? Give both the visa-waiver countries and the visa-free countries.",
+  "reference": "Visa-waiver countries (18): Bahamas, Antigua and Barbuda, Haiti, El Salvador, Uruguay, Jamaica, Chile, Costa Rica, Peru, Guatemala, Grenada, Dominican Republic, Brazil, Saint Lucia, Suriname, Colombia, Trinidad and Tobago, Panama. Visa-free countries (5): Argentina, Ecuador, Honduras, Canada, Paraguay.",
+  "answer": "The visa-waiver countries in the Americas subject to the suspension were Bahamas, Antigua and Barbuda, Haiti, El Salvador, Uruguay, Jamaica, Chile, Costa Rica, Peru, Guatemala, Grenada, Dominican Republic, Brazil, Saint Lucia, Suriname, Colombia, Trinidad and Tobago, and Panama [1]. The visa-free countries in the Americas subject to the suspension were Argentina, Ecuador, Honduras, Canada, and Paraguay [2].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Announcement on Temporary Suspension of Visa-waiver and Visa-free entry programs",
+    "page": 1
+   },
+   {
+    "n": 2,
+    "title": "Announcement on Temporary Suspension of Visa-waiver and Visa-free entry programs",
+    "page": 2
+   }
+  ]
+ },
+ {
+  "gid": "b7247c85d834",
+  "type": "multi_hop",
+  "question": "What must be submitted to prove trade performance for a D-9-1 International Trade Confirmation of Visa Issuance, and what proves the sales record for a D-9-4 Individual Foreign Business Man visa at an embassy - and which D-9-4 applicants have to submit the sales record documents?",
+  "reference": "D-9-1: any documents proving trade performances with Korea, namely a statement of trade performance. D-9-4: any documents proving the sales record, such as a trade (import and export) permit, value-added tax or final tax return, etc.; this is limited to those who engaged in sales activities with a general business visitor visa such as C-3-4 prior to applying for the D-9 visa.",
+  "answer": "For a D-9-1 International Trade Confirmation of Visa Issuance, a statement of trade performance must be submitted to prove trade performance [1]. For a D-9-4 Individual Foreign Business Man visa at an embassy, documents proving sales records include a trade(import and export) permit or value-added tax or final tax return [2]. Only those who have engaged in sales activities with a general business visitor visa (C-3-4) prior to applying for the D-9 visa must submit these sales record documents [2].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: D-9-1 International Trade",
+    "page": 0
+   },
+   {
+    "n": 2,
+    "title": "Visa guide: D-9-4 Individual Foreign Business Man",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "5e4d062cec16",
+  "type": "multi_hop",
+  "question": "What must be submitted to prove trade performance for a D-9-1 International Trade Confirmation of Visa Issuance, and what proves the sales record for a D-9-4 Individual Foreign Business Man visa at an embassy - and which D-9-4 applicants have to submit the sales record documents?",
+  "reference": "D-9-1: any documents proving trade performances with Korea, namely a statement of trade performance. D-9-4: any documents proving the sales record, such as a trade (import and export) permit, value-added tax or final tax return, etc.; this is limited to those who engaged in sales activities with a general business visitor visa such as C-3-4 prior to applying for the D-9 visa.",
+  "answer": "To prove trade performance for a D-9-1 International Trade Confirmation of Visa Issuance, a statement of trade performance must be submitted [1]. For a D-9-4 Individual Foreign Business Man visa at an embassy, the sales record is proven by a trade(import and export) permit, value-added tax or final tax return, etc. [2]. These sales record documents are limited to those who have engaged in sales activities with a general business visitor visa such as (C-3-4) prior to applying for the D-9 visa [2].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: D-9-1 International Trade",
+    "page": 0
+   },
+   {
+    "n": 2,
+    "title": "Visa guide: D-9-4 Individual Foreign Business Man",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "f59714dcbe35",
+  "type": "multi_hop",
+  "question": "Among the general responsibilities in Article 4(1) of the Regulation on Management of Group e-Visa Application Agency, what does the regulation require of an agency (a) regarding guidance to visa applicants and agency fees, and (b) regarding applicants' personal information and the agency's own staff?",
+  "reference": "(a) The agency shall make genuine efforts to provide visa applicants adequate guidance on required documents and procedures for visa applications, etc., and shall not unduly require excessive fees for visa application agency services. (b) Applicants' personal information, etc. obtained during work shall not be disclosed to any third party without justifiable grounds, and the agency shall make sure to manage, supervise and train its staff and employees to process work appropriately.",
+  "answer": "Regarding guidance to visa applicants and agency fees, Article 4(1) requires that a Group e-Visa Application Agency provide adequate guidance on required documents and procedures for visa applications and shall not unduly require excessive fees for visa application agency services [1]. Regarding applicants' personal information and the agency's own staff, the regulation states that personal details of group members, travel plans, etc., shall be accurately entered into the Visa Portal when applying for group e-visas [1], and applicants' personal information obtained during work shall not be disclosed to any third party without justifiable grounds [2].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Regulation on Management of Group e-Visa Application Agency",
+    "page": 4
+   },
+   {
+    "n": 2,
+    "title": "Regulation on Management of Group e-Visa Application Agency",
+    "page": 5
+   }
+  ]
+ },
+ {
+  "gid": "3104de0a8701",
+  "type": "multi_hop",
+  "question": "Among the general responsibilities in Article 4(1) of the Regulation on Management of Group e-Visa Application Agency, what does the regulation require of an agency (a) regarding guidance to visa applicants and agency fees, and (b) regarding applicants' personal information and the agency's own staff?",
+  "reference": "(a) The agency shall make genuine efforts to provide visa applicants adequate guidance on required documents and procedures for visa applications, etc., and shall not unduly require excessive fees for visa application agency services. (b) Applicants' personal information, etc. obtained during work shall not be disclosed to any third party without justifiable grounds, and the agency shall make sure to manage, supervise and train its staff and employees to process work appropriately.",
+  "answer": "(a) A Group e-Visa Application Agency shall make genuine efforts to provide visa applicants adequate guidance on required documents and procedures for visa applications, etc. and shall not unduly require excessive fees for visa application agency services [1]. (b) Applicants’ personal information, etc. obtained during work shall not be disclosed to any third party without justifiable grounds [2]. A Group e-Visa Application Agency shall make sure to manage, supervise, and train its staff and employees to process work appropriately [2].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Regulation on Management of Group e-Visa Application Agency",
+    "page": 4
+   },
+   {
+    "n": 2,
+    "title": "Regulation on Management of Group e-Visa Application Agency",
+    "page": 5
+   }
+  ]
+ },
+ {
+  "gid": "008a553343e9",
+  "type": "multi_hop",
+  "question": "Under Article 3 of the Regulation on Management of Group e-Visa Application Agency, how does the head of an overseas diplomatic mission request the designation of a group e-Visa application agency and what else must be requested at the same time, and how is the outcome then communicated to the mission and to the agency? And under Article 6(7), what must be done when the Minister of Culture, Sports and Tourism designates, cancels or changes a domestic designated travel agency?",
+  "reference": "Request: where a group visa application agency applies for designation, the head of the overseas diplomatic mission requests the designation from the head of Seoul Immigration Office (Head of E-Visa Center) by entering the relevant information of the agency into the Integrated Visa Information System (IVIS) with the related documents attached; access authorization to the Visa Portal (ID, Password) shall be requested as well. Outcome: after reviewing the request, the head of Seoul Immigration Office notifies the head of the mission through the KVIS whether the designation is approved; the head of the mission then notifies the agency and announces the fact by an appropriate means, including posting it on the Internet homepage of the mission. Article 6(7): upon receipt of the designation, cancellation, changes, etc. of a domestic designated travel agency from the Minister of Culture, Sports and Tourism, the head of Seoul Immigration Office or the head of an overseas diplomatic mission shall manage them and reflect them in the relevant system.",
+  "answer": "The head of an overseas diplomatic mission shall request the designation by entering the relevant information of the application agency into the Integrated Visa Information System (IVIS) with the related documents attached [1]. At the same time, access authorization to the Visa Portal (ID, Password) shall be requested [1]. The Head of Seoul Immigration Office shall notify the head of an overseas diplomatic mission whether the designation is approved through the KVIS [1]. The head of an overseas diplomatic mission shall then notify the relevant application agency whether the designation is approved and shall announce the fact by an appropriate means, including posting the fact on the Internet homepage of the mission, etc. [1]. Under Article 6(7), the head of Seoul Immigration Office or the head of an overseas diplomatic mission shall, upon receipt of designation, cancellation, changes, etc. of a domestic designated travel agency from the Minister of culture, sports and tourism, manage and reflect them to the relevant system [2][8].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Regulation on Management of Group e-Visa Application Agency",
+    "page": 3
+   },
+   {
+    "n": 2,
+    "title": "Regulation on Management of Group e-Visa Application Agency",
+    "page": 9
+   },
+   {
+    "n": 8,
+    "title": "Regulation on Management of Group e-Visa Application Agency",
+    "page": 8
+   }
+  ]
+ },
+ {
+  "gid": "861fd1f0f2ce",
+  "type": "multi_hop",
+  "question": "Under Article 3 of the Regulation on Management of Group e-Visa Application Agency, how does the head of an overseas diplomatic mission request the designation of a group e-Visa application agency and what else must be requested at the same time, and how is the outcome then communicated to the mission and to the agency? And under Article 6(7), what must be done when the Minister of Culture, Sports and Tourism designates, cancels or changes a domestic designated travel agency?",
+  "reference": "Request: where a group visa application agency applies for designation, the head of the overseas diplomatic mission requests the designation from the head of Seoul Immigration Office (Head of E-Visa Center) by entering the relevant information of the agency into the Integrated Visa Information System (IVIS) with the related documents attached; access authorization to the Visa Portal (ID, Password) shall be requested as well. Outcome: after reviewing the request, the head of Seoul Immigration Office notifies the head of the mission through the KVIS whether the designation is approved; the head of the mission then notifies the agency and announces the fact by an appropriate means, including posting it on the Internet homepage of the mission. Article 6(7): upon receipt of the designation, cancellation, changes, etc. of a domestic designated travel agency from the Minister of Culture, Sports and Tourism, the head of Seoul Immigration Office or the head of an overseas diplomatic mission shall manage them and reflect them in the relevant system.",
+  "answer": "Under Article 3(1), the head of an overseas diplomatic mission requests designation by entering relevant information of the application agency into the Integrated Visa Information System (IVIS) with related documents attached [1]. At the same time, access authorization to the Visa Portal (ID, Password) must be requested [1]. The head of Seoul Immigration Office notifies whether the designation is approved to the head of an overseas diplomatic mission through the KVIS after conducting a review [1]. The head of an overseas diplomatic mission then notifies the relevant application agency whether the designation is approved and announces the fact by appropriate means, including posting it on the Internet homepage of the mission [1]. When the Minister of Culture, Sports and Tourism designates, cancels, or changes a domestic designated travel agency, the head of Seoul Immigration Office or the head of an overseas diplomatic mission must manage and reflect these actions to the relevant system upon receipt [6].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Regulation on Management of Group e-Visa Application Agency",
+    "page": 3
+   },
+   {
+    "n": 6,
+    "title": "Regulation on Management of Group e-Visa Application Agency",
+    "page": 12
+   }
+  ]
+ },
+ {
+  "gid": "59a487c187e4",
+  "type": "no_answer",
+  "question": "How much does the tuberculosis test for the Certificate of Health cost at a hospital designated by a Korean embassy?",
+  "reference": "Not in the corpus. The 2016 TB notice only says that the Certificate of Health including the TB test result (valid for one year) must be issued by a hospital designated by Korean diplomatic missions; it gives no price.",
+  "answer": "I could not find this in the visa.go.kr documents I have. Please check the Korea Visa Portal or ask the Korean embassy or consulate that handles your application.",
+  "cited_passages": []
+ },
+ {
+  "gid": "725a1b6db88c",
+  "type": "no_answer",
+  "question": "How much does the tuberculosis test for the Certificate of Health cost at a hospital designated by a Korean embassy?",
+  "reference": "Not in the corpus. The 2016 TB notice only says that the Certificate of Health including the TB test result (valid for one year) must be issued by a hospital designated by Korean diplomatic missions; it gives no price.",
+  "answer": "The cost of the tuberculosis test for the Certificate of Health at a hospital designated by a Korean embassy is not stated in the provided passages.",
+  "cited_passages": []
+ },
+ {
+  "gid": "aaf10570c797",
+  "type": "multi_hop",
+  "question": "For an E-1 professor visa through Confirmation of Visa Issuance: (a) under Case 1, which extra document does an exchange professor submit, and (b) under Case 2, what must an advanced science and technology expert who wishes to work in a Korean Free Economic Zone submit?",
+  "reference": "(a) Case 1: a copy of an agreement for an exchange professor to ROK, or a dispatch order (for eligible applicants only). (b) Case 2: besides the employment recommendation letter for an advanced science and technology worker, a person who wishes to work in a Korean Free Economic Zone must submit an employment recommendation letter or a document proving the necessity of employment issued by the respective mayor or provincial governor.",
+  "answer": "(a) An exchange professor must submit a copy of an agreement for an exchange professor to ROK, or a dispatch order [1]. (b) An advanced science and technology expert who wishes to work in a Korean Free Economic Zone must submit an employment recommendation letter or a document proving the necessity of employment issued by the respective mayor or provincial governor [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: E-1 Professor",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "2e7bbb6b1092",
+  "type": "multi_hop",
+  "question": "For the D-6 Religious Worker visa, which documents does the Confirmation of Visa Issuance route list that the embassy route does not, and what visa and period of stay does each route give?",
+  "reference": "The Confirmation of Visa Issuance route additionally lists a Statement of Invitation and a copy of the Registration Number Certificate (if invited by a religious group, both the religious denomination and the unit are required to submit); it also uses the Application form for Confirmation of Visa Issuance (Form No. 21) with a copy of the passport instead of the Visa Application Form (Form No. 17), passport and fee. The Confirmation of Visa Issuance route also carries the note that, if a representative is hired, he/she must submit a Power of Attorney from the applicant, his/her employment certificate and a copy of ID card. Both routes also require a dispatch order, a copy of the permit for the establishment of the religious or social welfare service organization, and documents showing the organization supports the applicant's living expenses. Embassy: single-entry visa valid for 3 months, period of stay granted initially for up to 1 year. Confirmation of Visa Issuance: single-entry visa valid for 3 months, period of stay up to 1 year.",
+  "answer": "The Confirmation of Visa Issuance (CCVI) route lists an Application form for Confirmation of Visa Issuance (Form No. 21), a Statement of Invitation, a copy of Registration Number Certificate (where both religious denomination and unit are required if invited by a religious group), and a Power of Attorney, employment certificate, and A copy of ID Card if a representative is hired, which are not listed for the embassy route [1]. Both the embassy and CCVI routes provide a single-entry visa valid for 3 months with a period of stay granted initially for up to 1 year [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: D-6 Religious Worker",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "b464847076ee",
+  "type": "multi_hop",
+  "question": "For the D-6 Religious Worker visa, which documents does the Confirmation of Visa Issuance route list that the embassy route does not, and what visa and period of stay does each route give?",
+  "reference": "The Confirmation of Visa Issuance route additionally lists a Statement of Invitation and a copy of the Registration Number Certificate (if invited by a religious group, both the religious denomination and the unit are required to submit); it also uses the Application form for Confirmation of Visa Issuance (Form No. 21) with a copy of the passport instead of the Visa Application Form (Form No. 17), passport and fee. The Confirmation of Visa Issuance route also carries the note that, if a representative is hired, he/she must submit a Power of Attorney from the applicant, his/her employment certificate and a copy of ID card. Both routes also require a dispatch order, a copy of the permit for the establishment of the religious or social welfare service organization, and documents showing the organization supports the applicant's living expenses. Embassy: single-entry visa valid for 3 months, period of stay granted initially for up to 1 year. Confirmation of Visa Issuance: single-entry visa valid for 3 months, period of stay up to 1 year.",
+  "answer": "For the D-6 Religious Worker visa, the Confirmation of Visa Issuance (CCVI) route lists these documents that are not listed for the embassy route: a Statement of Invitation, a copy of Registration Number Certificate, and Power of Attorney from an applicant along with an employment certificate and ID Card if a representative is hired [1]. The embassy route gives a single-entry visa valid for 3 months with periods of stay granted initially for up to 1 year [1]. The CCVI route also gives a single-entry visa valid for 3 months with periods of stay granted for up to 1 year [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: D-6 Religious Worker",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "7b489d33d96f",
+  "type": "lookup",
+  "question": "Who is eligible for the E-1 professor visa through Confirmation of Visa Issuance under Case 2 (advanced science and technology experts)?",
+  "reference": "An advanced science and technology expert recommended by the Minister of Education, Science and Technology of ROK who plans to teach or research at an academic institution such as a community college or higher, namely: (1) a person with a doctoral degree in science, technology, engineering or math; (2) a person with a master's degree in science, technology, engineering or math and at least 3 years of work experience in research and development of the field; (3) a professor of a field recognized as a new growth engine for national development who is invited for the WCU project (a project to enhance the research capacity of a university to world class) operated by the Ministry of Education, Science and Technology.",
+  "answer": "You are eligible to apply for this visa if you are an advanced science and technology expert recommended by the Minister of Education, Science and Technology of ROK who plans to teach or research at an academic institution such as a community college or higher [1]. This includes: 1. A person with a doctoral degree in science, technology, engineering, or math [1]. 2. A person with a master's degree in science, technology, engineering, or math and at least 3 years of work experience in research and development of the field [1]. 3. A professor of a field recognized as a new growth engine for the national development who is invited for the WCU project (a project to enhance research capacity of a university to world-class) operated by the Ministry of Education, Science and Technology of ROK [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: E-1 Professor",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "d4f7abe685de",
+  "type": "lookup",
+  "question": "Who is eligible for the E-1 professor visa through Confirmation of Visa Issuance under Case 2 (advanced science and technology experts)?",
+  "reference": "An advanced science and technology expert recommended by the Minister of Education, Science and Technology of ROK who plans to teach or research at an academic institution such as a community college or higher, namely: (1) a person with a doctoral degree in science, technology, engineering or math; (2) a person with a master's degree in science, technology, engineering or math and at least 3 years of work experience in research and development of the field; (3) a professor of a field recognized as a new growth engine for national development who is invited for the WCU project (a project to enhance the research capacity of a university to world class) operated by the Ministry of Education, Science and Technology.",
+  "answer": "You are eligible to apply for this visa if you are an advanced science and technology expert recommended by the Minister of Education, Science and Technology of ROK who plans to teach or research at an academic institution such as a community college or higher [1]. The specific categories of experts include: 1. A person with a doctoral degree in science, technology, engineering, or math [1]. 2. A person with a master's degree in science, technology, engineering, or math and at least 3 years of work experience in research and development of the field [1]. 3. A professor of a field recognized as a new growth engine for the national development who is invited for the WCU project operated by the Ministry of Education, Science and Technology of ROK [1]. The answer does not cover eligibility requirements for Case 1 (university heads and professors) or general E-1 professor visa rules outside of CCVI applications.",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: E-1 Professor",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "097e777a421f",
+  "type": "lookup",
+  "question": "For a D-4-5 Trainee Chef (Korean Cuisine) Confirmation of Visa Issuance, what proves the applicant's financial ability, what must be submitted if the training institute pays the applicant's expenses, and when is a letter of guarantee required?",
+  "reference": "Financial ability is shown by a document proving the applicant's ability to support him/herself during the stay, for example a full-tuition receipt. If the training institute (host) is paying for the applicant's expenses, a confirmation letter from the host must be submitted. A letter of guarantee is required only when the Minister of Justice of ROK deems it necessary.",
+  "answer": "A document proving an applicant's financial ability to support him/herself during the stay, such as a full-tuition receipt, is required [1]. If a training institute (host) is paying for an applicant's expenses, a confirmation letter from the host must be submitted [1]. A letter of guarantee is required only when the Minister of Justice of ROK deems it necessary [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: D-4-5 Trainee Chef (Korean Cuisine)",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "0e91a110da23",
+  "type": "lookup",
+  "question": "For a D-4-5 Trainee Chef (Korean Cuisine) Confirmation of Visa Issuance, what proves the applicant's financial ability, what must be submitted if the training institute pays the applicant's expenses, and when is a letter of guarantee required?",
+  "reference": "Financial ability is shown by a document proving the applicant's ability to support him/herself during the stay, for example a full-tuition receipt. If the training institute (host) is paying for the applicant's expenses, a confirmation letter from the host must be submitted. A letter of guarantee is required only when the Minister of Justice of ROK deems it necessary.",
+  "answer": "For a D-4-5 Trainee Chef (Korean Cuisine) Confirmation of Visa Issuance application, the document proving the applicant's financial ability is a full-tuition receipt [1]. If the training institute is paying for the applicant's expenses, a confirmation letter from the host must be submitted [1]. A letter of guarantee must be submitted only when the Minister of Justice of ROK deems it necessary [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: D-4-5 Trainee Chef (Korean Cuisine)",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "e1ee49f90315",
+  "type": "lookup",
+  "question": "For a D-4-6 General Trainee (Private Institute) Confirmation of Visa Issuance, which extra documents about the institute are required depending on whether it is tied to a Korean listed company, affiliated with a university, or a Korean branch of an international education institute?",
+  "reference": "Training at an institute associated with or established by a Korean listed company: documents proving that the institute is under contract with, or was established by, the company (if it is difficult to prove reliability with official documents, any equivalent will be accepted). Training at a university-affiliated institute: documents proving that the institute is affiliated with the university. Training at a Korean branch of an international education institute: documents proving that the branch belongs to the institute, or that the institute is a contract holder of an exclusive operation agreement with ROK.",
+  "answer": "In the case of training by an institute associated with or established by a Korean listed company, documents proving that the institute is under contract or is established by the company must be submitted [1]. In the case of training at a university-affiliated institute, documents proving that the institute is affiliated with the university must be submitted [1]. In the case of training at a Korean branch of an international education institute, documents proving that the branch belongs to the institute, or the institute is a contract holder of an exclusive operation agreement with ROK must be submitted [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: D-4-6 General Trainee (Private Institute)",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "969a2b2750bc",
+  "type": "lookup",
+  "question": "For a D-4-6 General Trainee (Private Institute) Confirmation of Visa Issuance, which extra documents about the institute are required depending on whether it is tied to a Korean listed company, affiliated with a university, or a Korean branch of an international education institute?",
+  "reference": "Training at an institute associated with or established by a Korean listed company: documents proving that the institute is under contract with, or was established by, the company (if it is difficult to prove reliability with official documents, any equivalent will be accepted). Training at a university-affiliated institute: documents proving that the institute is affiliated with the university. Training at a Korean branch of an international education institute: documents proving that the branch belongs to the institute, or that the institute is a contract holder of an exclusive operation agreement with ROK.",
+  "answer": "In the case of training by an institute associated with or established by a Korean listed company, documents proving that the institute is under contract or is established by the company must be submitted [1]. In the case of training at a university-affiliated institute, documents proving that the institute is affiliated with the university must be submitted [1]. In the case of training at a Korean branch of an international education institute, documents proving that the branch belongs to the institute, or the institute is a contract holder of an exclusive operation agreement with ROK must be submitted [1].\nThe same list in the guide also has:\n- ⑧ In the case of training by an institute associated with or established by a Korean listed company, documents proving that the institute is under contract or is established by the company must be submitted ※ In the case of having difficulties in proving reliability of documents with official documents, any equivalent will be accepted [1]",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: D-4-6 General Trainee (Private Institute)",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "0410cc83469c",
+  "type": "lookup",
+  "question": "For a D-4-6 General Trainee (Private Institute) Confirmation of Visa Issuance, which extra documents about the institute are required depending on whether it is tied to a Korean listed company, affiliated with a university, or a Korean branch of an international education institute?",
+  "reference": "Training at an institute associated with or established by a Korean listed company: documents proving that the institute is under contract with, or was established by, the company (if it is difficult to prove reliability with official documents, any equivalent will be accepted). Training at a university-affiliated institute: documents proving that the institute is affiliated with the university. Training at a Korean branch of an international education institute: documents proving that the branch belongs to the institute, or that the institute is a contract holder of an exclusive operation agreement with ROK.",
+  "answer": "For training at an institute associated with or established by a Korean listed company, documents proving that the institute is under contract or is established by the company must be submitted [1]. For training at a university-affiliated institute, documents proving that the institute is affiliated with the university must be submitted [1]. For training at a Korean branch of an international education institute, documents proving that the branch belongs to the institute, or the institute is a contract holder of an exclusive operation agreement with ROK must be submitted [1].\nThe same list in the guide also has:\n- ⑧ In the case of training by an institute associated with or established by a Korean listed company, documents proving that the institute is under contract or is established by the company must be submitted ※ In the case of having difficulties in proving reliability of documents with official documents, any equivalent will be accepted [1]",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: D-4-6 General Trainee (Private Institute)",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "f349ca8540cb",
+  "type": "lookup",
+  "question": "For a D-4-6 General Trainee (Private Institute) Confirmation of Visa Issuance, which extra documents about the institute are required depending on whether it is tied to a Korean listed company, affiliated with a university, or a Korean branch of an international education institute?",
+  "reference": "Training at an institute associated with or established by a Korean listed company: documents proving that the institute is under contract with, or was established by, the company (if it is difficult to prove reliability with official documents, any equivalent will be accepted). Training at a university-affiliated institute: documents proving that the institute is affiliated with the university. Training at a Korean branch of an international education institute: documents proving that the branch belongs to the institute, or that the institute is a contract holder of an exclusive operation agreement with ROK.",
+  "answer": "For training at an institute associated with or established by a Korean listed company, documents proving that the institute is under contract or is established by the company must be submitted [1]. For training at a university-affiliated institute, documents proving that the institute is affiliated with the university must be submitted [1]. For training at a Korean branch of an international education institute, documents proving that the branch belongs to the institute, or the institute is a contract holder of an exclusive operation agreement with ROK must be submitted [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: D-4-6 General Trainee (Private Institute)",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "81a8360579c6",
+  "type": "lookup",
+  "question": "For the D-4-1 Korean Language Trainee visa at an embassy, the diploma of certain applicants must be notarized in one of three ways. Which of the three ways is allowed for a degree or credential acquired in China, and what may an applicant submit who acquired the degree from a Korean university?",
+  "reference": "The three ways are (a) documents proving the degree certified with an Apostille, (b) documents confirmed by a Korean consul stationed in the country where the school is located or by a consul of the country concerned stationed in the ROK, and (c) for China, a Verification/Credentials Report issued by the China Higher Education Student Information and Career Center / China Academic Degrees and Graduate Education Development Center operated by the Ministry of Education of China. For China only (c) is allowed (it applies only to those who acquired a degree/credential in China). Those who acquired a degree (credential) from a Korean university or other Korean institution are allowed to submit the diploma without official certification; copies are stored after verification with the original diploma and the records on the Immigration Control Information System.",
+  "answer": "For a degree or credential acquired in China, an applicant may submit a Verification/Credentials Report of a degree or others issued by the China Higher Education Student Information and Career Center/China Academic Degrees and Graduate Education Development Center operated by the Ministry of Education of China [1]. An applicant who acquired a degree from a Korean university may submit a diploma without official certification [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: D-4-1 Korean Language Trainee",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "5fe899d06ca4",
+  "type": "lookup",
+  "question": "For the D-4-1 Korean Language Trainee visa at an embassy, the diploma of certain applicants must be notarized in one of three ways. Which of the three ways is allowed for a degree or credential acquired in China, and what may an applicant submit who acquired the degree from a Korean university?",
+  "reference": "The three ways are (a) documents proving the degree certified with an Apostille, (b) documents confirmed by a Korean consul stationed in the country where the school is located or by a consul of the country concerned stationed in the ROK, and (c) for China, a Verification/Credentials Report issued by the China Higher Education Student Information and Career Center / China Academic Degrees and Graduate Education Development Center operated by the Ministry of Education of China. For China only (c) is allowed (it applies only to those who acquired a degree/credential in China). Those who acquired a degree (credential) from a Korean university or other Korean institution are allowed to submit the diploma without official certification; copies are stored after verification with the original diploma and the records on the Immigration Control Information System.",
+  "answer": "For a degree or credential acquired in China, only the Verification/Credentials Report of a degree or others issued by the China Higher Education Student Information and Career Center/China Academic Degrees and Graduate Education Development Center is allowed [1]. Those who acquired a degree (credential) from a Korean university are allowed to submit a diploma without official certification [1].",
+  "cited_passages": [
+   {
+    "n": 1,
+    "title": "Visa guide: D-4-1 Korean Language Trainee",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "f364895604f5",
+  "type": "paraphrase",
+  "question": "im a chinese citizen of korean descent and i just won the lottery for the technical training for the work and visit (H-2) visa. which short term visa case is that at the embassy, what do i have to bring and how long can i stay?",
+  "reference": "That is the C-3-1 Short-Term General visa, Embassy Case 5 (people who have won a lottery for a technical training for the Work and Visit (H-2) visa). Submit the Visa Application Form (Form No. 17), passport, a photo in a standard format and the fee, plus official documents proving you are an overseas Korean with foreign nationality and a receipt of application (or a printout of the winner's card for the lottery). You can apply for a single-entry visa valid for 3 months (stay up to 90 days) or a double-entry visa valid for 6 months (stay 30 days). The head of the Korean diplomatic mission may request additional documents.",
+  "answer": "This corresponds to Embassy visa application — Case 2 for the H-2-5 Work and Visit (By lottery) visa [2]. You must bring the following documents: ① Visa Application Form (Form No. 17), passport, a photo in a standard format, fee [2] ② Official document from country of citizenship verifying you are overseas Koreans with foreign nationality [2] ③ Criminal record certificate [2] ④ Physical Condition Sheet [2] ⑤ Receipt of application (or a printout of Winner's Card for Lottery) [2] You can apply for a multiple-entry visa valid for 3 years, and periods of stay will be granted initially for up to 1 year [2].",
+  "cited_passages": [
+   {
+    "n": 2,
+    "title": "Visa guide: H-2-5 Work and Visit (By lottery)",
+    "page": 0
+   }
+  ]
+ },
+ {
+  "gid": "2ee3cb1cddb8",
+  "type": "paraphrase",
+  "question": "im a chinese citizen of korean descent and i just won the lottery for the technical training for the work and visit (H-2) visa. which short term visa case is that at the embassy, what do i have to bring and how long can i stay?",
+  "reference": "That is the C-3-1 Short-Term General visa, Embassy Case 5 (people who have won a lottery for a technical training for the Work and Visit (H-2) visa). Submit the Visa Application Form (Form No. 17), passport, a photo in a standard format and the fee, plus official documents proving you are an overseas Korean with foreign nationality and a receipt of application (or a printout of the winner's card for the lottery). You can apply for a single-entry visa valid for 3 months (stay up to 90 days) or a double-entry visa valid for 6 months (stay 30 days). The head of the Korean diplomatic mission may request additional documents.",
+  "answer": "You are eligible for the H-2-5 Work and Visit (By lottery) visa case at the embassy [2]. To apply, you must bring a Visa Application Form (Form No. 17), passport, a photo in a standard format, fee, an official document from your country of citizenship verifying you are overseas Koreans with foreign nationality, a criminal record certificate, a Physical Condition Sheet, and a receipt of application or a printout of the Winner's Card for Lottery [2]. You can apply for a multiple-entry visa valid for 3 years, but periods of stay will be granted initially for up to 1 year [2].",
+  "cited_passages": [
+   {
+    "n": 2,
+    "title": "Visa guide: H-2-5 Work and Visit (By lottery)",
+    "page": 0
+   }
+  ]
+ }
+]

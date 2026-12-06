@@ -1,0 +1,373 @@
+[
+ {
+  "gid": "c4f1c36bd4f8",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/D-10-1.md: \"Periods of stay for this visa will be granted initially for up to 6 months. For more information on Alien Registration or Visa extension, please visit Hi Korea website\" - no maximum total stay is given anywhere on the page."
+ },
+ {
+  "gid": "86a499df31a7",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/D-10-1.md: \"Periods of stay for this visa will be granted initially for up to 6 months. For more information on Alien Registration or Visa extension, please visit Hi Korea website\" - no maximum total stay is given anywhere on the page."
+ },
+ {
+  "gid": "8e68e5571509",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/F-1-5.md: \"⑤ Proof of Critical Illness or Disability: Certificate of Disability, Medical Expense Receipt indicating a critical illness (critical incurable illness) or eligibility for differential copayments\""
+ },
+ {
+  "gid": "41c9d4eeb517",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/F-1-5.md: \"⑤ Proof of Critical Illness or Disability: Certificate of Disability, Medical Expense Receipt indicating a critical illness (critical incurable illness) or eligibility for differential copayments\""
+ },
+ {
+  "gid": "2940c96ddcfe",
+  "ans_ok": "partly",
+  "q_valid": "yes",
+  "note": "Main answer (must be mentioned, no time limit, tick Yes and name the disorder) is right, but it is attributed to the \"Health & Mentality Statement\" form, which is the form for E-9, E-10 and H-2 applicants; the E-2 form is the Self Health Assessment Report.",
+  "evidence": "text/d624741b2dc8.txt p.1 (Self Health Assessment Report, E-2): \"8) Have you ever received treatment for Mental/ Neurotic/or Emotional Disorders? Yes □ (Disorder name: ), No □\"; Q7 and Q9 are limited to \"the last 5 years\". The form the answer cites is text/06a10683e48f.txt, titled \"Health & Mentality Statement(for E-9, E-10, H-2 Applicants)\": \"8) Have you ever received medical treatment for mental, emotional, or neurotic disorders?\""
+ },
+ {
+  "gid": "8c2033e63f5e",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "text/d624741b2dc8.txt p.1 (Self Health Assessment Report, E-2): \"8) Have you ever received treatment for Mental/ Neurotic/or Emotional Disorders? Yes □ (Disorder name: ), No □\"; Q7 and Q9 are limited to \"the last 5 years\"."
+ },
+ {
+  "gid": "d22bd55c0f9e",
+  "ans_ok": "partly",
+  "q_valid": "yes",
+  "note": "Main answer is right but is attributed to the Health & Mentality Statement (the E-9/E-10/H-2 form, not the E-2 Self Health Assessment Report), adds unrelated travel-history questions from the visa application form, and ends by saying the depression question is not covered, contradicting itself.",
+  "evidence": "text/d624741b2dc8.txt p.1 (Self Health Assessment Report, E-2): \"8) Have you ever received treatment for Mental/ Neurotic/or Emotional Disorders? Yes □ (Disorder name: ), No □\"; Q7 and Q9 are limited to \"the last 5 years\". The form the answer cites is text/06a10683e48f.txt, titled \"Health & Mentality Statement(for E-9, E-10, H-2 Applicants)\": \"8) Have you ever received medical treatment for mental, emotional, or neurotic disorders?\""
+ },
+ {
+  "gid": "faeaf9f0fcb1",
+  "ans_ok": "partly",
+  "q_valid": "yes",
+  "note": "For Case 1 it only repeats the heading (\"a document demonstrating that a Korean branch or a liaison office is operated properly\") and does not name the documents: a record of the inflow of funds or capital and a Certificate of Tax Payment, etc. The other parts are right.",
+  "evidence": "pages/D-7-1.md (CCVI Case 1): \"⑦ A document demonstrating that a Korean branch or a liaison office is operated properly - A record of the inflow of funds or capital to a Korean branch or liaison office in ROK - In case of a newly-established company, a business management outline is required to submit - A Certificate of Tax Payment, etc\"; Case 2: \"⑦ For an office employee, a certificate of employment history is required to submit in order to verify whether you have worked at the headquarters for at least a year\""
+ },
+ {
+  "gid": "14ec71c50aa0",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/D-7-1.md (CCVI Case 1): \"⑦ A document demonstrating that a Korean branch or a liaison office is operated properly - A record of the inflow of funds or capital to a Korean branch or liaison office in ROK - In case of a newly-established company, a business management outline is required to submit - A Certificate of Tax Payment, etc\"; Case 2: \"⑦ For an office employee, a certificate of employment history is required to submit in order to verify whether you have worked at the headquarters for at least a year\""
+ },
+ {
+  "gid": "7ade5091a862",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "text/45ad877e4898.txt p.11: \"1.6 Contact information 1) Enter your current location of residence (street, city, and country) ... 6) Enter another contact information in case of emergency (full name in uppercase letters, country of residence, landline phone number [home/office], and relationship with the applicant).\""
+ },
+ {
+  "gid": "3e3d094d9c99",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "text/45ad877e4898.txt p.11: \"1.6 Contact information 1) Enter your current location of residence (street, city, and country) ... 6) Enter another contact information in case of emergency (full name in uppercase letters, country of residence, landline phone number [home/office], and relationship with the applicant).\""
+ },
+ {
+  "gid": "e54ad917ed21",
+  "ans_ok": "no",
+  "q_valid": "yes",
+  "note": "The three authorities are right, but the answer says the charges are not stated; the corpus gives them: Supreme Court Secretary no charge, Ministry of Government and Justice 2 balboas, Ministry of Foreign Affairs 2 balboas.",
+  "evidence": "text/b133ad72454c.txt p.29-30 (Panama entry; fees interleaved onto p.30 under the Portugal heading): \"Secretario de la Suprema Corte de Justicia: No charge Dirección de Servicios Administrativos del Ministerio de Gobierno y Justicia: 2 balboas (equivalent to USD $2) Departamento de Autenticación y Legalización del Ministerio de Relaciones Exteriores: 2 balboas (equivalent to USD $2)\""
+ },
+ {
+  "gid": "7f32ba68c8ed",
+  "ans_ok": "no",
+  "q_valid": "yes",
+  "note": "The three authorities are right, but the answer says the charges are not stated; the corpus gives them: Supreme Court Secretary no charge, Ministry of Government and Justice 2 balboas, Ministry of Foreign Affairs 2 balboas.",
+  "evidence": "text/b133ad72454c.txt p.29-30 (Panama entry; fees interleaved onto p.30 under the Portugal heading): \"Secretario de la Suprema Corte de Justicia: No charge Dirección de Servicios Administrativos del Ministerio de Gobierno y Justicia: 2 balboas (equivalent to USD $2) Departamento de Autenticación y Legalización del Ministerio de Relaciones Exteriores: 2 balboas (equivalent to USD $2)\""
+ },
+ {
+  "gid": "2d7ea7521055",
+  "ans_ok": "no",
+  "q_valid": "yes",
+  "note": "Unanswerable question, but the answer presents the initial periods of stay per E-9 code as \"the total period of stay\" instead of saying the documents do not cover how long one can keep working after the first period.",
+  "evidence": "pages/E-9-1.md: \"Periods of stay will be granted for up to 1 year. For more information on Alien Registration or Visa Extension, please visit Hi Korea website\"; E-9-2/-3/-4 say \"up to 3 years\". No E-9 page states how long one can keep working after the first period."
+ },
+ {
+  "gid": "6254f79e5324",
+  "ans_ok": "no",
+  "q_valid": "yes",
+  "note": "Unanswerable question, but the answer states \"up to 3 years in total\" / \"a maximum of 1 year in total\" as the answer; the pages only give the initial period of stay and refer to Hi Korea for extension. It also puts Service at 3 years, while pages/E-9-5.md (Service) says up to 1 year.",
+  "evidence": "pages/E-9-1.md: \"Periods of stay will be granted for up to 1 year. For more information on Alien Registration or Visa Extension, please visit Hi Korea website\"; E-9-2/-3/-4 say \"up to 3 years\". No E-9 page states how long one can keep working after the first period."
+ },
+ {
+  "gid": "1ecb5b3f5d3b",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "text/b133ad72454c.txt (apostille competent authorities list, 89 pages): searched for \"Canada\" - no entry for Canada exists in the list."
+ },
+ {
+  "gid": "a5ad1ce0a0cb",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/G-1-10.md: \"④ Documents proving your financial ability to afford the treatment and living expenses\" - no amount is stated anywhere on the page."
+ },
+ {
+  "gid": "7de5b51a0070",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/G-1-10.md: \"④ Documents proving your financial ability to afford the treatment and living expenses\" - no amount is stated anywhere on the page."
+ },
+ {
+  "gid": "d1c4c8731845",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "Searched all of data/text and data/pages/en for \"fingerprint\" and \"biometric\": no occurrence; the visa application form (text/78db7641ce7e.txt) does not mention fingerprints."
+ },
+ {
+  "gid": "61ee8db1a84f",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "Searched all of data/text and data/pages/en for \"fingerprint\" and \"biometric\": no occurrence; the visa application form (text/78db7641ce7e.txt) does not mention fingerprints."
+ },
+ {
+  "gid": "03e810d54e8f",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/D-10-2.md: \"③ Application Certificate such as a Letter of Patent, Utility Model Registration Card, Design Registration Card Copy or Intellectual Property Right Permission (for respective candidate only) ④ OASIS program completion certificate or participation confirmation letter (for a respective candidate only)\"; pages/D-8-4.md: \"Patent Candidates must submit application certificate issued by the head of Korea Intellectual Property Office\""
+ },
+ {
+  "gid": "dff07bd34f4c",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/D-10-2.md: \"③ Application Certificate such as a Letter of Patent, Utility Model Registration Card, Design Registration Card Copy or Intellectual Property Right Permission (for respective candidate only) ④ OASIS program completion certificate or participation confirmation letter (for a respective candidate only)\"; pages/D-8-4.md: \"Patent Candidates must submit application certificate issued by the head of Korea Intellectual Property Office\""
+ },
+ {
+  "gid": "903aa7ec9e28",
+  "ans_ok": "partly",
+  "q_valid": "yes",
+  "note": "The two visas are right and the correct documents (invitation card or attendance confirmation, contract showing wages/incentives) appear, but the answer does not single them out: it lists the documents of all C-4 embassy cases 1-5 and all four sub-cases, plus the model/advertisement recommendation letter, which belong to other cases.",
+  "evidence": "pages/C-4.md (Embassy Case 5): \"Case 3) An Invitation card or attendance confirmation issued by the host institution, A contract that indicates the wages/incentives for participating events (If such details are written on the invitation card, you do not have to submit the contract)\"; pages/C-3-1.md: \"if you receive or will receive monetary compensation exceeding your living expenses other than cash prizes, you are eligible for Short-term Employee (C-4) visa.\""
+ },
+ {
+  "gid": "0981f8c99324",
+  "ans_ok": "partly",
+  "q_valid": "yes",
+  "note": "The two visas are right, but the body names only the recommendation letter for advertisement/fashion models (a different sub-case); the documents for her sub-case (invitation card or attendance confirmation, contract showing wages/incentives) appear only inside an appended block listing all four sub-cases without saying which applies.",
+  "evidence": "pages/C-4.md (Embassy Case 5): \"Case 3) An Invitation card or attendance confirmation issued by the host institution, A contract that indicates the wages/incentives for participating events (If such details are written on the invitation card, you do not have to submit the contract)\"; pages/C-3-1.md: \"if you receive or will receive monetary compensation exceeding your living expenses other than cash prizes, you are eligible for Short-term Employee (C-4) visa.\""
+ },
+ {
+  "gid": "20ce313a9472",
+  "ans_ok": "partly",
+  "q_valid": "yes",
+  "note": "The two visas are right and the correct documents (invitation card or attendance confirmation, contract showing wages/incentives) appear, but the answer does not single them out: it lists the documents of all C-4 embassy cases 1-5 and all four sub-cases, which belong to other cases.",
+  "evidence": "pages/C-4.md (Embassy Case 5): \"Case 3) An Invitation card or attendance confirmation issued by the host institution, A contract that indicates the wages/incentives for participating events (If such details are written on the invitation card, you do not have to submit the contract)\"; pages/C-3-1.md: \"if you receive or will receive monetary compensation exceeding your living expenses other than cash prizes, you are eligible for Short-term Employee (C-4) visa.\""
+ },
+ {
+  "gid": "a1975fc6477d",
+  "ans_ok": "partly",
+  "q_valid": "yes",
+  "note": "The two visas are right, but the case-specific documents asked for are missing: the guide lists for sub-case 3 an invitation card or attendance confirmation from the host and a contract showing wages/incentives. The answer instead gives the recommendation letter for advertisement/fashion models, which is another sub-case.",
+  "evidence": "pages/C-4.md (Embassy Case 5): \"Case 3) An Invitation card or attendance confirmation issued by the host institution, A contract that indicates the wages/incentives for participating events (If such details are written on the invitation card, you do not have to submit the contract)\"; pages/C-3-1.md: \"if you receive or will receive monetary compensation exceeding your living expenses other than cash prizes, you are eligible for Short-term Employee (C-4) visa.\""
+ },
+ {
+  "gid": "c5a01ac181b4",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/H-2-1.md (Embassy Case 5): \"① Visa Application Form (Form No. 17), passport, a photo in a standard format, fee ② Official document of the country of citizenship verifying you are overseas Koreans with foreign nationality ③ Certificate proving a person (or a family member of the person) who has provided distinguished service ... - if you do not have a certificate to prove, you can submit a document proving family relationship with a person of distinguished service\""
+ },
+ {
+  "gid": "72074f81e1a3",
+  "ans_ok": "partly",
+  "q_valid": "yes",
+  "note": "Adds \"a criminal record certificate\", which is not in the Case 5 document list of the H-2-1 embassy guide; the rest is right.",
+  "evidence": "pages/H-2-1.md (Embassy Case 5): \"① Visa Application Form (Form No. 17), passport, a photo in a standard format, fee ② Official document of the country of citizenship verifying you are overseas Koreans with foreign nationality ③ Certificate proving a person (or a family member of the person) who has provided distinguished service ... - if you do not have a certificate to prove, you can submit a document proving family relationship with a person of distinguished service\""
+ },
+ {
+  "gid": "8dd5478fcbaf",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "text/b48153dede7c.txt p.1: \"Americas (18) | Bahamas, Antigua and Barbuda, Haiti, El Salvador, Uruguay, Jamaica, Chile, Costa Rica, Peru, Guatemala, Grenada, Dominican Republic, Brazil, Saint Lucia, Suriname, Colombia, Trinidad and Tobago, Panama\"; p.2: \"Americas (5) | Argentina, Ecuador, Honduras, Canada, Paraguay\""
+ },
+ {
+  "gid": "9b9db96a85d6",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "text/b48153dede7c.txt p.1: \"Americas (18) | Bahamas, Antigua and Barbuda, Haiti, El Salvador, Uruguay, Jamaica, Chile, Costa Rica, Peru, Guatemala, Grenada, Dominican Republic, Brazil, Saint Lucia, Suriname, Colombia, Trinidad and Tobago, Panama\"; p.2: \"Americas (5) | Argentina, Ecuador, Honduras, Canada, Paraguay\""
+ },
+ {
+  "gid": "b7247c85d834",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/D-9-1.md (CCVI): \"⑥ Any documents proving trade performances with Korea - A statement of trade performance\"; pages/D-9-4.md (Embassy): \"⑥ Any documents proving the sales record - Trade(import and export) permit, value-added tax or final tax return, etc. ※ Limited to those who has engaged in sales activities with general business visitor visa such as (C-3-4), prior to apply for the D-9 visa\""
+ },
+ {
+  "gid": "5e4d062cec16",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/D-9-1.md (CCVI): \"⑥ Any documents proving trade performances with Korea - A statement of trade performance\"; pages/D-9-4.md (Embassy): \"⑥ Any documents proving the sales record - Trade(import and export) permit, value-added tax or final tax return, etc. ※ Limited to those who has engaged in sales activities with general business visitor visa such as (C-3-4), prior to apply for the D-9 visa\""
+ },
+ {
+  "gid": "f59714dcbe35",
+  "ans_ok": "partly",
+  "q_valid": "yes",
+  "note": "Part (a) and the personal-information rule are right, but the requirement about the agency's own staff (manage, supervise and train staff and employees, Art. 4(1)7) is left out; it instead cites subparagraph 4 on entering group members' details into the Visa Portal, which was not asked.",
+  "evidence": "text/8b0fb6d60b72.txt p.4-5 (Art. 4①): \"1. ... shall make genuine efforts to provide visa applicants adequate guidance on required documents and procedures for visa applications, etc. and shall not unduly require excessive fees ...\"; \"6. Applicants’ personal information, etc. obtained during work shall not be disclosed to any third party without justifiable grounds. 7. A Group e-Visa Application Agency shall make sure to manage, supervise, and train its staff and employees to process work appropriately.\""
+ },
+ {
+  "gid": "3104de0a8701",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "text/8b0fb6d60b72.txt p.4-5 (Art. 4①): \"1. ... shall make genuine efforts to provide visa applicants adequate guidance on required documents and procedures for visa applications, etc. and shall not unduly require excessive fees ...\"; \"6. Applicants’ personal information, etc. obtained during work shall not be disclosed to any third party without justifiable grounds. 7. A Group e-Visa Application Agency shall make sure to manage, supervise, and train its staff and employees to process work appropriately.\""
+ },
+ {
+  "gid": "008a553343e9",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "text/8b0fb6d60b72.txt p.3 (Art. 3): \"In this case, access authorization to the Visa Portal (ID, Password) shall be requested as well.\"; \"③ The Head of Seoul Immigration Office shall notify whether the designation is approved to the head of an overseas diplomatic mission through the KVIS\"; p.9 (Art. 6⑦): \"of a domestic designated travel agency from the Minister of culture, sports and tourism, manage and reflect them to the relevant system.\""
+ },
+ {
+  "gid": "861fd1f0f2ce",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "text/8b0fb6d60b72.txt p.3 (Art. 3): \"In this case, access authorization to the Visa Portal (ID, Password) shall be requested as well.\"; \"③ The Head of Seoul Immigration Office shall notify whether the designation is approved to the head of an overseas diplomatic mission through the KVIS\"; p.9 (Art. 6⑦): \"of a domestic designated travel agency from the Minister of culture, sports and tourism, manage and reflect them to the relevant system.\""
+ },
+ {
+  "gid": "59a487c187e4",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "text/336de610abfb.txt (TB test certificate notice, 7 pages): searched for price/cost/fee/amount - the notice gives no price for the TB test or the Certificate of Health."
+ },
+ {
+  "gid": "725a1b6db88c",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "text/336de610abfb.txt (TB test certificate notice, 7 pages): searched for price/cost/fee/amount - the notice gives no price for the TB test or the Certificate of Health."
+ },
+ {
+  "gid": "aaf10570c797",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/E-1.md (CCVI Case 1): \"⑤ A copy of an agreement for an exchange professor to ROK, or a dispatch order (for eligible applicant only)\"; Case 2: \"If you wish to work in Korean Free Economic Zone, you must submit an employment recommendation letter or a document proving the necessity of employment issued by the respective mayor or provincial governor.\""
+ },
+ {
+  "gid": "2e7bbb6b1092",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/D-6.md CCVI: \"② A Statement of Invitation ... ⑤ A copy of Registration Number Certificate\"; \"You can apply for a single-entry visa valid for 3 months. Periods of stay will be granted for up to 1 year.\"; Embassy: \"single-entry visa valid for 3 months. Periods of stay for this visa will be granted initially for up to 1 year.\""
+ },
+ {
+  "gid": "b464847076ee",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/D-6.md CCVI: \"② A Statement of Invitation ... ⑤ A copy of Registration Number Certificate\"; \"You can apply for a single-entry visa valid for 3 months. Periods of stay will be granted for up to 1 year.\"; Embassy: \"single-entry visa valid for 3 months. Periods of stay for this visa will be granted initially for up to 1 year.\""
+ },
+ {
+  "gid": "7b489d33d96f",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/E-1.md (CCVI Case 2): \"An advanced science and technology expert recommended by the Minister of Education, Science and Technology of ROK who plans to teach or research at an academic institution such as a community college or higher 1. A person with a doctoral degree ... 2. A person with a master's degree ... and at least 3 years of work experience ... 3. A professor of a field recognized as a new growth engine ... invited for the WCU project\""
+ },
+ {
+  "gid": "d4f7abe685de",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/E-1.md (CCVI Case 2): \"An advanced science and technology expert recommended by the Minister of Education, Science and Technology of ROK who plans to teach or research at an academic institution such as a community college or higher 1. A person with a doctoral degree ... 2. A person with a master's degree ... and at least 3 years of work experience ... 3. A professor of a field recognized as a new growth engine ... invited for the WCU project\""
+ },
+ {
+  "gid": "097e777a421f",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/D-4-5.md: \"③ A document proving an applicant's financial ability to support an him/herself during the stay (i.e. a full-tuition receipt) ※ If a training institute (host) is paying for an applicant's expenses, a confirmation letter from the host must be submitted. ④ A letter of guarantee(only when the Minister of Justice of ROK deems it necessary)\""
+ },
+ {
+  "gid": "0e91a110da23",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/D-4-5.md: \"③ A document proving an applicant's financial ability to support an him/herself during the stay (i.e. a full-tuition receipt) ※ If a training institute (host) is paying for an applicant's expenses, a confirmation letter from the host must be submitted. ④ A letter of guarantee(only when the Minister of Justice of ROK deems it necessary)\""
+ },
+ {
+  "gid": "e1ee49f90315",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/D-4-6.md: \"⑧ In the case of training by an institute associated with or established by a Korean listed company, documents proving that the institute is under contract or is established by the company must be submitted ※ In the case of having difficulties in proving reliability of documents with official documents, any equivalent will be accepted ⑨ In case of training at a university-affiliated institute, documents proving that the institute is affiliated with the university ... ⑩ ... documents proving that the branch belongs to the institute, or the institute is a contract holder of an exclusive operation agreement with ROK\""
+ },
+ {
+  "gid": "969a2b2750bc",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/D-4-6.md: \"⑧ In the case of training by an institute associated with or established by a Korean listed company, documents proving that the institute is under contract or is established by the company must be submitted ※ In the case of having difficulties in proving reliability of documents with official documents, any equivalent will be accepted ⑨ In case of training at a university-affiliated institute, documents proving that the institute is affiliated with the university ... ⑩ ... documents proving that the branch belongs to the institute, or the institute is a contract holder of an exclusive operation agreement with ROK\""
+ },
+ {
+  "gid": "0410cc83469c",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/D-4-6.md: \"⑧ In the case of training by an institute associated with or established by a Korean listed company, documents proving that the institute is under contract or is established by the company must be submitted ※ In the case of having difficulties in proving reliability of documents with official documents, any equivalent will be accepted ⑨ In case of training at a university-affiliated institute, documents proving that the institute is affiliated with the university ... ⑩ ... documents proving that the branch belongs to the institute, or the institute is a contract holder of an exclusive operation agreement with ROK\""
+ },
+ {
+  "gid": "f349ca8540cb",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/D-4-6.md: \"⑧ In the case of training by an institute associated with or established by a Korean listed company, documents proving that the institute is under contract or is established by the company must be submitted ※ In the case of having difficulties in proving reliability of documents with official documents, any equivalent will be accepted ⑨ In case of training at a university-affiliated institute, documents proving that the institute is affiliated with the university ... ⑩ ... documents proving that the branch belongs to the institute, or the institute is a contract holder of an exclusive operation agreement with ROK\""
+ },
+ {
+  "gid": "81a8360579c6",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/D-4-1.md: \"(For China only ⓒ allowed )\"; \"ⓒ As for China: Verification/Credentials Report of a degree or others issued by the China Higher Education Student Information and Career Center/China Academic Degrees and Graduate Education Development Center\"; \"those who acquired a degree (credential) from a Korean uninversity or others are allowed to submit a diploma without official certification\""
+ },
+ {
+  "gid": "5fe899d06ca4",
+  "ans_ok": "yes",
+  "q_valid": "yes",
+  "note": "",
+  "evidence": "pages/D-4-1.md: \"(For China only ⓒ allowed )\"; \"ⓒ As for China: Verification/Credentials Report of a degree or others issued by the China Higher Education Student Information and Career Center/China Academic Degrees and Graduate Education Development Center\"; \"those who acquired a degree (credential) from a Korean uninversity or others are allowed to submit a diploma without official certification\""
+ },
+ {
+  "gid": "f364895604f5",
+  "ans_ok": "no",
+  "q_valid": "yes",
+  "note": "Wrong visa: the question asks for the short-term case for technical-training lottery winners, which is C-3-1 Embassy Case 5 (overseas-Korean proof plus receipt of application or winner's card; single entry up to 90 days or double entry 30 days). The answer gives the long-term H-2-5 visa with its documents and a 3-year visa / 1-year stay.",
+  "evidence": "pages/C-3-1.md (Embassy Case 5): \"You are eligible to apply for this visa if you have won a lottery for a technical training for the Work and Visit (H-2) visa.\" \"② Official documents proving you are overseas Korean with foreign nationality and a receipt of application(or a printout of winner's card for lottery)\" \"Periods of stay will be granted for up to 90 days for a single-entry visa , and 30 days for a double-entry visa.\""
+ },
+ {
+  "gid": "2ee3cb1cddb8",
+  "ans_ok": "no",
+  "q_valid": "yes",
+  "note": "Wrong visa: the question asks for the short-term case for technical-training lottery winners, which is C-3-1 Embassy Case 5 (overseas-Korean proof plus receipt of application or winner's card; single entry up to 90 days or double entry 30 days). The answer gives the long-term H-2-5 visa with its documents and a 3-year visa / 1-year stay.",
+  "evidence": "pages/C-3-1.md (Embassy Case 5): \"You are eligible to apply for this visa if you have won a lottery for a technical training for the Work and Visit (H-2) visa.\" \"② Official documents proving you are overseas Korean with foreign nationality and a receipt of application(or a printout of winner's card for lottery)\" \"Periods of stay will be granted for up to 90 days for a single-entry visa , and 30 days for a double-entry visa.\""
+ }
+]

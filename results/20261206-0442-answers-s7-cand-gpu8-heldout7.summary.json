@@ -1,0 +1,20 @@
+{
+  "generator": "qwen3.5:4b",
+  "questions": 104,
+  "answered_when_answerable": 1.0,
+  "refused_when_unanswerable": 0.3,
+  "refused_or_said_not_stated_when_unanswerable": 0.8,
+  "unanswerable_answered_with_claims": [
+    "WA45",
+    "WA48",
+    "WB46",
+    "WB47"
+  ],
+  "answers_citing_a_gold_page": 0.929,
+  "citation_precision_gold_page": 0.857,
+  "invalid_citation_flags": 0,
+  "latency_p50_s": 1.27,
+  "latency_p95_s": 2.84,
+  "generation_p50_s": 0.96,
+  "mean_prompt_tokens": 2278
+}
